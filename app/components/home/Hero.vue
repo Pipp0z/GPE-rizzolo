@@ -1,5 +1,5 @@
 <template>
-  <section id="home" class="blueprint relative overflow-hidden">
+  <section id="home" class=" relative overflow-hidden">
     <div class="wrap grid gap-12 px-[5.5%] pb-16 pt-10 lg:grid-cols-12 lg:gap-8 lg:pb-24 lg:pt-16">
       <div class="relative z-10 lg:col-span-7">
         <p class="kicker"><b>01</b> {{ $t('hero.kicker', { city: company.address.city, prov: company.address.province }) }}</p>

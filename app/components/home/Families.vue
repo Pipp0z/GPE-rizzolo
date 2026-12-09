@@ -6,7 +6,7 @@ const pad = (n: number) => String(n).padStart(2, '0')
 </script>
 
 <template>
-  <section id="prodotti" class="blueprint bg-paper section-pad">
+  <section id="prodotti" class=" bg-paper section-pad">
     <div class="wrap">
       <div v-reveal class="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
         <div>
