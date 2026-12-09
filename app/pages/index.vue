@@ -12,7 +12,7 @@ usePageSeo({
 <template>
   <div>
     <HomeHero />
-    <HomeMarquee />
+    <!-- <HomeMarquee /> -->
     <HomeTrustBar />
     <HomeFamilies />
     <HomeMaterials />
