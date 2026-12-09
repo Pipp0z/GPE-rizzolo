@@ -44,6 +44,40 @@ watchEffect(() => {
       :shape="SHAPES[family.slug] ?? 'battiscopa'"
     />
 
+    <section v-if="family.children?.length" class="bg-sand py-8 sm:py-10">
+      <div class="wrap">
+        <h2 class="display text-[clamp(2rem,4vw,3rem)]">{{ $t('prod.childProducts') }}</h2>
+        <ul class="mt-5 grid gap-4 md:grid-cols-2">
+          <li v-for="(c, i) in family.children" :key="c.slug">
+            <NuxtLinkLocale
+              :to="`/prodotti/${family.slug}/${c.slug}`"
+              :aria-label="`${$t('prod.moreInfo')}: ${c.name}`"
+              class="group flex h-full flex-col overflow-hidden border-2 border-ink bg-paper shadow-[4px_4px_0_#16120e] transition-shadow hover:shadow-[6px_6px_0_#e8b94f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink md:flex-row"
+            >
+              <div class="relative aspect-[16/9] w-full shrink-0 overflow-hidden border-b-2 border-ink bg-cream md:aspect-auto md:w-[38%] md:border-b-0 md:border-r-2">
+                <NuxtImg format="webp" :src="c.image" :alt="$t('prod.alt', { name: c.name })" width="700" height="467" loading="lazy" class="absolute inset-0 size-full object-cover transition duration-500 group-hover:scale-105" />
+                <span class="absolute left-3 top-3 bg-ink px-2 py-1 font-mono text-[11px] text-white">{{ String(i + 1).padStart(2, '0') }}</span>
+              </div>
+              <div class="flex min-w-0 flex-1 flex-col p-4 sm:p-5">
+                <h3 class="display text-[28px]">{{ c.name }}</h3>
+                <p class="mt-2 text-[14px] leading-relaxed text-muted">{{ c.text }}</p>
+                <div v-if="c.uses.length" class="mt-3 border-t border-line pt-3">
+                  <p class="font-mono text-[10px] font-medium uppercase tracking-[.12em] text-muted">{{ $t('prod.uses') }}</p>
+                  <p class="mt-1 text-[13px] leading-snug">{{ c.uses.join(', ') }}</p>
+                </div>
+                <div class="mt-auto pt-5">
+                  <span class="inline-flex items-center gap-2 border-b-2 border-brand-ink pb-1 font-mono text-[11px] font-medium uppercase tracking-[.08em] text-brand-ink transition group-hover:border-ink group-hover:text-ink">
+                    {{ $t('prod.moreInfo') }}
+                    <span aria-hidden="true" class="text-base transition-transform group-hover:translate-x-1">→</span>
+                  </span>
+                </div>
+              </div>
+            </NuxtLinkLocale>
+          </li>
+        </ul>
+      </div>
+    </section>
+
     <section class="section-pad bg-paper">
       <div class="wrap grid gap-12 lg:grid-cols-12 lg:gap-10">
         <div class="lg:col-span-7">
@@ -77,26 +111,7 @@ watchEffect(() => {
       </div>
     </section>
 
-    <section v-if="family.children?.length" class="section-pad bg-ink text-white">
-      <div class="wrap">
-        <p class="kicker !text-brand"><b>+</b> {{ $t('prod.inCat') }}</p>
-        <h2 class="display mt-4 text-[clamp(2.4rem,5vw,4rem)] !text-white">{{ $t('prod.includes') }}</h2>
-        <ul class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          <li v-for="c in family.children" :key="c.slug">
-            <NuxtLinkLocale :to="`/prodotti/${family.slug}/${c.slug}`" class="group block h-full w-full border-2 border-white/20 bg-ink-2 text-left transition hover:border-brand">
-              <NuxtImg format="webp" :src="c.image" :alt="$t('prod.alt', { name: c.name })" width="700" height="467" loading="lazy" class="aspect-[3/2] w-full object-cover" />
-              <div class="p-5">
-                <h3 class="display text-[30px] !text-white transition group-hover:text-brand">{{ c.name }}</h3>
-                <p class="mt-2 text-[15px] leading-relaxed text-white/75">{{ c.text }}</p>
-                <span class="mt-4 inline-block font-mono text-[12px] font-medium uppercase tracking-[.12em] text-brand">{{ $t('prod.open') }}</span>
-              </div>
-            </NuxtLinkLocale>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section-pad bg-sand">
+    <section class="section-pad bg-paper">
       <div class="wrap">
         <h2 class="display text-[clamp(2.4rem,5vw,4rem)]">{{ $t('prod.related') }}</h2>
         <ul class="mt-8 grid gap-5 sm:grid-cols-3">
