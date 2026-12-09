@@ -38,9 +38,9 @@
  },
  "hero": {
   "kicker": "Manufacturer · {city} ({prov})",
-  "h1a": "Bespoke",
-  "h1b": "wood",
-  "h1hl": "profiles",
+  "h1a": "Wood,",
+  "h1b": "our",
+  "h1hl": "signature",
   "essence": "any wood",
   "p": "Profiling in lengths in {essence}, since {year}. Picture frame mouldings, skirting boards, window profiles, handrails and special pieces: in series or to your drawing. All production takes place in Santa Giustina in Colle (Padua).",
   "cta": "Request a quote",
