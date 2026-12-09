@@ -24,7 +24,7 @@ const d = computed(() => paths[props.shape])
 </script>
 
 <template>
-  <svg viewBox="0 0 160 100" fill="none" role="img" :aria-label="label || $t('draw.aria')" class="w-full">
+  <svg viewBox="0 0 168 100" fill="none" role="img" :aria-label="label || $t('draw.aria')" class="w-full">
     <!-- Profilo -->
     <path :d="d" pathLength="1" class="draw" :stroke="stroke" stroke-width="1.6" stroke-linejoin="round" />
     <path v-if="shape === 'tondo'" d="M80 40 V88 M56 64 H104" pathLength="1" class="draw" :stroke="dim" stroke-width=".5" stroke-dasharray="2 1.5" />
@@ -35,7 +35,7 @@ const d = computed(() => paths[props.shape])
     </g>
     <g :fill="dim" font-family="'JetBrains Mono', monospace" font-size="5" class="fade-late">
       <text x="80" y="98" text-anchor="middle">A</text>
-      <text x="158" y="50" text-anchor="start" dx="-2" transform="rotate(90 158 46)">B</text>
+      <text x="162" y="48" text-anchor="middle" dominant-baseline="middle">B</text>
     </g>
   </svg>
 </template>
