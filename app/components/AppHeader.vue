@@ -51,7 +51,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
           :exact-active-class="link.href.includes('#') ? '' : '!text-brand-ink'"
           @click="open = false"
         >{{ link.label }}</NuxtLinkLocale>
-        <NuxtLinkLocale to="/contatti" class="btn mt-3 !py-2.5 md:mt-0" @click="open = false">{{ $t('nav.quote') }} <span>→</span></NuxtLinkLocale>
+        <NuxtLinkLocale to="/contatti" class="btn mt-3 !py-2.5 md:mt-0" @click="open = false">{{ $t('nav.contacts') }} <span>→</span></NuxtLinkLocale>
       </nav>
 
       <button
