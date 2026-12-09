@@ -12,7 +12,7 @@ export const company = {
   phoneHref: 'tel:+390495790523',
   email: 'info@gperizzolo.it',
   vat: '00042850289',
-  partners: ['Paolo', 'Elio', 'Samuel', 'Steven'],
+  partners: ['Paolo', 'Elio'],
 }
 
 export const socials = [
