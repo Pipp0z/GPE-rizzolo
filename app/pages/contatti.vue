@@ -9,7 +9,7 @@ usePageSeo({
   jsonLd: [{ '@type': 'ContactPage', 'name': `${company.name} - ${t('nav.contacts')}` }, breadcrumbLd([{ name: t('crumb.home'), path: '/' }, { name: t('nav.contacts'), path: '/contatti' }])],
 })
 
-const mapQuery = encodeURIComponent(`${company.address.street}, ${company.address.zip} ${company.address.city} ${company.address.province}`)
+const mapQuery = encodeURIComponent(`${company.name}, ${company.address.street}, ${company.address.zip} ${company.address.city} (${company.address.province})`)
 </script>
 
 <template>

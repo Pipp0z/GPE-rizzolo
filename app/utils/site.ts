@@ -26,7 +26,6 @@ export const navLinks = [
   { key: 'custom', href: '/#su-misura' },
   { key: 'company', href: '/azienda' },
   { key: 'certs', href: '/certificazioni' },
-  { key: 'contacts', href: '/contatti' },
 ]
 
 export const img = (name: string) => `/images/${name}.jpg`
