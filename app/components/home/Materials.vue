@@ -6,7 +6,7 @@ const { essences } = useContent()
   <section id="materia" class="section-pad overflow-hidden bg-sand">
     <div class="wrap grid items-center gap-12 lg:grid-cols-12 lg:gap-8">
       <div v-reveal class="lg:col-span-5">
-        <p class="kicker"><b>03</b> {{ $t('mat.kicker') }}</p>
+        <!-- <p class="kicker"><b>03</b> {{ $t('mat.kicker') }}</p> -->
         <h2 class="display mt-5 text-[clamp(3rem,7vw,6rem)]">{{ $t('mat.t1') }}<br>{{ $t('mat.t2') }}</h2>
         <p class="mt-6 max-w-[460px] text-[17px] leading-[1.7]">{{ $t('mat.p') }}</p>
 

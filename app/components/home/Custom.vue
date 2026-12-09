@@ -7,7 +7,7 @@ const { steps } = useContent()
     <div class="wrap">
       <div v-reveal class="grid items-end gap-8 lg:grid-cols-12">
         <div class="lg:col-span-8">
-          <p class="kicker !text-ink"><b class="!bg-ink !text-white">04</b> {{ $t('cus.kicker') }}</p>
+          <!-- <p class="kicker !text-ink"><b class="!bg-ink !text-white">04</b> {{ $t('cus.kicker') }}</p> -->
           <h2 class="display mt-5 text-[clamp(3rem,8.5vw,8rem)] !text-ink">{{ $t('cus.t1') }}<br>{{ $t('cus.t2') }}</h2>
         </div>
         <p class="text-[17px] leading-[1.65] lg:col-span-4">{{ $t('cus.p') }}</p>

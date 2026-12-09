@@ -10,7 +10,7 @@ const pad = (n: number) => String(n).padStart(2, '0')
     <div class="wrap">
       <div v-reveal class="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
         <div>
-          <p class="kicker"><b>02</b> {{ $t('fam.kicker') }}</p>
+          <!-- <p class="kicker"><b>02</b> {{ $t('fam.kicker') }}</p> -->
           <h2 class="display mt-5 text-[clamp(3rem,8vw,7rem)] ">{{ $t('fam.t1') }}<br>{{ $t('fam.t2') }}</h2>
         </div>
         <p class="max-w-[360px] text-[16px] leading-relaxed text-[#3a332c]">
