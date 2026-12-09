@@ -107,11 +107,18 @@
  "about": {
   "kicker": "L’azienda",
   "sub": "Nobile arte che attraversa tre generazioni",
-  "h": "La tradizione non è restare fermi. È sapere come andare avanti.",
+  "h": "Una storia fatta di legno, esperienza e passione.",
   "asta": "profilatura in asta",
-  "p1": "Da oltre sessant’anni il legno è il nostro mestiere. La nostra attività principale è la {asta}, con grande attenzione alla precisione e alla qualità della finitura, su qualsiasi essenza di legno.",
-  "p2": "Produciamo coprifili, fermavetri, copri alluminio, piattine, masselli per porte, angolari, zoccolini, perlinati e profili su misura. Tutta la nostra produzione è realizzata a Santa Giustina in Colle (PD).",
-  "p3": "Saldi alla filosofia del passato, con un occhio attento alle innovazioni tecnologiche e al futuro: ogni nostro prodotto ha un solo obiettivo, la soddisfazione del cliente.",
+  "location": "Santa Giustina in Colle, in provincia di Padova",
+  "products": "coprifili, fermavetri, piattine, profili per porte, angolari, zoccolini e perlinati",
+  "values": "passione, competenza, serietà e puntualità",
+  "generation": "la terza generazione",
+  "photoAlt": "Profili e lavorazioni in legno realizzati da G.P.E. Rizzolo",
+  "photoCaption": "Tradizione italiana, lavorazioni su misura",
+  "tradition": "Tradizione e innovazione convivono",
+  "p1": "Dal {since}, la famiglia Rizzolo lavora il legno trasformando esperienza e conoscenza artigianale in profili curati in ogni dettaglio. Nata a {location}, G.P.E. Rizzolo è cresciuta nel tempo mantenendo saldi i valori delle proprie origini e sviluppando una profonda competenza nella lavorazione del legno massello.",
+  "p2": "Nel corso di tre generazioni, l’azienda ha evoluto le proprie tecniche e ampliato le proprie capacità produttive, specializzandosi nella {asta}. Oggi realizza coprifili, fermavetri, piattine, profili per porte, angolari, zoccolini e perlinati, con lavorazioni pensate per rispondere alle esigenze specifiche di ogni cliente.",
+  "p3": "La cura nella scelta delle essenze, la precisione delle lavorazioni e l’attenzione alle finiture guidano ogni fase della produzione. {tradition} in un processo che guarda al futuro senza perdere il valore dell’esperienza maturata in oltre sessant’anni di attività.",
   "btn": "Scopri la nostra storia →",
   "card1": "Il mestiere, in sezione",
   "card2a": "Precisione",
@@ -221,7 +228,7 @@
   },
   "company": {
    "title": "L’azienda: storia, valori e obiettivi",
-   "desc": "G.P.E. Rizzolo produce profili in legno dal 1960 a Santa Giustina in Colle (PD). Tre generazioni di esperienza e attenzione al cliente."
+    "desc": "Scopri G.P.E. Rizzolo, azienda familiare specializzata dal 1960 nella profilatura in asta e nella produzione di profili in legno su misura a Santa Giustina in Colle (PD)."
   },
   "certs": {
    "title": "Certificazioni FSC® e ISO 14001",
@@ -234,7 +241,7 @@
  },
  "page": {
   "company": "Una tradizione di famiglia nel legno",
-  "companyIntro": "Nobile arte che attraversa tre generazioni: dal 1960 profili in legno di qualità, su misura."
+  "companyIntro": "Dal 1960 una storia familiare costruita sulla qualità del legno, sull’esperienza artigianale e sull’attenzione alle persone."
  },
  "hist": {
   "kicker": "La nostra storia",

@@ -19,7 +19,7 @@ const facts = computed(() => [
         <p class="display mt-6 max-w-[520px] !text-ink text-[clamp(2rem,3.4vw,3rem)]">{{ $t('about.h') }}</p>
       </div>
 
-      <div v-reveal :class="showHeading ? 'lg:col-span-6' : 'lg:col-span-9'">
+      <div v-reveal :class="showHeading ? 'lg:col-span-6' : 'lg:col-span-7'">
         <div v-if="showHeading" class="blueprint-dark mb-10 flex items-center gap-6 border-2 border-ink bg-ink p-5 shadow-[10px_10px_0_#ee7623] md:p-7">
           <div class="w-[46%] shrink-0"><ProfileDrawing shape="angolare" stroke="#ffffff" /></div>
           <div>
@@ -30,10 +30,15 @@ const facts = computed(() => [
 
         <div class="space-y-5 text-[17px] leading-[1.75]">
           <i18n-t keypath="about.p1" tag="p" scope="global">
+            <template #since><strong class="text-ink">1960</strong></template>
+            <template #location><strong class="text-ink">{{ $t('about.location') }}</strong></template>
+          </i18n-t>
+          <i18n-t v-if="!showHeading" keypath="about.p2" tag="p" scope="global">
             <template #asta><strong class="text-ink">{{ $t('about.asta') }}</strong></template>
           </i18n-t>
-          <p v-if="!showHeading">{{ $t('about.p2') }}</p>
-          <p>{{ $t('about.p3') }}</p>
+          <i18n-t keypath="about.p3" tag="p" scope="global">
+            <template #tradition><strong class="text-ink">{{ $t('about.tradition') }}</strong></template>
+          </i18n-t>
         </div>
 
         <NuxtLinkLocale v-if="showHeading" to="/azienda" class="btn btn-secondary mt-8">{{ $t('about.btn') }}</NuxtLinkLocale>
@@ -46,6 +51,23 @@ const facts = computed(() => [
             </li>
           </ul>
         </div>
+      </div>
+
+      <div v-if="!showHeading" v-reveal class="lg:col-span-5">
+        <figure class="relative h-full min-h-[520px]">
+          <NuxtImg
+            format="webp"
+            src="/images/realizzazioni-2.jpg"
+            :alt="$t('about.photoAlt')"
+            width="900"
+            height="900"
+            loading="lazy"
+            class="photo-ink absolute inset-0 size-full object-cover"
+          />
+          <figcaption class="absolute bottom-4 left-4 bg-ink px-4 py-3 font-mono text-[11px] uppercase tracking-[.12em] text-white">
+            {{ $t('about.photoCaption') }}
+          </figcaption>
+        </figure>
       </div>
     </div>
 

@@ -107,11 +107,18 @@
  "about": {
   "kicker": "The company",
   "sub": "A noble craft spanning three generations",
-  "h": "Tradition doesn’t mean standing still. It means knowing how to move forward.",
+  "h": "A story shaped by wood, expertise and passion.",
   "asta": "profiling in lengths",
-  "p1": "For over sixty years wood has been our trade. Our core business is {asta}, with great attention to precision and finish quality, in any kind of wood.",
-  "p2": "We produce architraves, glazing beads, aluminium covers, flat strips, door blanks, angle profiles, skirting boards, tongue-and-groove boards and made-to-measure profiles. All of our production is carried out in Santa Giustina in Colle (Padua).",
-  "p3": "Faithful to the philosophy of the past, with an eye on technological innovation and the future: every product we make has one goal, customer satisfaction.",
+  "location": "Santa Giustina in Colle, in the province of Padua",
+  "products": "architraves, glazing beads, flat strips, door profiles, angle profiles, skirting boards and tongue-and-groove boards",
+  "values": "passion, expertise, reliability and punctuality",
+  "generation": "the third generation",
+  "photoAlt": "Wood profiles and products made by G.P.E. Rizzolo",
+  "photoCaption": "Italian tradition, made-to-measure workmanship",
+  "tradition": "Tradition and innovation go hand in hand",
+  "p1": "Since {since}, the Rizzolo family has worked with wood, turning experience and artisan knowledge into profiles refined in every detail. Founded in {location}, G.P.E. Rizzolo has grown over the years while preserving the values of its origins and developing extensive expertise in solid wood processing.",
+  "p2": "Across three generations, the company has developed its techniques and expanded its production capabilities, specialising in {asta}. It now produces architraves, glazing beads, flat strips, door profiles, angle profiles, skirting boards and tongue-and-groove boards, with processes designed to meet each customer’s specific requirements.",
+  "p3": "Care in selecting wood species, precision in processing and attention to finishes guide every stage of production. {tradition} in a process that looks to the future without losing the value of the experience gained in more than sixty years of activity.",
   "btn": "Discover our story →",
   "card1": "The craft, in section",
   "card2a": "Precision",
@@ -221,7 +228,7 @@
   },
   "company": {
    "title": "The company: history, values and goals",
-   "desc": "G.P.E. Rizzolo has made wood profiles since 1960 in Santa Giustina in Colle (Padua). Three generations of experience and customer focus."
+    "desc": "Discover G.P.E. Rizzolo, a family company specialising since 1960 in profiling lengths and made-to-measure wood profiles in Santa Giustina in Colle (Padua)."
   },
   "certs": {
    "title": "FSC® and ISO 14001 certifications",
@@ -234,7 +241,7 @@
  },
  "page": {
   "company": "A family tradition in wood",
-  "companyIntro": "A noble craft spanning three generations: quality wood profiles, made to measure, since 1960."
+  "companyIntro": "Since 1960, a family story built on wood quality, craftsmanship and care for people."
  },
  "hist": {
   "kicker": "Our history",
