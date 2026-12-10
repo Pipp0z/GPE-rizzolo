@@ -57,10 +57,11 @@ const facts = computed(() => [
         <figure class="relative h-full min-h-[520px]">
           <NuxtImg
             format="webp"
-            src="/images/realizzazioni-2.jpg"
+            src="/images/azienda-falegnameria.webp"
             :alt="$t('about.photoAlt')"
-            width="900"
-            height="900"
+            width="1200"
+            height="1200"
+            quality="90"
             loading="lazy"
             class="photo-ink absolute inset-0 size-full object-cover"
           />
