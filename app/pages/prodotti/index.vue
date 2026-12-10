@@ -34,7 +34,17 @@ usePageSeo({
         <li v-for="(f, i) in families" :key="f.slug">
           <NuxtLinkLocale :to="`/prodotti/${f.slug}`" class="group block">
             <div class="relative overflow-hidden border-2 border-ink bg-cream">
-              <NuxtImg format="webp" :src="f.image" :alt="$t('prod.alt', { name: f.name })" width="700" height="467" loading="lazy" class="photo-ink aspect-[3/2] w-full object-cover transition duration-500 group-hover:scale-105" />
+              <NuxtImg
+                format="webp"
+                :src="f.image"
+                :alt="$t('prod.alt', { name: f.name })"
+                :width="f.slug === 'battiscopa' ? 900 : 700"
+                :height="f.slug === 'battiscopa' ? 600 : 467"
+                :quality="f.slug === 'battiscopa' ? 90 : undefined"
+                loading="lazy"
+                class="photo-ink aspect-[3/2] w-full object-cover transition duration-500 group-hover:scale-105"
+                :class="f.slug === 'boiserie' ? 'object-[52%_center] scale-[1.03]' : 'object-center'"
+              />
               <span class="absolute left-0 top-0 bg-ink px-2.5 py-1 font-mono text-[12px] text-white">{{ String(i + 1).padStart(2, '0') }}</span>
               <span class="absolute bottom-0 right-0 grid size-11 place-items-center bg-brand font-mono text-lg text-ink transition group-hover:bg-ink group-hover:text-white">→</span>
             </div>

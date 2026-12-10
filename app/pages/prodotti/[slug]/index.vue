@@ -81,8 +81,21 @@ watchEffect(() => {
     <section class="section-pad bg-paper">
       <div class="wrap grid gap-12 lg:grid-cols-12 lg:gap-10">
         <div class="lg:col-span-7">
-          <div class="border-2 border-ink bg-cream">
-            <NuxtImg format="webp" :src="family.image" :alt="$t('prod.alt', { name: family.name })" width="1400" height="933" fetchpriority="high" class="photo-ink aspect-[3/2] w-full object-cover" />
+          <div class="border-2 border-ink bg-cream" :class="['profili-per-quadri', 'perlinati', 'profili-per-serramenti'].includes(family.slug) ? 'mx-auto max-w-[560px]' : ''">
+            <NuxtImg
+              format="webp"
+              :src="family.image"
+              :alt="$t('prod.alt', { name: family.name })"
+              :width="['profili-per-quadri', 'perlinati'].includes(family.slug) ? 900 : family.slug === 'profili-per-serramenti' ? 800 : 1400"
+              :height="family.slug === 'perlinati' ? 1352 : family.slug === 'profili-per-quadri' ? 1204 : family.slug === 'profili-per-serramenti' ? 1200 : 933"
+              :quality="['profili-per-quadri', 'perlinati', 'profili-per-serramenti'].includes(family.slug) ? 90 : undefined"
+              fetchpriority="high"
+              class="photo-ink w-full object-cover"
+              :class="[
+                family.slug === 'perlinati' ? 'aspect-[2/3]' : ['profili-per-quadri', 'profili-per-serramenti'].includes(family.slug) ? 'aspect-[3/4]' : 'aspect-[3/2]',
+                family.slug === 'profili-per-serramenti' ? 'object-contain' : '',
+              ]"
+            />
           </div>
           <div v-if="family.gallery" class="mt-3 grid grid-cols-3 gap-3">
             <div v-for="(g, i) in family.gallery" :key="g" class="border-2 border-ink bg-cream">

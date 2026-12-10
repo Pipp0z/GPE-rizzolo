@@ -33,7 +33,7 @@ export const img = (name: string) => `/images/${name}.jpg`
 export const images = {
   hero: img('blocchetti-legno-massello-gpe-rizzolo'),
   custom: img('su-misura'),
-  essenze: img('essenze-legno-abete-pino-larice-rovere-frassino'),
+  essenze: '/images/essenze-legno-campioni.webp',
   logo: '/images/logo.png',
   logoWhite: '/images/logo-bianco.png',
 }
@@ -78,27 +78,27 @@ export interface Family {
 
 /** Struttura delle famiglie: i testi stanno nei file di traduzione (i18n/locales). */
 export const familyBase: { slug: string, image: string, cover?: string, gallery?: string[], children?: { slug: string, image: string }[] }[] = [
-  { slug: 'battiscopa', image: img('battiscopa-legno-naturale-laccato-tinto'), cover: img('cover-battiscopa') },
-  { slug: 'profili-per-quadri', image: img('profili-legno-per-cornici-quadri'), cover: img('cover-profili-per-quadri'), gallery: [img('profili-legno-cornici-quadri-2'), img('profili-legno-cornici-quadri-3'), img('profili-legno-cornici-quadri-4')] },
+  { slug: 'battiscopa', image: '/images/battiscopa.webp', cover: '/images/battiscopa.webp' },
+  { slug: 'profili-per-quadri', image: '/images/profili-quadri-cornice-paesaggio.webp', cover: '/images/profili-quadri-cornice-paesaggio.webp', gallery: [img('profili-legno-cornici-quadri-2'), img('profili-legno-cornici-quadri-3'), img('profili-legno-cornici-quadri-4')] },
   {
-    slug: 'profili-per-serramenti', image: img('profili-legno-per-serramenti'), cover: img('cover-profili-per-serramenti'),
+    slug: 'profili-per-serramenti', image: '/images/profili-serramenti-finestra.webp', cover: '/images/profili-serramenti-finestra.webp',
     children: [{ slug: 'fermavetri', image: img('fermavetri-legno-sagome') }, { slug: 'coprifili', image: img('coprifili-fermavetri-legno-serramenti') }],
   },
   {
-    slug: 'perlinati', image: img('perlinati-legno-tavole-incastro'), cover: img('cover-perlinati'),
+    slug: 'perlinati', image: '/images/perlinati-facciata.webp', cover: '/images/perlinati-facciata.webp',
     children: [{ slug: 'frangisole', image: img('frangisole-legno-larice') }, { slug: 'masselli-piallati', image: img('masselli-piallati-legno') }],
   },
-  { slug: 'profili-per-saune', image: img('frangisole-legno-larice'), cover: img('cover-profili-per-saune') },
-  { slug: 'semilavorati', image: img('masselli-piallati-legno'), cover: img('cover-semilavorati') },
+  { slug: 'profili-per-saune', image: '/images/sauna-legno-secchio.webp', cover: '/images/sauna-legno-secchio.webp' },
+  { slug: 'semilavorati', image: '/images/semilavorati.webp', cover: '/images/semilavorati.webp' },
   {
-    slug: 'profili-di-finitura', image: img('angolari-legno-essenze-tinte'), cover: img('cover-profili-di-finitura'),
+    slug: 'profili-di-finitura', image: '/images/profili-legno-finitura.webp', cover: '/images/profili-legno-finitura.webp',
     children: [
       { slug: 'profili-tondi', image: img('profili-tondi-legno') },
       { slug: 'angolari', image: img('angolari-legno-essenze-tinte') },
       { slug: 'corrimano', image: img('corrimano-legno-massello') },
     ],
   },
-  { slug: 'boiserie', image: img('boiserie-cornici-legno'), cover: img('cover-boiserie') },
+  { slug: 'boiserie', image: '/images/boiserie.webp', cover: '/images/boiserie.webp' },
 ]
 
 export const certificationImages = [

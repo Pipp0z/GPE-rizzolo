@@ -32,7 +32,7 @@ const pad = (n: number) => String(n).padStart(2, '0')
                 class="display flex-1 text-[clamp(1.9rem,4.2vw,3.4rem)] transition duration-300 group-hover:translate-x-2"
                 :class="f.slug === activeSlug ? '!text-brand-ink' : '!text-ink'"
               >{{ f.name }}</span>
-              <NuxtImg format="webp" :src="f.image" alt="" width="96" height="64" loading="lazy" class="h-12 w-[72px] shrink-0 object-cover lg:hidden" />
+              <NuxtImg format="webp" :src="f.image" alt="" width="96" height="64" loading="lazy" class="h-12 w-[72px] shrink-0 bg-cream lg:hidden" :class="f.slug === 'boiserie' ? 'object-contain' : 'object-cover'" />
               <span class="hidden font-mono text-xl text-muted transition group-hover:translate-x-1 group-hover:text-brand-ink lg:inline">→</span>
             </NuxtLinkLocale>
           </li>
@@ -41,7 +41,10 @@ const pad = (n: number) => String(n).padStart(2, '0')
         <!-- Anteprima (desktop) -->
         <div class="relative hidden lg:block">
           <div class="sticky top-28">
-            <div class="relative aspect-[4/5] overflow-hidden border-2 border-ink bg-cream shadow-[10px_10px_0_#16120e]">
+            <div
+              class="relative overflow-hidden border-2 border-ink bg-cream shadow-[10px_10px_0_#16120e]"
+              :class="active.slug === 'profili-per-saune' ? 'aspect-[9/10]' : active.slug === 'profili-per-serramenti' ? 'aspect-[3/4]' : 'aspect-[4/5]'"
+            >
               <Transition
                 mode="out-in"
                 enter-active-class="transition duration-300"
@@ -54,9 +57,11 @@ const pad = (n: number) => String(n).padStart(2, '0')
                   format="webp"
                   :src="active.image"
                   :alt="$t('prod.alt', { name: active.name })"
-                  width="900"
-                  height="1125"
+                  :width="['semilavorati', 'profili-per-quadri', 'perlinati', 'profili-per-serramenti'].includes(active.slug) ? 640 : 1200"
+                  :height="active.slug === 'semilavorati' ? 800 : active.slug === 'profili-per-quadri' ? 856 : active.slug === 'perlinati' ? 961 : active.slug === 'profili-per-serramenti' ? 960 : active.slug === 'profili-di-finitura' ? 675 : 800"
+                  :quality="90"
                   class="absolute inset-0 size-full object-cover"
+                  :class="active.slug === 'boiserie' ? 'object-left' : active.slug === 'battiscopa' ? 'object-right' : active.slug === 'profili-per-serramenti' ? 'object-contain' : 'object-center'"
                 />
               </Transition>
               <span class="absolute left-4 top-4 bg-brand px-2 py-1 font-mono text-[11px] font-medium uppercase tracking-[.12em] text-ink">{{ $t('fam.fig') }} {{ pad(families.indexOf(active) + 1) }}</span>
