@@ -19,7 +19,7 @@ const pad = (n: number) => String(n).padStart(2, '0')
       </div>
 
       <div class="grid gap-10 lg:grid-cols-[1.15fr_.85fr] lg:gap-14">
-        <ul class="border-b-2 border-ink" @mouseleave="activeSlug = activeSlug">
+        <ul class="border-b-2 border-ink">
           <li v-for="(f, i) in families" :key="f.slug" class="border-t-2 border-ink">
             <NuxtLinkLocale
               :to="`/prodotti/${f.slug}`"
