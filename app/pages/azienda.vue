@@ -24,7 +24,7 @@ usePageSeo({
     <section id="storia" class="section-pad bg-sand">
       <div class="wrap">
         <div v-reveal>
-          <p class="kicker"><b>01</b> {{ $t('hist.kicker') }}</p>
+          <!-- <p class="kicker"><b>01</b> {{ $t('hist.kicker') }}</p> -->
           <h2 class="display mt-5 text-[clamp(3rem,7vw,6rem)]">{{ $t('hist.t1') }}<br>{{ $t('hist.t2') }}</h2>
           <p class="mt-6 max-w-[620px] text-[17px] leading-[1.75]">{{ $t('hist.p') }}</p>
         </div>
@@ -44,7 +44,7 @@ usePageSeo({
     <section id="valori" class="section-pad bg-paper">
       <div class="wrap">
         <div v-reveal class="max-w-[760px]">
-          <p class="kicker"><b>02</b> {{ $t('values.kicker') }}</p>
+          <!-- <p class="kicker"><b>02</b> {{ $t('values.kicker') }}</p> -->
           <h2 class="display mt-5 text-[clamp(3rem,7vw,6rem)]">{{ $t('values.t') }}</h2>
         </div>
 
@@ -62,7 +62,7 @@ usePageSeo({
     <section id="obiettivi" class="section-pad bg-brand text-ink">
       <div class="wrap">
         <div v-reveal class="max-w-[820px]">
-          <p class="kicker !text-ink"><b class="!bg-ink !text-white">03</b> {{ $t('goals.kicker') }}</p>
+          <!-- <p class="kicker !text-ink"><b class="!bg-ink !text-white">03</b> {{ $t('goals.kicker') }}</p> -->
           <h2 class="display mt-5 text-[clamp(3rem,8vw,7rem)] !text-ink">{{ $t('goals.t1') }}<br>{{ $t('goals.t2') }}</h2>
         </div>
 
@@ -82,7 +82,7 @@ usePageSeo({
     <section class="section-pad bg-paper">
       <div class="wrap grid items-center gap-8 lg:grid-cols-12">
         <div v-reveal class="lg:col-span-7">
-          <p class="kicker"><b>04</b> {{ $t('brochure.kicker') }}</p>
+          <!-- <p class="kicker"><b>04</b> {{ $t('brochure.kicker') }}</p> -->
           <h2 class="display mt-5 text-[clamp(2.6rem,5vw,4.5rem)]">{{ $t('brochure.t') }}</h2>
           <p class="mt-4 max-w-[520px] text-[17px] leading-[1.7]">{{ $t('brochure.p') }}</p>
         </div>
