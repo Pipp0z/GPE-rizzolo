@@ -2,7 +2,7 @@
   <section id="home" class="hero-section relative flex min-h-[80svh] overflow-hidden">
     <NuxtImg
       format="webp"
-      src="/images/blocchetti-legno-massello-gpe-rizzolo.jpg"
+      :src="images.hero"
       alt=""
       width="1000"
       height="665"

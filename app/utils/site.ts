@@ -28,11 +28,13 @@ export const navLinks = [
   { key: 'certs', href: '/certificazioni' },
 ]
 
-export const img = (name: string) => `/images/${name}.jpg`
+export const img = (name: string) => `/images/${name}.webp`
 
 export const images = {
   hero: img('blocchetti-legno-massello-gpe-rizzolo'),
-  custom: img('su-misura'),
+  /** Anteprima per i link condivisi (social, WhatsApp, email): in JPG perché alcune app non gestiscono bene il WebP */
+  share: '/images/blocchetti-legno-massello-gpe-rizzolo.jpg',
+  custom: '/images/su-misura.jpg',
   essenze: '/images/essenze-legno-campioni.webp',
   logo: '/images/logo.png',
   logoWhite: '/images/logo-bianco.png',
@@ -111,8 +113,8 @@ export const familyBase: { slug: string, image: string, cover?: string, gallery?
 ]
 
 export const certificationImages = [
-  { key: 'fsc', name: 'FSC® C184281', image: '/images/cert-fsc.jpg' },
-  { key: 'iso', name: 'ISO 14001:2015', image: '/images/cert-ukas.jpg' },
+  { key: 'fsc', name: 'FSC® C184281', image: '/images/cert-fsc.webp' },
+  { key: 'iso', name: 'ISO 14001:2015', image: '/images/cert-ukas.webp' },
 ]
 
 export const brochureFiles = [

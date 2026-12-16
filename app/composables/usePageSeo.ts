@@ -10,7 +10,7 @@ interface PageSeo {
   jsonLd?: Record<string, unknown>[]
 }
 
-export function usePageSeo({ title, description, path, image = '/images/blocchetti-legno-massello-gpe-rizzolo.jpg', home = false, jsonLd = [] }: PageSeo) {
+export function usePageSeo({ title, description, path, image = images.share, home = false, jsonLd = [] }: PageSeo) {
   const siteUrl = useRuntimeConfig().public.siteUrl as string
   const localePath = useLocalePath()
   const { localeProperties } = useI18n()

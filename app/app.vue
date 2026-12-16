@@ -27,7 +27,7 @@ useHead({
       'alternateName': company.name,
       'url': siteUrl,
       'logo': `${siteUrl}${images.logo}`,
-      'image': `${siteUrl}${images.hero}`,
+      'image': `${siteUrl}${images.share}`,
       'description': t('seo.home.desc'),
       'foundingDate': String(company.since),
       'vatID': `IT${company.vat}`,
