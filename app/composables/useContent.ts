@@ -3,12 +3,21 @@ export function useContent() {
   const { t, te } = useI18n()
   const localePath = useLocalePath()
 
+  /** Esempi di produzione: chiavi ex1.s / ex1.e / ex1.f, ex2… (sezione, essenza, finitura) */
+  const examples = (k: string): SpecExample[] => {
+    const out: SpecExample[] = []
+    for (let i = 1; te(`${k}.ex${i}.s`); i++) {
+      out.push({ section: t(`${k}.ex${i}.s`), essence: t(`${k}.ex${i}.e`), finish: t(`${k}.ex${i}.f`) })
+    }
+    return out
+  }
+
   const families = computed<Family[]>(() => familyBase.map((b) => {
     const k = `families.${b.slug}`
-    // Le chiavi esistono sempre in italiano (lingua base): si contano lì.
+    // Si contano le chiavi nella lingua corrente (it ed en hanno le stesse chiavi).
     const list = (prefix: string) => {
       const out: string[] = []
-      for (let i = 1; te(`${k}.${prefix}${i}`, 'it'); i++) out.push(t(`${k}.${prefix}${i}`))
+      for (let i = 1; te(`${k}.${prefix}${i}`); i++) out.push(t(`${k}.${prefix}${i}`))
       return out
     }
     return {
@@ -22,11 +31,12 @@ export function useContent() {
       intro: t(`${k}.intro`),
       body: list('body'),
       uses: list('use'),
+      examples: examples(k),
       children: b.children?.map((c) => {
         const ck = `children.${c.slug}`
         const clist = (prefix: string) => {
           const out: string[] = []
-          for (let i = 1; te(`${ck}.${prefix}${i}`, 'it'); i++) out.push(t(`${ck}.${prefix}${i}`))
+          for (let i = 1; te(`${ck}.${prefix}${i}`); i++) out.push(t(`${ck}.${prefix}${i}`))
           return out
         }
         return {
@@ -38,6 +48,7 @@ export function useContent() {
           seoDescription: t(`${ck}.seoDescription`),
           body: clist('body'),
           uses: clist('use'),
+          examples: examples(ck),
         }
       }),
     }

@@ -183,7 +183,15 @@
   "finishes": "Finiture",
   "onRequest": "Su richiesta",
   "cert": "Certificazione",
-  "certV": "FSC® disponibile su richiesta"
+  "certV": "FSC® disponibile su richiesta",
+  "examples": "Esempi di produzione",
+  "exSection": "Sezione",
+  "exEssence": "Essenza",
+  "exFinish": "Finitura",
+  "exNote": "Misure indicative di lavorazioni già realizzate. Sezioni, lunghezze e finiture si definiscono su richiesta.",
+  "customT": "La tua misura non c’è?",
+  "customP": "Produciamo qualsiasi sezione su disegno, su campione o secondo le tue specifiche.",
+  "customCta": "Richiedi la tua misura"
  },
  "modal": {
   "title": "Scheda tecnica {name}",
@@ -335,7 +343,10 @@
    "use1": "Pavimenti in parquet e laminato",
    "use2": "Ristrutturazioni e nuove costruzioni",
    "use3": "Rivenditori e falegnamerie",
-   "use4": "Finiture colorate su richiesta"
+   "use4": "Finiture colorate su richiesta",
+   "ex1": { "s": "70 × 10 mm", "e": "Abete", "f": "Laccato bianco" },
+   "ex2": { "s": "80 × 12 mm", "e": "Rovere", "f": "Naturale" },
+   "ex3": { "s": "100 × 15 mm", "e": "Pino", "f": "Tinto noce" }
   },
   "profili-per-quadri": {
    "name": "Profili per quadri",
@@ -347,7 +358,10 @@
    "use1": "Cornici per quadri e specchi",
    "use2": "Laboratori di incorniciatura",
    "use3": "Arredo e decorazione",
-   "use4": "Sagome personalizzate su disegno"
+   "use4": "Sagome personalizzate su disegno",
+   "ex1": { "s": "20 × 15 mm", "e": "Abete", "f": "Grezzo" },
+   "ex2": { "s": "35 × 25 mm", "e": "Frassino", "f": "Levigato o tinto" },
+   "ex3": { "s": "50 × 30 mm", "e": "Pino", "f": "Grezzo da laccare" }
   },
   "profili-per-serramenti": {
    "name": "Profili per serramenti",
@@ -359,7 +373,10 @@
    "use1": "Produttori di serramenti",
    "use2": "Falegnamerie",
    "use3": "Componenti per infissi",
-   "use4": "Serie e pezzi su misura"
+   "use4": "Serie e pezzi su misura",
+   "ex1": { "s": "15 × 15 mm", "e": "Meranti", "f": "Grezzo" },
+   "ex2": { "s": "20 × 18 mm", "e": "Pino", "f": "Grezzo" },
+   "ex3": { "s": "70 × 12 mm", "e": "Abete", "f": "Laccato o tinto" }
   },
   "perlinati": {
    "name": "Perlinati",
@@ -371,7 +388,10 @@
    "use1": "Rivestimenti di pareti",
    "use2": "Soffitti in legno",
    "use3": "Frangisole e rivestimenti esterni",
-   "use4": "Falegnameria e carpenteria"
+   "use4": "Falegnameria e carpenteria",
+   "ex1": { "s": "90 × 12 mm", "e": "Abete", "f": "Grezzo" },
+   "ex2": { "s": "120 × 15 mm", "e": "Pino", "f": "Levigato" },
+   "ex3": { "s": "140 × 20 mm", "e": "Larice", "f": "Naturale" }
   },
   "profili-per-saune": {
    "name": "Profili per saune",
@@ -382,7 +402,10 @@
    "body2": "Contattaci per descriverci il tuo progetto: valutiamo insieme la soluzione più adatta.",
    "use1": "Costruttori di saune",
    "use2": "Rivestimenti e finiture",
-   "use3": "Sezioni su disegno"
+   "use3": "Sezioni su disegno",
+   "ex1": { "s": "90 × 15 mm", "e": "Abete", "f": "Grezzo" },
+   "ex2": { "s": "42 × 28 mm", "e": "Abete", "f": "Levigato" },
+   "ex3": { "s": "68 × 15 mm", "e": "Pino", "f": "Grezzo" }
   },
   "semilavorati": {
    "name": "Semilavorati",
@@ -394,7 +417,10 @@
    "use1": "Falegnamerie e industrie del legno",
    "use2": "Masselli per porte",
    "use3": "Piattine e listelli",
-   "use4": "Sezioni su misura"
+   "use4": "Sezioni su misura",
+   "ex1": { "s": "40 × 40 mm", "e": "Abete", "f": "Piallato" },
+   "ex2": { "s": "45 × 25 mm", "e": "Pino", "f": "Piallato" },
+   "ex3": { "s": "60 × 40 mm", "e": "Meranti", "f": "Piallato" }
   },
   "profili-di-finitura": {
    "name": "Profili di finitura",
@@ -406,7 +432,10 @@
    "use1": "Scale e balaustre",
    "use2": "Protezione degli spigoli",
    "use3": "Arredo e falegnameria",
-   "use4": "Colorazioni personalizzate"
+   "use4": "Colorazioni personalizzate",
+   "ex1": { "s": "Ø 20 mm", "e": "Pino", "f": "Levigato" },
+   "ex2": { "s": "25 × 25 mm", "e": "Rovere", "f": "Naturale o tinto" },
+   "ex3": { "s": "Ø 45 mm", "e": "Frassino", "f": "Tinto noce" }
   },
   "boiserie": {
    "name": "Boiserie",
@@ -418,7 +447,10 @@
    "use1": "Rivestimenti a parete",
    "use2": "Cornici per soffitti",
    "use3": "Interni residenziali e commerciali",
-   "use4": "Restauri"
+   "use4": "Restauri",
+   "ex1": { "s": "30 × 15 mm", "e": "Abete", "f": "Grezzo da laccare" },
+   "ex2": { "s": "45 × 20 mm", "e": "Pino", "f": "Laccato bianco" },
+   "ex3": { "s": "70 × 25 mm", "e": "Rovere", "f": "Naturale" }
   }
  },
  "children": {
@@ -432,7 +464,10 @@
    "use1": "Serramenti e infissi in legno",
    "use2": "Produttori di finestre e porte-finestre",
    "use3": "Falegnamerie",
-   "use4": "Sagome su disegno"
+   "use4": "Sagome su disegno",
+   "ex1": { "s": "15 × 15 mm", "e": "Meranti", "f": "Grezzo" },
+   "ex2": { "s": "18 × 12 mm", "e": "Pino", "f": "Grezzo" },
+   "ex3": { "s": "20 × 15 mm", "e": "Okumè", "f": "Grezzo o verniciato" }
   },
   "coprifili": {
    "name": "Coprifili",
@@ -444,7 +479,10 @@
    "use1": "Porte e finestre interne",
    "use2": "Ristrutturazioni e nuove costruzioni",
    "use3": "Falegnamerie e posatori",
-   "use4": "Finiture colorate su richiesta"
+   "use4": "Finiture colorate su richiesta",
+   "ex1": { "s": "50 × 10 mm", "e": "Abete", "f": "Laccato bianco" },
+   "ex2": { "s": "70 × 12 mm", "e": "Pino", "f": "Tinto noce" },
+   "ex3": { "s": "80 × 15 mm", "e": "Rovere", "f": "Naturale" }
   },
   "frangisole": {
    "name": "Frangisole",
@@ -456,7 +494,10 @@
    "use1": "Facciate e rivestimenti esterni",
    "use2": "Schermature solari",
    "use3": "Progetti di architettura",
-   "use4": "Sezioni su disegno"
+   "use4": "Sezioni su disegno",
+   "ex1": { "s": "60 × 30 mm", "e": "Larice", "f": "Impregnato" },
+   "ex2": { "s": "80 × 40 mm", "e": "Larice", "f": "Naturale" },
+   "ex3": { "s": "100 × 30 mm", "e": "Abete", "f": "Impregnato" }
   },
   "masselli-piallati": {
    "name": "Masselli piallati",
@@ -468,7 +509,10 @@
    "use1": "Falegnamerie e carpenterie",
    "use2": "Semilavorati per porte e arredo",
    "use3": "Listelli e traversi",
-   "use4": "Sezioni su misura"
+   "use4": "Sezioni su misura",
+   "ex1": { "s": "40 × 40 mm", "e": "Abete", "f": "Piallato" },
+   "ex2": { "s": "50 × 30 mm", "e": "Pino", "f": "Piallato" },
+   "ex3": { "s": "70 × 45 mm", "e": "Larice", "f": "Piallato" }
   },
   "profili-tondi": {
    "name": "Profili tondi",
@@ -480,7 +524,10 @@
    "use1": "Tondini e aste",
    "use2": "Componenti per arredo",
    "use3": "Lavorazioni torniti",
-   "use4": "Pezzi su disegno"
+   "use4": "Pezzi su disegno",
+   "ex1": { "s": "Ø 10 mm", "e": "Pino", "f": "Levigato" },
+   "ex2": { "s": "Ø 20 mm", "e": "Abete", "f": "Levigato" },
+   "ex3": { "s": "Ø 30 mm", "e": "Frassino", "f": "Naturale" }
   },
   "angolari": {
    "name": "Angolari",
@@ -492,7 +539,10 @@
    "use1": "Finiture di interni",
    "use2": "Protezione degli spigoli",
    "use3": "Arredo e falegnameria",
-   "use4": "Colorazioni personalizzate"
+   "use4": "Colorazioni personalizzate",
+   "ex1": { "s": "15 × 15 mm", "e": "Pino", "f": "Grezzo" },
+   "ex2": { "s": "25 × 25 mm", "e": "Rovere", "f": "Naturale" },
+   "ex3": { "s": "30 × 30 mm", "e": "Abete", "f": "Laccato bianco" }
   },
   "corrimano": {
    "name": "Corrimano",
@@ -504,7 +554,10 @@
    "use1": "Scale interne",
    "use2": "Balaustre e parapetti",
    "use3": "Scalifici e falegnamerie",
-   "use4": "Essenze e tinte a scelta"
+   "use4": "Essenze e tinte a scelta",
+   "ex1": { "s": "Ø 45 mm", "e": "Frassino", "f": "Naturale" },
+   "ex2": { "s": "50 × 40 mm", "e": "Rovere", "f": "Tinto noce" },
+   "ex3": { "s": "60 × 45 mm", "e": "Pino", "f": "Levigato" }
   }
  },
  "faq": {

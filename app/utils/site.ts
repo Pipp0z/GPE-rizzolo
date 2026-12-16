@@ -43,6 +43,13 @@ export interface SpecRow {
   value: string
 }
 
+/** Esempio di lavorazione realizzata (misure indicative, il resto su richiesta) */
+export interface SpecExample {
+  section: string
+  essence: string
+  finish: string
+}
+
 export interface FamilyChild {
   slug: string
   name: string
@@ -52,6 +59,7 @@ export interface FamilyChild {
   seoDescription: string
   body: string[]
   uses: string[]
+  examples: SpecExample[]
   image: string
   /** Righe della scheda tecnica: sovrascrivono/integrano quelle di default */
   specs?: SpecRow[]
@@ -69,6 +77,7 @@ export interface Family {
   intro: string
   body: string[]
   uses: string[]
+  examples: SpecExample[]
   image: string
   cover?: string
   gallery?: string[]

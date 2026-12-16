@@ -183,7 +183,15 @@
   "finishes": "Finishes",
   "onRequest": "On request",
   "cert": "Certification",
-  "certV": "FSC® available on request"
+  "certV": "FSC® available on request",
+  "examples": "Production examples",
+  "exSection": "Section",
+  "exEssence": "Wood",
+  "exFinish": "Finish",
+  "exNote": "Indicative sizes from past production. Sections, lengths and finishes are defined on request.",
+  "customT": "Can’t find your size?",
+  "customP": "We produce any section to your drawing, sample or specifications.",
+  "customCta": "Request your size"
  },
  "modal": {
   "title": "Technical sheet {name}",
@@ -335,7 +343,10 @@
    "use1": "Parquet and laminate floors",
    "use2": "Renovations and new builds",
    "use3": "Retailers and joiners",
-   "use4": "Coloured finishes on request"
+   "use4": "Coloured finishes on request",
+   "ex1": { "s": "70 × 10 mm", "e": "Fir", "f": "White lacquered" },
+   "ex2": { "s": "80 × 12 mm", "e": "Oak", "f": "Natural" },
+   "ex3": { "s": "100 × 15 mm", "e": "Pine", "f": "Walnut stained" }
   },
   "profili-per-quadri": {
    "name": "Picture frame mouldings",
@@ -347,7 +358,10 @@
    "use1": "Frames for pictures and mirrors",
    "use2": "Framing workshops",
    "use3": "Furnishing and decoration",
-   "use4": "Custom profiles from your drawing"
+   "use4": "Custom profiles from your drawing",
+   "ex1": { "s": "20 × 15 mm", "e": "Fir", "f": "Unfinished" },
+   "ex2": { "s": "35 × 25 mm", "e": "Ash", "f": "Sanded or stained" },
+   "ex3": { "s": "50 × 30 mm", "e": "Pine", "f": "Unfinished, ready to lacquer" }
   },
   "profili-per-serramenti": {
    "name": "Window & door profiles",
@@ -359,7 +373,10 @@
    "use1": "Window and door manufacturers",
    "use2": "Joinery workshops",
    "use3": "Components for window frames",
-   "use4": "Series and made-to-measure pieces"
+   "use4": "Series and made-to-measure pieces",
+   "ex1": { "s": "15 × 15 mm", "e": "Meranti", "f": "Unfinished" },
+   "ex2": { "s": "20 × 18 mm", "e": "Pine", "f": "Unfinished" },
+   "ex3": { "s": "70 × 12 mm", "e": "Fir", "f": "Lacquered or stained" }
   },
   "perlinati": {
    "name": "Tongue-and-groove boards",
@@ -371,7 +388,10 @@
    "use1": "Wall cladding",
    "use2": "Wooden ceilings",
    "use3": "Sunshades and exterior cladding",
-   "use4": "Joinery and carpentry"
+   "use4": "Joinery and carpentry",
+   "ex1": { "s": "90 × 12 mm", "e": "Fir", "f": "Unfinished" },
+   "ex2": { "s": "120 × 15 mm", "e": "Pine", "f": "Sanded" },
+   "ex3": { "s": "140 × 20 mm", "e": "Larch", "f": "Natural" }
   },
   "profili-per-saune": {
    "name": "Sauna profiles",
@@ -382,7 +402,10 @@
    "body2": "Get in touch and tell us about your project: together we will find the most suitable solution.",
    "use1": "Sauna builders",
    "use2": "Cladding and finishes",
-   "use3": "Sections to your drawing"
+   "use3": "Sections to your drawing",
+   "ex1": { "s": "90 × 15 mm", "e": "Fir", "f": "Unfinished" },
+   "ex2": { "s": "42 × 28 mm", "e": "Fir", "f": "Sanded" },
+   "ex3": { "s": "68 × 15 mm", "e": "Pine", "f": "Unfinished" }
   },
   "semilavorati": {
    "name": "Semi-finished products",
@@ -394,7 +417,10 @@
    "use1": "Joinery and wood industries",
    "use2": "Door blanks",
    "use3": "Flat strips and battens",
-   "use4": "Custom sections"
+   "use4": "Custom sections",
+   "ex1": { "s": "40 × 40 mm", "e": "Fir", "f": "Planed" },
+   "ex2": { "s": "45 × 25 mm", "e": "Pine", "f": "Planed" },
+   "ex3": { "s": "60 × 40 mm", "e": "Meranti", "f": "Planed" }
   },
   "profili-di-finitura": {
    "name": "Finishing profiles",
@@ -406,7 +432,10 @@
    "use1": "Staircases and balustrades",
    "use2": "Edge protection",
    "use3": "Furniture and joinery",
-   "use4": "Custom colours"
+   "use4": "Custom colours",
+   "ex1": { "s": "Ø 20 mm", "e": "Pine", "f": "Sanded" },
+   "ex2": { "s": "25 × 25 mm", "e": "Oak", "f": "Natural or stained" },
+   "ex3": { "s": "Ø 45 mm", "e": "Ash", "f": "Walnut stained" }
   },
   "boiserie": {
    "name": "Wall panelling",
@@ -418,7 +447,10 @@
    "use1": "Wall panelling",
    "use2": "Ceiling cornices",
    "use3": "Residential and commercial interiors",
-   "use4": "Restoration"
+   "use4": "Restoration",
+   "ex1": { "s": "30 × 15 mm", "e": "Fir", "f": "Unfinished, ready to lacquer" },
+   "ex2": { "s": "45 × 20 mm", "e": "Pine", "f": "White lacquered" },
+   "ex3": { "s": "70 × 25 mm", "e": "Oak", "f": "Natural" }
   }
  },
  "children": {
@@ -432,7 +464,10 @@
    "use1": "Wooden windows and frames",
    "use2": "Window and French-door manufacturers",
    "use3": "Joinery workshops",
-   "use4": "Profiles to your drawing"
+   "use4": "Profiles to your drawing",
+   "ex1": { "s": "15 × 15 mm", "e": "Meranti", "f": "Unfinished" },
+   "ex2": { "s": "18 × 12 mm", "e": "Pine", "f": "Unfinished" },
+   "ex3": { "s": "20 × 15 mm", "e": "Okoumé", "f": "Unfinished or painted" }
   },
   "coprifili": {
    "name": "Architraves",
@@ -444,7 +479,10 @@
    "use1": "Interior doors and windows",
    "use2": "Renovations and new builds",
    "use3": "Joiners and fitters",
-   "use4": "Coloured finishes on request"
+   "use4": "Coloured finishes on request",
+   "ex1": { "s": "50 × 10 mm", "e": "Fir", "f": "White lacquered" },
+   "ex2": { "s": "70 × 12 mm", "e": "Pine", "f": "Walnut stained" },
+   "ex3": { "s": "80 × 15 mm", "e": "Oak", "f": "Natural" }
   },
   "frangisole": {
    "name": "Sunshades",
@@ -456,7 +494,10 @@
    "use1": "Façades and exterior cladding",
    "use2": "Solar shading",
    "use3": "Architectural projects",
-   "use4": "Sections to your drawing"
+   "use4": "Sections to your drawing",
+   "ex1": { "s": "60 × 30 mm", "e": "Larch", "f": "Impregnated" },
+   "ex2": { "s": "80 × 40 mm", "e": "Larch", "f": "Natural" },
+   "ex3": { "s": "100 × 30 mm", "e": "Fir", "f": "Impregnated" }
   },
   "masselli-piallati": {
    "name": "Planed solid timber",
@@ -468,7 +509,10 @@
    "use1": "Joinery and carpentry",
    "use2": "Semi-finished parts for doors and furniture",
    "use3": "Battens and rails",
-   "use4": "Custom sections"
+   "use4": "Custom sections",
+   "ex1": { "s": "40 × 40 mm", "e": "Fir", "f": "Planed" },
+   "ex2": { "s": "50 × 30 mm", "e": "Pine", "f": "Planed" },
+   "ex3": { "s": "70 × 45 mm", "e": "Larch", "f": "Planed" }
   },
   "profili-tondi": {
    "name": "Round profiles",
@@ -480,7 +524,10 @@
    "use1": "Dowels and rods",
    "use2": "Furniture components",
    "use3": "Turned parts",
-   "use4": "Pieces to your drawing"
+   "use4": "Pieces to your drawing",
+   "ex1": { "s": "Ø 10 mm", "e": "Pine", "f": "Sanded" },
+   "ex2": { "s": "Ø 20 mm", "e": "Fir", "f": "Sanded" },
+   "ex3": { "s": "Ø 30 mm", "e": "Ash", "f": "Natural" }
   },
   "angolari": {
    "name": "Angle profiles",
@@ -492,7 +539,10 @@
    "use1": "Interior finishing",
    "use2": "Edge protection",
    "use3": "Furniture and joinery",
-   "use4": "Custom colours"
+   "use4": "Custom colours",
+   "ex1": { "s": "15 × 15 mm", "e": "Pine", "f": "Unfinished" },
+   "ex2": { "s": "25 × 25 mm", "e": "Oak", "f": "Natural" },
+   "ex3": { "s": "30 × 30 mm", "e": "Fir", "f": "White lacquered" }
   },
   "corrimano": {
    "name": "Handrails",
@@ -504,7 +554,10 @@
    "use1": "Interior staircases",
    "use2": "Balustrades and railings",
    "use3": "Stair makers and joiners",
-   "use4": "Woods and stains of your choice"
+   "use4": "Woods and stains of your choice",
+   "ex1": { "s": "Ø 45 mm", "e": "Ash", "f": "Natural" },
+   "ex2": { "s": "50 × 40 mm", "e": "Oak", "f": "Walnut stained" },
+   "ex3": { "s": "60 × 45 mm", "e": "Pine", "f": "Sanded" }
   }
  },
  "faq": {

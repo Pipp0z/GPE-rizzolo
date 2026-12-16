@@ -57,7 +57,7 @@ watchEffect(() => {
             <p v-for="p in child.body" :key="p">{{ p }}</p>
           </div>
 
-          <SpecSheet class="mt-10" :rows="specSheet()" />
+          <SpecSheet class="mt-10" :rows="specSheet()" :examples="child.examples" :quote-to="{ path: '/contatti', query: { prodotto: family.slug, dettaglio: child.name } }" />
 
           <h2 class="display mt-10 text-[32px]">{{ $t('prod.uses') }}</h2>
           <ul class="mt-3 grid gap-2 text-[16px]">
