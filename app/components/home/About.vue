@@ -15,7 +15,7 @@ const facts = computed(() => [
       <div v-if="showHeading" v-reveal class="lg:col-span-6">
         <!-- <p class="kicker"><b>05</b> {{ $t('about.kicker') }}</p> -->
         <p class="mt-4 font-mono text-[12px] uppercase tracking-[.14em] text-muted">{{ $t('about.sub') }}</p>
-        <p class="display mt-4 select-none text-[clamp(8rem,22vw,20rem)] leading-[.8] text-transparent [-webkit-text-stroke:2px_#16120e]">{{ company.since }}</p>
+        <p class="display mt-4 select-none text-[clamp(8rem,22vw,20rem)] leading-[.8] text-transparent [-webkit-text-stroke:3.5px_#16120e]">{{ company.since }}</p>
         <p class="display mt-6 max-w-[520px] !text-ink text-[clamp(2rem,3.4vw,3rem)]">{{ $t('about.h') }}</p>
       </div>
 
