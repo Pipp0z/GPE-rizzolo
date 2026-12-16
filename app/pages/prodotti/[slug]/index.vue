@@ -29,7 +29,7 @@ watchEffect(() => {
     image: f.image,
     jsonLd: [
       breadcrumbLd([{ name: t('crumb.home'), path: '/' }, { name: t('nav.products'), path: '/prodotti' }, { name: f.name, path }]),
-      faqLd(faq(f.name)),
+      faqLd(faq(f.faqs)),
     ],
   })
 })
@@ -151,7 +151,7 @@ watchEffect(() => {
       </div>
     </section>
 
-    <ProductFaq :items="faq(family.name)" />
+    <ProductFaq :items="faq(family.faqs)" />
     <HomeContactCta />
   </div>
 </template>

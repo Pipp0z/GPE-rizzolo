@@ -346,7 +346,13 @@
    "use4": "Coloured finishes on request",
    "ex1": { "s": "70 × 10 mm", "e": "Fir", "f": "White lacquered" },
    "ex2": { "s": "80 × 12 mm", "e": "Oak", "f": "Natural" },
-   "ex3": { "s": "100 × 15 mm", "e": "Pine", "f": "Walnut stained" }
+   "ex3": { "s": "100 × 15 mm", "e": "Pine", "f": "Walnut stained" },
+   "faq1q": "Do you supply pre-lacquered or stained skirting boards?",
+   "faq1a": "Yes. As well as natural wood, we produce skirting boards lacquered white, walnut-stained or in custom colours. The finish is agreed when quoting.",
+   "faq2q": "Can I get skirting boards matching my architraves and doors?",
+   "faq2a": "Yes. We can produce skirting boards and architraves in the same wood and finish, so floor, doors and windows match.",
+   "faq3q": "Can you reproduce an existing skirting board?",
+   "faq3a": "Yes. From a sample or a drawing of the section we reproduce the existing profile: useful in renovations, when only part of a room needs to be replaced or completed."
   },
   "profili-per-quadri": {
    "name": "Picture frame mouldings",
@@ -361,7 +367,13 @@
    "use4": "Custom profiles from your drawing",
    "ex1": { "s": "20 × 15 mm", "e": "Fir", "f": "Unfinished" },
    "ex2": { "s": "35 × 25 mm", "e": "Ash", "f": "Sanded or stained" },
-   "ex3": { "s": "50 × 30 mm", "e": "Pine", "f": "Unfinished, ready to lacquer" }
+   "ex3": { "s": "50 × 30 mm", "e": "Pine", "f": "Unfinished, ready to lacquer" },
+   "faq1q": "Do you supply framing workshops?",
+   "faq1a": "Yes. We supply framing workshops, companies and designers with mouldings in lengths, ready to be cut and assembled. Quantities and sections are agreed on request.",
+   "faq2q": "Can you reproduce a frame from a sample?",
+   "faq2a": "Yes. From a sample or a drawing we create the profile and reproduce it in the wood of your choice, also to replace or complete existing frames.",
+   "faq3q": "Are the mouldings supplied raw or finished?",
+   "faq3a": "We can supply them unfinished, ready for your own finish, or sanded or stained. Let us know in your request how you plan to use them."
   },
   "profili-per-serramenti": {
    "name": "Window & door profiles",
@@ -376,7 +388,13 @@
    "use4": "Series and made-to-measure pieces",
    "ex1": { "s": "15 × 15 mm", "e": "Meranti", "f": "Unfinished" },
    "ex2": { "s": "20 × 18 mm", "e": "Pine", "f": "Unfinished" },
-   "ex3": { "s": "70 × 12 mm", "e": "Fir", "f": "Lacquered or stained" }
+   "ex3": { "s": "70 × 12 mm", "e": "Fir", "f": "Lacquered or stained" },
+   "faq1q": "Which profiles do you make for windows and doors?",
+   "faq1a": "We produce glazing beads and architraves in many shapes and sections, as well as custom profiles for window and door frames, in sizes and finishes agreed with the customer.",
+   "faq2q": "Can you make profiles for existing windows?",
+   "faq2a": "Yes. From a sample of the profile or a drawing we reproduce the shape, so you can complete or replace parts of existing windows and doors.",
+   "faq3q": "Which woods do you use for window profiles?",
+   "faq3a": "Any wood, for example meranti, pine, larch or oak. The same wood as the window frame is usually chosen: we can help you pick the best option."
   },
   "perlinati": {
    "name": "Tongue-and-groove boards",
@@ -391,7 +409,13 @@
    "use4": "Joinery and carpentry",
    "ex1": { "s": "90 × 12 mm", "e": "Fir", "f": "Unfinished" },
    "ex2": { "s": "120 × 15 mm", "e": "Pine", "f": "Sanded" },
-   "ex3": { "s": "140 × 20 mm", "e": "Larch", "f": "Natural" }
+   "ex3": { "s": "140 × 20 mm", "e": "Larch", "f": "Natural" },
+   "faq1q": "What is tongue and groove panelling used for?",
+   "faq1a": "Mainly for cladding interior walls and ceilings. The interlocking boards make installation easier and give a continuous, even surface.",
+   "faq2q": "Do you also have solutions for outdoor use?",
+   "faq2a": "Yes. For façades and exterior cladding we offer brise-soleil profiles, in woods suited to outdoor use such as larch.",
+   "faq3q": "Is the panelling supplied raw or finished?",
+   "faq3a": "It can be supplied unfinished, sanded or with a finish on request. Wood, section and finish are defined according to your project."
   },
   "profili-per-saune": {
    "name": "Sauna profiles",
@@ -405,7 +429,13 @@
    "use3": "Sections to your drawing",
    "ex1": { "s": "90 × 15 mm", "e": "Fir", "f": "Unfinished" },
    "ex2": { "s": "42 × 28 mm", "e": "Fir", "f": "Sanded" },
-   "ex3": { "s": "68 × 15 mm", "e": "Pine", "f": "Unfinished" }
+   "ex3": { "s": "68 × 15 mm", "e": "Pine", "f": "Unfinished" },
+   "faq1q": "Which wood is best for a sauna?",
+   "faq1a": "It depends on the project and how the sauna will be used. We work with any wood: tell us about your project and we will choose the right one together.",
+   "faq2q": "Can you make sauna profiles to drawing?",
+   "faq2a": "Yes. We make profiles in the section your project needs, from a drawing, a sample or your specifications.",
+   "faq3q": "Do you supply sauna builders?",
+   "faq3a": "Yes. We supply sauna builders and joineries, for new builds as well as renovations and replacements."
   },
   "semilavorati": {
    "name": "Semi-finished products",
@@ -420,7 +450,13 @@
    "use4": "Custom sections",
    "ex1": { "s": "40 × 40 mm", "e": "Fir", "f": "Planed" },
    "ex2": { "s": "45 × 25 mm", "e": "Pine", "f": "Planed" },
-   "ex3": { "s": "60 × 40 mm", "e": "Meranti", "f": "Planed" }
+   "ex3": { "s": "60 × 40 mm", "e": "Meranti", "f": "Planed" },
+   "faq1q": "Which semi-finished products do you make?",
+   "faq1a": "Battens, flat strips, solid blocks for doors and sections of all kinds, ready for the next steps of your production.",
+   "faq2q": "Can you prepare specific sizes for our production?",
+   "faq2a": "Yes. We prepare sections, lengths and woods to suit your production process.",
+   "faq3q": "Do you handle repeat orders?",
+   "faq3a": "Yes. We handle both one-off requests and series supplies: quantities and delivery times are agreed together."
   },
   "profili-di-finitura": {
    "name": "Finishing profiles",
@@ -435,7 +471,13 @@
    "use4": "Custom colours",
    "ex1": { "s": "Ø 20 mm", "e": "Pine", "f": "Sanded" },
    "ex2": { "s": "25 × 25 mm", "e": "Oak", "f": "Natural or stained" },
-   "ex3": { "s": "Ø 45 mm", "e": "Ash", "f": "Walnut stained" }
+   "ex3": { "s": "Ø 45 mm", "e": "Ash", "f": "Walnut stained" },
+   "faq1q": "What do finishing profiles include?",
+   "faq1a": "Round profiles, corner profiles and handrails, to complete furniture, stairs and interiors. Each one has its own page on this site.",
+   "faq2q": "Do you make coloured finishing profiles?",
+   "faq2a": "Yes. As well as natural wood, we make stained profiles or profiles in custom colours, agreed when quoting.",
+   "faq3q": "Can they match other profiles?",
+   "faq3a": "Yes. We can produce them in the same wood and colour as skirting boards, architraves or wall panelling, for a coordinated finish."
   },
   "boiserie": {
    "name": "Wall panelling",
@@ -450,7 +492,13 @@
    "use4": "Restoration",
    "ex1": { "s": "30 × 15 mm", "e": "Fir", "f": "Unfinished, ready to lacquer" },
    "ex2": { "s": "45 × 20 mm", "e": "Pine", "f": "White lacquered" },
-   "ex3": { "s": "70 × 25 mm", "e": "Oak", "f": "Natural" }
+   "ex3": { "s": "70 × 25 mm", "e": "Oak", "f": "Natural" },
+   "faq1q": "What kind of wall panelling do you make?",
+   "faq1a": "Wooden mouldings and trims for walls and ceilings, from simple modern lines to richer, classic decoration.",
+   "faq2q": "Can you reproduce existing mouldings for a restoration?",
+   "faq2a": "Yes. From a sample or a survey we reproduce the original moulding, so missing or damaged parts can be completed or replaced.",
+   "faq3q": "Are the mouldings supplied ready to paint?",
+   "faq3a": "We can supply them unfinished, ready to be lacquered or painted on site, or already finished in the wood and colour you need."
   }
  },
  "children": {
@@ -467,7 +515,13 @@
    "use4": "Profiles to your drawing",
    "ex1": { "s": "15 × 15 mm", "e": "Meranti", "f": "Unfinished" },
    "ex2": { "s": "18 × 12 mm", "e": "Pine", "f": "Unfinished" },
-   "ex3": { "s": "20 × 15 mm", "e": "Okoumé", "f": "Unfinished or painted" }
+   "ex3": { "s": "20 × 15 mm", "e": "Okoumé", "f": "Unfinished or painted" },
+   "faq1q": "Can you reproduce the glazing beads of an existing window?",
+   "faq1a": "Yes. From a sample or a drawing we recreate the shape and reproduce it, so you can replace or complete the original glazing beads.",
+   "faq2q": "How are the glazing beads supplied?",
+   "faq2a": "In lengths, ready to be cut and fitted. Section, wood and quantity are agreed when quoting.",
+   "faq3q": "Which woods do you use for glazing beads?",
+   "faq3a": "Any wood. The same wood as the window is usually chosen, so bead and frame look the same."
   },
   "coprifili": {
    "name": "Architraves",
@@ -482,7 +536,13 @@
    "use4": "Coloured finishes on request",
    "ex1": { "s": "50 × 10 mm", "e": "Fir", "f": "White lacquered" },
    "ex2": { "s": "70 × 12 mm", "e": "Pine", "f": "Walnut stained" },
-   "ex3": { "s": "80 × 15 mm", "e": "Oak", "f": "Natural" }
+   "ex3": { "s": "80 × 15 mm", "e": "Oak", "f": "Natural" },
+   "faq1q": "What is the difference between architraves and glazing beads?",
+   "faq1a": "Architraves cover the joint between the frame and the wall and finish the opening; glazing beads hold the glass inside the window frame.",
+   "faq2q": "Do you make coloured architraves?",
+   "faq2a": "Yes. As well as natural wood, we make them lacquered white, walnut-stained or in custom colours.",
+   "faq3q": "Can I get architraves matching the skirting boards?",
+   "faq3a": "Yes. Architraves and skirting boards can be made in the same wood and finish, for a consistent look throughout the room."
   },
   "frangisole": {
    "name": "Sunshades",
@@ -497,7 +557,13 @@
    "use4": "Sections to your drawing",
    "ex1": { "s": "60 × 30 mm", "e": "Larch", "f": "Impregnated" },
    "ex2": { "s": "80 × 40 mm", "e": "Larch", "f": "Natural" },
-   "ex3": { "s": "100 × 30 mm", "e": "Fir", "f": "Impregnated" }
+   "ex3": { "s": "100 × 30 mm", "e": "Fir", "f": "Impregnated" },
+   "faq1q": "Which wood is suitable for brise-soleil?",
+   "faq1a": "Outdoors you need woods that stand up to the weather, such as larch. We will help you choose based on the project and exposure.",
+   "faq2q": "Can you make the section specified by the architect?",
+   "faq2a": "Yes. We develop the section that suits the architectural project, starting from the designer’s drawings or a sample.",
+   "faq3q": "Are the brise-soleil profiles treated for outdoor use?",
+   "faq3a": "Treatment is agreed when quoting, depending on the chosen wood and the exposure of the façade."
   },
   "masselli-piallati": {
    "name": "Planed solid timber",
@@ -512,7 +578,13 @@
    "use4": "Custom sections",
    "ex1": { "s": "40 × 40 mm", "e": "Fir", "f": "Planed" },
    "ex2": { "s": "50 × 30 mm", "e": "Pine", "f": "Planed" },
-   "ex3": { "s": "70 × 45 mm", "e": "Larch", "f": "Planed" }
+   "ex3": { "s": "70 × 45 mm", "e": "Larch", "f": "Planed" },
+   "faq1q": "What are planed solid timbers?",
+   "faq1a": "Solid wood joists and battens with planed, smooth surfaces, ready for further processing.",
+   "faq2q": "What sizes are available?",
+   "faq2a": "Many sections and lengths, defined on request to suit your production needs.",
+   "faq3q": "Which woods do you use?",
+   "faq3a": "Various woods, for example fir, pine and larch. Other woods on request."
   },
   "profili-tondi": {
    "name": "Round profiles",
@@ -527,7 +599,13 @@
    "use4": "Pieces to your drawing",
    "ex1": { "s": "Ø 10 mm", "e": "Pine", "f": "Sanded" },
    "ex2": { "s": "Ø 20 mm", "e": "Fir", "f": "Sanded" },
-   "ex3": { "s": "Ø 30 mm", "e": "Ash", "f": "Natural" }
+   "ex3": { "s": "Ø 30 mm", "e": "Ash", "f": "Natural" },
+   "faq1q": "Which diameters do you make?",
+   "faq1a": "Many diameters and lengths, defined according to your drawing or sample.",
+   "faq2q": "Do you also machine the ends?",
+   "faq2a": "Yes. Round profiles can also be supplied with shaped ends and other additional machining, on request.",
+   "faq3q": "What are round profiles used for?",
+   "faq3a": "For dowels and rods, furniture components and turned parts made to drawing."
   },
   "angolari": {
    "name": "Angle profiles",
@@ -542,7 +620,13 @@
    "use4": "Custom colours",
    "ex1": { "s": "15 × 15 mm", "e": "Pine", "f": "Unfinished" },
    "ex2": { "s": "25 × 25 mm", "e": "Oak", "f": "Natural" },
-   "ex3": { "s": "30 × 30 mm", "e": "Fir", "f": "White lacquered" }
+   "ex3": { "s": "30 × 30 mm", "e": "Fir", "f": "White lacquered" },
+   "faq1q": "What are wooden corner profiles for?",
+   "faq1a": "They finish and protect the corners of walls, furniture and stairs, hiding joints and edges.",
+   "faq2q": "Do you make stained corner profiles?",
+   "faq2a": "Yes. We make them natural or stained, including custom colours and dedicated series.",
+   "faq3q": "What sizes are available?",
+   "faq3a": "We make corner profiles in many sections; the size of each side is defined on request."
   },
   "corrimano": {
    "name": "Handrails",
@@ -557,20 +641,18 @@
    "use4": "Woods and stains of your choice",
    "ex1": { "s": "Ø 45 mm", "e": "Ash", "f": "Natural" },
    "ex2": { "s": "50 × 40 mm", "e": "Oak", "f": "Walnut stained" },
-   "ex3": { "s": "60 × 45 mm", "e": "Pine", "f": "Sanded" }
+   "ex3": { "s": "60 × 45 mm", "e": "Pine", "f": "Sanded" },
+   "faq1q": "Which handrail shapes do you make?",
+   "faq1a": "Many ergonomic shapes for indoor stairs and balustrades, also to drawing or from a sample.",
+   "faq2q": "Which woods and shades are available?",
+   "faq2a": "Various woods and shades, from light natural to dark walnut. The colour is agreed when quoting.",
+   "faq3q": "Do you supply staircase makers and joineries?",
+   "faq3a": "Yes. We supply staircase makers, joineries and contractors, including dedicated lengths and sections."
   }
  },
  "faq": {
   "title": "Frequently asked questions",
-  "1q": "{name}: can I order them made to measure?",
-  "1a": "Yes. We produce to your drawing, sample or specifications, in any agreed section and length.",
-  "2q": "Which woods do you work with?",
-  "2a": "In any kind of wood, for example fir, pine, larch, meranti, okoumé, oak and ash. Other woods on request.",
-  "3q": "Where are they made?",
-  "3a": "All production takes place at our site in Santa Giustina in Colle, in the province of Padua.",
-  "4q": "Do you have FSC®-certified products?",
-  "4a": "Yes, FSC®-certified products are available on request.",
-  "5q": "How can I request a quote?",
-  "5a": "Fill in the form with product, wood and quantity, or call us on {phone}. We will reply as soon as possible."
+  "quoteQ": "How can I request a quote?",
+  "quoteA": "Fill in the form with product, wood and quantity, or call us on {phone}. We will reply as soon as possible."
  }
 }

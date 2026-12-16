@@ -29,7 +29,7 @@ watchEffect(() => {
         { name: f.name, path: `/prodotti/${f.slug}` },
         { name: c.name, path },
       ]),
-      faqLd(faq(c.name)),
+      faqLd(faq(c.faqs)),
     ],
   })
 })
@@ -100,7 +100,7 @@ watchEffect(() => {
       </div>
     </section>
 
-    <ProductFaq :items="faq(child.name)" />
+    <ProductFaq :items="faq(child.faqs)" />
     <HomeContactCta />
   </div>
 </template>

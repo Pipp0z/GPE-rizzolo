@@ -12,6 +12,13 @@ export function useContent() {
     return out
   }
 
+  /** FAQ del prodotto: chiavi faq1q / faq1a, faq2q… */
+  const faqList = (k: string): FaqItem[] => {
+    const out: FaqItem[] = []
+    for (let i = 1; te(`${k}.faq${i}q`); i++) out.push({ q: t(`${k}.faq${i}q`), a: t(`${k}.faq${i}a`) })
+    return out
+  }
+
   const families = computed<Family[]>(() => familyBase.map((b) => {
     const k = `families.${b.slug}`
     // Si contano le chiavi nella lingua corrente (it ed en hanno le stesse chiavi).
@@ -32,6 +39,7 @@ export function useContent() {
       body: list('body'),
       uses: list('use'),
       examples: examples(k),
+      faqs: faqList(k),
       children: b.children?.map((c) => {
         const ck = `children.${c.slug}`
         const clist = (prefix: string) => {
@@ -49,6 +57,7 @@ export function useContent() {
           body: clist('body'),
           uses: clist('use'),
           examples: examples(ck),
+          faqs: faqList(ck),
         }
       }),
     }
@@ -70,10 +79,11 @@ export function useContent() {
     text: t(`cert.${c.key}`),
     alt: t(`cert.${c.key}Alt`),
   })))
-  const faq = (name: string) => [1, 2, 3, 4, 5].map(n => ({
-    q: t(`faq.${n}q`, { name }),
-    a: t(`faq.${n}a`, { phone: company.phone }),
-  }))
+  /** FAQ del prodotto + domanda generale sul preventivo */
+  const faq = (items: FaqItem[]): FaqItem[] => [
+    ...items,
+    { q: t('faq.quoteQ'), a: t('faq.quoteA', { phone: company.phone }) },
+  ]
   const brochures = computed(() => brochureFiles.map(b => ({ label: t(`brochure.${b.key}`), href: b.href })))
 
   /** Scheda tecnica di default, integrata dalle righe specifiche del prodotto. */

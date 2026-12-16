@@ -45,6 +45,11 @@ export interface SpecRow {
   value: string
 }
 
+export interface FaqItem {
+  q: string
+  a: string
+}
+
 /** Esempio di lavorazione realizzata (misure indicative, il resto su richiesta) */
 export interface SpecExample {
   section: string
@@ -62,6 +67,8 @@ export interface FamilyChild {
   body: string[]
   uses: string[]
   examples: SpecExample[]
+  /** Domande frequenti specifiche del prodotto */
+  faqs: FaqItem[]
   image: string
   /** Righe della scheda tecnica: sovrascrivono/integrano quelle di default */
   specs?: SpecRow[]
@@ -80,6 +87,8 @@ export interface Family {
   body: string[]
   uses: string[]
   examples: SpecExample[]
+  /** Domande frequenti specifiche del prodotto */
+  faqs: FaqItem[]
   image: string
   cover?: string
   gallery?: string[]
