@@ -1,6 +1,9 @@
 import tailwindcss from '@tailwindcss/vite'
 
 const baseURL = process.env.NUXT_APP_BASE_URL || '/'
+// URL pubblico completo (con l'eventuale sottocartella) e solo dominio: site-config e i18n aggiungono già la sottocartella da soli
+const siteUrl = process.env.NUXT_PUBLIC_SITE_URL || 'https://www.gperizzolo.it'
+const siteOrigin = new URL(siteUrl).origin
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -13,7 +16,7 @@ export default defineNuxtConfig({
   },
 
   site: {
-    url: process.env.NUXT_PUBLIC_SITE_URL || 'https://www.gperizzolo.it',
+    url: siteOrigin,
     name: 'G.P.E. Rizzolo',
     defaultLocale: 'it'
   },
@@ -29,7 +32,7 @@ export default defineNuxtConfig({
       to: 'info@gperizzolo.it'
     },
     public: {
-      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://www.gperizzolo.it'
+      siteUrl
     }
   },
 
@@ -37,7 +40,7 @@ export default defineNuxtConfig({
     defaultLocale: 'it',
     strategy: 'prefix_except_default',
     detectBrowserLanguage: false,
-    baseUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://www.gperizzolo.it',
+    baseUrl: siteOrigin,
     locales: [
       { code: 'it', language: 'it-IT', name: 'Italiano', file: 'it.json' },
       { code: 'en', language: 'en-GB', name: 'English', file: 'en.json' },
@@ -45,6 +48,9 @@ export default defineNuxtConfig({
       // { code: 'de', language: 'de-DE', name: 'Deutsch', file: 'de.json' },
     ],
   },
+
+  // robots.txt vale solo alla radice del dominio: in una sottocartella (GitHub Pages) non va generato
+  robots: { robotsTxt: baseURL === '/' },
 
   sitemap: {
     sources: ['/api/__sitemap__/urls'],
@@ -69,14 +75,14 @@ export default defineNuxtConfig({
 
   // Redirect permanenti dagli URL del vecchio sito WordPress
   routeRules: {
-    '/chi-siamo': { redirect: { to: '/azienda', statusCode: 301 } },
-    '/chi-siamo/': { redirect: { to: '/azienda', statusCode: 301 } },
-    '/la-nostra-produzione': { redirect: { to: '/prodotti', statusCode: 301 } },
-    '/la-nostra-produzione/': { redirect: { to: '/prodotti', statusCode: 301 } },
-    '/news': { redirect: { to: '/', statusCode: 301 } },
-    '/news/': { redirect: { to: '/', statusCode: 301 } },
-    '/lazienda-gpe-rizzolo-snc-profili-in-legno-di-qualita-dal-1960-31010-fratte-di-santa-giustina-in-colle-pd-profili-per-quadri-angolari-battiscopa-masselli-vari-corrimano-realizzazioni-speciali-varie-pro': { redirect: { to: '/azienda', statusCode: 301 } },
-    '/lazienda-gpe-rizzolo-snc-profili-in-legno-di-qualita-dal-1960-31010-fratte-di-santa-giustina-in-colle-pd-profili-per-quadri-angolari-battiscopa-masselli-vari-corrimano-realizzazioni-speciali-varie-pro/': { redirect: { to: '/azienda', statusCode: 301 } },
+    '/chi-siamo': { redirect: { to: `${baseURL}azienda`, statusCode: 301 } },
+    '/chi-siamo/': { redirect: { to: `${baseURL}azienda`, statusCode: 301 } },
+    '/la-nostra-produzione': { redirect: { to: `${baseURL}prodotti`, statusCode: 301 } },
+    '/la-nostra-produzione/': { redirect: { to: `${baseURL}prodotti`, statusCode: 301 } },
+    '/news': { redirect: { to: `${baseURL}`, statusCode: 301 } },
+    '/news/': { redirect: { to: `${baseURL}`, statusCode: 301 } },
+    '/lazienda-gpe-rizzolo-snc-profili-in-legno-di-qualita-dal-1960-31010-fratte-di-santa-giustina-in-colle-pd-profili-per-quadri-angolari-battiscopa-masselli-vari-corrimano-realizzazioni-speciali-varie-pro': { redirect: { to: `${baseURL}azienda`, statusCode: 301 } },
+    '/lazienda-gpe-rizzolo-snc-profili-in-legno-di-qualita-dal-1960-31010-fratte-di-santa-giustina-in-colle-pd-profili-per-quadri-angolari-battiscopa-masselli-vari-corrimano-realizzazioni-speciali-varie-pro/': { redirect: { to: `${baseURL}azienda`, statusCode: 301 } },
   },
 
   app: {

@@ -18,7 +18,7 @@ const { certifications } = useContent()
           v-for="c in certifications"
           :key="c.name"
           v-reveal
-          :href="c.image"
+          :href="c.href"
           target="_blank"
           rel="noopener"
           class="group block border-2 border-ink bg-paper p-4 transition hover:-translate-y-1 hover:shadow-[8px_8px_0_#ee7623]"

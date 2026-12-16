@@ -2,6 +2,9 @@
 export function useContent() {
   const { t, te } = useI18n()
   const localePath = useLocalePath()
+  /** Percorso di un file in public/ con la sottocartella del sito (es. /GPE-rizzolo/ su GitHub Pages) */
+  const baseURL = useRuntimeConfig().app.baseURL
+  const asset = (path: string) => `${baseURL.replace(/\/$/, '')}${path}`
 
   /** Esempi di produzione: chiavi ex1.s / ex1.e / ex1.f, ex2… (sezione, essenza, finitura) */
   const examples = (k: string): SpecExample[] => {
@@ -76,6 +79,7 @@ export function useContent() {
   const certifications = computed(() => certificationImages.map(c => ({
     name: c.name,
     image: c.image,
+    href: asset(c.image),
     text: t(`cert.${c.key}`),
     alt: t(`cert.${c.key}Alt`),
   })))
@@ -84,7 +88,7 @@ export function useContent() {
     ...items,
     { q: t('faq.quoteQ'), a: t('faq.quoteA', { phone: company.phone }) },
   ]
-  const brochures = computed(() => brochureFiles.map(b => ({ label: t(`brochure.${b.key}`), href: b.href })))
+  const brochures = computed(() => brochureFiles.map(b => ({ label: t(`brochure.${b.key}`), href: asset(b.href) })))
 
   /** Scheda tecnica di default, integrata dalle righe specifiche del prodotto. */
   function specSheet(extra: SpecRow[] = []): SpecRow[] {
@@ -104,5 +108,5 @@ export function useContent() {
     return rows
   }
 
-  return { families, familyBySlug, nav, essences, otherProducts, steps, history, values, goals, certifications, brochures, faq, specSheet, localePath }
+  return { asset, families, familyBySlug, nav, essences, otherProducts, steps, history, values, goals, certifications, brochures, faq, specSheet, localePath }
 }

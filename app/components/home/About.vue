@@ -5,7 +5,7 @@ const { t } = useI18n()
 const facts = computed(() => [
   { value: '3', label: t('fact.1') },
   { value: '6', label: t('fact.2') },
-  { value: '1', label: t('fact.3') },
+  { value: `${new Date().getFullYear() - company.since}`, label: t('fact.3') },
 ])
 </script>
 
