@@ -55,11 +55,11 @@
  },
  "trust": {
   "1": "Anno di fondazione",
-  "2v": "Tutte",
   "2": "Le essenze di legno",
-  "3v": "Locale",
   "3": "Tutta la produzione a Santa Giustina in Colle",
-  "4": "Prodotti certificati su richiesta"
+  "4": "Prodotti certificati su richiesta",
+  "2v": "Tutte",
+  "3v": "Locale"
  },
  "fam": {
   "kicker": "Prodotti",
@@ -96,13 +96,59 @@
   "fig": "Fig. — Dal disegno al pezzo",
   "cta": "Parliamo del tuo progetto →"
  },
+ "cpage": {
+  "intro": "Profili in legno realizzati sulla tua misura: dal disegno, dal campione o da una semplice idea, in qualsiasi essenza.",
+  "startT1": "Da dove",
+  "startT2": "si parte.",
+  "startP": "Non serve un progetto completo: basta uno di questi punti di partenza. Al resto pensiamo insieme.",
+  "way1t": "Un disegno",
+  "way1": "Il disegno della sezione con le misure principali.",
+  "way2t": "Un campione",
+  "way2": "Un pezzo del profilo da riprodurre: ideale nelle ristrutturazioni e nei restauri, quando bisogna integrare o sostituire una parte.",
+  "way3t": "Un’idea",
+  "way3": "Ci descrivi l’uso e le misure che ti servono: valutiamo insieme la sagoma più adatta.",
+  "needT": "Cosa indicare nella richiesta",
+  "need1": "Sezione e sagoma del profilo",
+  "need2": "Essenza di legno",
+  "need3": "Finitura",
+  "need4": "Lunghezze e quantità",
+  "need5": "Uso previsto e tempi",
+  "capT1": "Qualsiasi essenza,",
+  "capT2": "qualsiasi sezione.",
+  "capP": "Produciamo su misura in asta, in serie o su disegno, con la stessa cura per il pezzo singolo e per la fornitura continuativa.",
+  "qty": "Quantità",
+  "qtyV": "Dalle richieste singole alle forniture in serie",
+  "essV": "Abete, pino, larice, meranti, okumè, rovere, frassino e altre essenze su richiesta",
+  "finV": "Grezzo, piallato, levigato, laccato, tinto o con colorazione personalizzata",
+  "famT": "Anche su misura",
+  "famP": "Ogni famiglia del nostro catalogo può essere prodotta nelle tue misure.",
+  "faq1q": "Potete riprodurre un profilo esistente?",
+  "faq1a": "Sì. Partendo da un campione o da un disegno ricaviamo la sagoma e la riproduciamo nell’essenza che preferisci: utile nelle ristrutturazioni e nei restauri, quando bisogna integrare o sostituire solo una parte.",
+  "faq2q": "In quali essenze lavorate?",
+  "faq2a": "In qualsiasi essenza di legno, ad esempio abete, pino, larice, meranti, okumè, rovere e frassino. Se non sai quale scegliere, valutiamo insieme la più adatta all’uso.",
+  "faq3q": "Producete anche piccole quantità?",
+  "faq3a": "Seguiamo sia richieste singole sia forniture in serie: quantità e tempi di consegna si concordano insieme in fase di preventivo.",
+  "faq4q": "I profili su misura sono forniti già rifiniti?",
+  "faq4a": "Possiamo fornirli grezzi, pronti per la tua finitura, oppure levigati, laccati, tinti o con colorazioni personalizzate.",
+  "faq5q": "Potete fornire legno certificato FSC®?",
+  "faq5a": "Sì. Siamo certificati FSC® (C184281) e i prodotti certificati sono disponibili su richiesta.",
+  "galT1": "Pezzi unici,",
+  "galT2": "non da catalogo.",
+  "galP": "Alcuni lavori realizzati su richiesta: ogni pezzo nasce dall’esigenza di un cliente.",
+  "gal1": "Portabottiglie in legno",
+  "gal2": "Doghe per panchina",
+  "gal3": "Aste tornite con blocchetti",
+  "gal4": "Componenti forati",
+  "gal5": "Blocchi tinti e lavorati",
+  "essMore": "Altre su richiesta"
+ },
  "step": {
-  "1t": "Ci racconti l'idea",
   "1": "Disegno, campione o esigenza produttiva.",
-  "2t": "Valutiamo insieme",
   "2": "Confronto tecnico e definizione della richiesta.",
-  "3t": "Prende forma",
-  "3": "Una soluzione pensata per il tuo progetto."
+  "3": "Una soluzione pensata per il tuo progetto.",
+  "1t": "Ci racconti l'idea",
+  "2t": "Valutiamo insieme",
+  "3t": "Prende forma"
  },
  "about": {
   "kicker": "L’azienda",
@@ -236,11 +282,15 @@
   },
   "company": {
    "title": "L’azienda: storia, valori e obiettivi",
-    "desc": "Scopri G.P.E. Rizzolo, azienda familiare specializzata dal 1960 nella profilatura in asta e nella produzione di profili in legno su misura a Santa Giustina in Colle (PD)."
+   "desc": "Scopri G.P.E. Rizzolo, azienda familiare specializzata dal 1960 nella profilatura in asta e nella produzione di profili in legno su misura a Santa Giustina in Colle (PD)."
   },
   "certs": {
    "title": "Certificazioni FSC® e ISO 14001",
    "desc": "G.P.E. Rizzolo è certificata FSC® (C184281) e ISO 14001:2015 (UKAS). Prodotti in legno certificati FSC® disponibili su richiesta."
+  },
+  "custom": {
+   "title": "Profili in legno su misura",
+   "desc": "Profili in legno su misura: partiamo dal tuo disegno, da un campione o da un'idea, valutiamo insieme il profilo e lo realizziamo. G.P.E. Rizzolo, dal 1960."
   },
   "privacy": {
    "title": "Informativa privacy",
@@ -252,22 +302,22 @@
   "companyIntro": "Dal 1960 una storia familiare costruita sulla qualità del legno, sull’esperienza artigianale e sull’attenzione alle persone."
  },
  "hist": {
+  "1": "Inizia a Santa Giustina in Colle la produzione di profili in legno.",
+  "2": "Il mestiere e i suoi valori vengono tramandati di padre in figlio.",
+  "3": "I figli portano avanti l’azienda, tra filosofia del passato e innovazione.",
+  "4": "Con i nipoti entra la terza generazione: tradizione e sguardo al futuro.",
   "kicker": "La nostra storia",
   "t1": "Dal 1960,",
   "t2": "di padre in figlio.",
   "p": "Passione, esperienza, qualità, serietà, puntualità e dedizione sono i sei punti cardine tramandati da papà Guerrino ai figli Paolo ed Elio e oggi ai nipoti, su cui G.P.E. Rizzolo si fonda.",
   "1l": "1960",
   "1t": "Nasce G.P.E. Rizzolo",
-  "1": "Inizia a Santa Giustina in Colle la produzione di profili in legno.",
   "2l": "Prima generazione",
   "2t": "Guerrino",
-  "2": "Il mestiere e i suoi valori vengono tramandati di padre in figlio.",
   "3l": "Seconda generazione",
   "3t": "Paolo ed Elio",
-  "3": "I figli portano avanti l’azienda, tra filosofia del passato e innovazione.",
   "4l": "Oggi",
-  "4t": "I nipoti",
-  "4": "Con i nipoti entra la terza generazione: tradizione e sguardo al futuro."
+  "4t": "I nipoti"
  },
  "values": {
   "kicker": "I nostri valori",
@@ -275,16 +325,16 @@
  },
  "value": {
   "1": "Passione",
-  "1t": "Il legno è il nostro mestiere da oltre sessant’anni, e si vede nei dettagli.",
   "2": "Esperienza",
-  "2t": "Tre generazioni di competenza nella profilatura in asta.",
   "3": "Qualità",
-  "3t": "Precisione e accuratezza delle finiture, su qualsiasi essenza.",
   "4": "Serietà",
-  "4t": "Ascoltiamo, ci impegniamo e manteniamo quello che promettiamo.",
   "5": "Puntualità",
-  "5t": "Rispettiamo i tempi concordati, perché i tuoi tempi sono i nostri.",
   "6": "Dedizione",
+  "1t": "Il legno è il nostro mestiere da oltre sessant’anni, e si vede nei dettagli.",
+  "2t": "Tre generazioni di competenza nella profilatura in asta.",
+  "3t": "Precisione e accuratezza delle finiture, su qualsiasi essenza.",
+  "4t": "Ascoltiamo, ci impegniamo e manteniamo quello che promettiamo.",
+  "5t": "Rispettiamo i tempi concordati, perché i tuoi tempi sono i nostri.",
   "6t": "Ogni richiesta, standard o su disegno, riceve la stessa cura."
  },
  "goals": {
@@ -294,12 +344,12 @@
  },
  "goal": {
   "1": "Soddisfazione del cliente",
-  "1t": "Ogni prodotto nasce con un solo obiettivo: soddisfare chi lo ordina.",
   "2": "Tradizione e innovazione",
-  "2t": "Restiamo saldi alla filosofia del passato, con un occhio attento alle innovazioni tecnologiche e al futuro.",
   "3": "Su misura come standard",
-  "3t": "Trasformare disegni, campioni e idee in profili precisi, in qualsiasi essenza di legno.",
   "4": "Legno responsabile",
+  "1t": "Ogni prodotto nasce con un solo obiettivo: soddisfare chi lo ordina.",
+  "2t": "Restiamo saldi alla filosofia del passato, con un occhio attento alle innovazioni tecnologiche e al futuro.",
+  "3t": "Trasformare disegni, campioni e idee in profili precisi, in qualsiasi essenza di legno.",
   "4t": "Lavorare nel rispetto dell’ambiente, con prodotti certificati FSC® disponibili su richiesta."
  },
  "brochure": {
@@ -344,9 +394,21 @@
    "use2": "Ristrutturazioni e nuove costruzioni",
    "use3": "Rivenditori e falegnamerie",
    "use4": "Finiture colorate su richiesta",
-   "ex1": { "s": "70 × 10 mm", "e": "Abete", "f": "Laccato bianco" },
-   "ex2": { "s": "80 × 12 mm", "e": "Rovere", "f": "Naturale" },
-   "ex3": { "s": "100 × 15 mm", "e": "Pino", "f": "Tinto noce" },
+   "ex1": {
+    "s": "70 × 10 mm",
+    "e": "Abete",
+    "f": "Laccato bianco"
+   },
+   "ex2": {
+    "s": "80 × 12 mm",
+    "e": "Rovere",
+    "f": "Naturale"
+   },
+   "ex3": {
+    "s": "100 × 15 mm",
+    "e": "Pino",
+    "f": "Tinto noce"
+   },
    "faq1q": "Fornite battiscopa già laccati o tinti?",
    "faq1a": "Sì. Oltre al legno al naturale produciamo battiscopa laccati bianchi, tinti noce o con colorazioni personalizzate. La finitura si concorda in fase di preventivo.",
    "faq2q": "Posso avere battiscopa coordinati con coprifili e porte?",
@@ -365,9 +427,21 @@
    "use2": "Laboratori di incorniciatura",
    "use3": "Arredo e decorazione",
    "use4": "Sagome personalizzate su disegno",
-   "ex1": { "s": "20 × 15 mm", "e": "Abete", "f": "Grezzo" },
-   "ex2": { "s": "35 × 25 mm", "e": "Frassino", "f": "Levigato o tinto" },
-   "ex3": { "s": "50 × 30 mm", "e": "Pino", "f": "Grezzo da laccare" },
+   "ex1": {
+    "s": "20 × 15 mm",
+    "e": "Abete",
+    "f": "Grezzo"
+   },
+   "ex2": {
+    "s": "35 × 25 mm",
+    "e": "Frassino",
+    "f": "Levigato o tinto"
+   },
+   "ex3": {
+    "s": "50 × 30 mm",
+    "e": "Pino",
+    "f": "Grezzo da laccare"
+   },
    "faq1q": "Lavorate per laboratori di incorniciatura?",
    "faq1a": "Sì. Forniamo laboratori di incorniciatura, aziende e progettisti con profili in asta pronti per essere tagliati e assemblati. Quantità e sezioni si concordano in base alla richiesta.",
    "faq2q": "Potete riprodurre una cornice partendo da un campione?",
@@ -386,9 +460,21 @@
    "use2": "Falegnamerie",
    "use3": "Componenti per infissi",
    "use4": "Serie e pezzi su misura",
-   "ex1": { "s": "15 × 15 mm", "e": "Meranti", "f": "Grezzo" },
-   "ex2": { "s": "20 × 18 mm", "e": "Pino", "f": "Grezzo" },
-   "ex3": { "s": "70 × 12 mm", "e": "Abete", "f": "Laccato o tinto" },
+   "ex1": {
+    "s": "15 × 15 mm",
+    "e": "Meranti",
+    "f": "Grezzo"
+   },
+   "ex2": {
+    "s": "20 × 18 mm",
+    "e": "Pino",
+    "f": "Grezzo"
+   },
+   "ex3": {
+    "s": "70 × 12 mm",
+    "e": "Abete",
+    "f": "Laccato o tinto"
+   },
    "faq1q": "Quali profili producete per i serramenti?",
    "faq1a": "Produciamo fermavetri e coprifili in diverse sagome e sezioni, oltre a profili su misura per infissi, in dimensioni e finiture concordate con il cliente.",
    "faq2q": "Potete produrre profili per serramenti già esistenti?",
@@ -407,9 +493,21 @@
    "use2": "Soffitti in legno",
    "use3": "Frangisole e rivestimenti esterni",
    "use4": "Falegnameria e carpenteria",
-   "ex1": { "s": "90 × 12 mm", "e": "Abete", "f": "Grezzo" },
-   "ex2": { "s": "120 × 15 mm", "e": "Pino", "f": "Levigato" },
-   "ex3": { "s": "140 × 20 mm", "e": "Larice", "f": "Naturale" },
+   "ex1": {
+    "s": "90 × 12 mm",
+    "e": "Abete",
+    "f": "Grezzo"
+   },
+   "ex2": {
+    "s": "120 × 15 mm",
+    "e": "Pino",
+    "f": "Levigato"
+   },
+   "ex3": {
+    "s": "140 × 20 mm",
+    "e": "Larice",
+    "f": "Naturale"
+   },
    "faq1q": "Per cosa si usano i perlinati?",
    "faq1a": "Soprattutto per rivestire pareti e soffitti interni. Le tavole a incastro rendono la posa più semplice e danno una superficie continua e uniforme.",
    "faq2q": "Avete soluzioni anche per l’esterno?",
@@ -427,9 +525,21 @@
    "use1": "Costruttori di saune",
    "use2": "Rivestimenti e finiture",
    "use3": "Sezioni su disegno",
-   "ex1": { "s": "90 × 15 mm", "e": "Abete", "f": "Grezzo" },
-   "ex2": { "s": "42 × 28 mm", "e": "Abete", "f": "Levigato" },
-   "ex3": { "s": "68 × 15 mm", "e": "Pino", "f": "Grezzo" },
+   "ex1": {
+    "s": "90 × 15 mm",
+    "e": "Abete",
+    "f": "Grezzo"
+   },
+   "ex2": {
+    "s": "42 × 28 mm",
+    "e": "Abete",
+    "f": "Levigato"
+   },
+   "ex3": {
+    "s": "68 × 15 mm",
+    "e": "Pino",
+    "f": "Grezzo"
+   },
    "faq1q": "Quale essenza è più adatta per una sauna?",
    "faq1a": "Dipende dal progetto e dall’uso. Lavoriamo qualsiasi essenza: raccontaci il progetto e valutiamo insieme quella più adatta.",
    "faq2q": "Potete produrre profili per saune su disegno?",
@@ -448,9 +558,21 @@
    "use2": "Masselli per porte",
    "use3": "Piattine e listelli",
    "use4": "Sezioni su misura",
-   "ex1": { "s": "40 × 40 mm", "e": "Abete", "f": "Piallato" },
-   "ex2": { "s": "45 × 25 mm", "e": "Pino", "f": "Piallato" },
-   "ex3": { "s": "60 × 40 mm", "e": "Meranti", "f": "Piallato" },
+   "ex1": {
+    "s": "40 × 40 mm",
+    "e": "Abete",
+    "f": "Piallato"
+   },
+   "ex2": {
+    "s": "45 × 25 mm",
+    "e": "Pino",
+    "f": "Piallato"
+   },
+   "ex3": {
+    "s": "60 × 40 mm",
+    "e": "Meranti",
+    "f": "Piallato"
+   },
    "faq1q": "Quali semilavorati producete?",
    "faq1a": "Listelli, piattine, masselli per porte e sezioni di vario tipo, pronti per le lavorazioni successive del tuo ciclo produttivo.",
    "faq2q": "Potete preparare misure specifiche per la nostra produzione?",
@@ -469,9 +591,21 @@
    "use2": "Protezione degli spigoli",
    "use3": "Arredo e falegnameria",
    "use4": "Colorazioni personalizzate",
-   "ex1": { "s": "Ø 20 mm", "e": "Pino", "f": "Levigato" },
-   "ex2": { "s": "25 × 25 mm", "e": "Rovere", "f": "Naturale o tinto" },
-   "ex3": { "s": "Ø 45 mm", "e": "Frassino", "f": "Tinto noce" },
+   "ex1": {
+    "s": "Ø 20 mm",
+    "e": "Pino",
+    "f": "Levigato"
+   },
+   "ex2": {
+    "s": "25 × 25 mm",
+    "e": "Rovere",
+    "f": "Naturale o tinto"
+   },
+   "ex3": {
+    "s": "Ø 45 mm",
+    "e": "Frassino",
+    "f": "Tinto noce"
+   },
    "faq1q": "Cosa comprendono i profili di finitura?",
    "faq1a": "Profili tondi, angolari e corrimano, per completare arredi, scale e interni. Ogni profilo ha la sua scheda dedicata in questa pagina.",
    "faq2q": "Producete profili di finitura colorati?",
@@ -490,9 +624,21 @@
    "use2": "Cornici per soffitti",
    "use3": "Interni residenziali e commerciali",
    "use4": "Restauri",
-   "ex1": { "s": "30 × 15 mm", "e": "Abete", "f": "Grezzo da laccare" },
-   "ex2": { "s": "45 × 20 mm", "e": "Pino", "f": "Laccato bianco" },
-   "ex3": { "s": "70 × 25 mm", "e": "Rovere", "f": "Naturale" },
+   "ex1": {
+    "s": "30 × 15 mm",
+    "e": "Abete",
+    "f": "Grezzo da laccare"
+   },
+   "ex2": {
+    "s": "45 × 20 mm",
+    "e": "Pino",
+    "f": "Laccato bianco"
+   },
+   "ex3": {
+    "s": "70 × 25 mm",
+    "e": "Rovere",
+    "f": "Naturale"
+   },
    "faq1q": "Che tipo di boiserie realizzate?",
    "faq1a": "Cornici e modanature in legno per pareti e soffitti, dal dettaglio lineare e moderno alla decorazione più ricca e classica.",
    "faq2q": "Potete riprodurre cornici esistenti per un restauro?",
@@ -513,9 +659,21 @@
    "use2": "Produttori di finestre e porte-finestre",
    "use3": "Falegnamerie",
    "use4": "Sagome su disegno",
-   "ex1": { "s": "15 × 15 mm", "e": "Meranti", "f": "Grezzo" },
-   "ex2": { "s": "18 × 12 mm", "e": "Pino", "f": "Grezzo" },
-   "ex3": { "s": "20 × 15 mm", "e": "Okumè", "f": "Grezzo o verniciato" },
+   "ex1": {
+    "s": "15 × 15 mm",
+    "e": "Meranti",
+    "f": "Grezzo"
+   },
+   "ex2": {
+    "s": "18 × 12 mm",
+    "e": "Pino",
+    "f": "Grezzo"
+   },
+   "ex3": {
+    "s": "20 × 15 mm",
+    "e": "Okumè",
+    "f": "Grezzo o verniciato"
+   },
    "faq1q": "Potete riprodurre i fermavetri di un serramento esistente?",
    "faq1a": "Sì. Da un campione o da un disegno ricaviamo la sagoma e la riproduciamo, così da sostituire o integrare i fermavetri originali.",
    "faq2q": "Come vengono forniti i fermavetri?",
@@ -534,9 +692,21 @@
    "use2": "Ristrutturazioni e nuove costruzioni",
    "use3": "Falegnamerie e posatori",
    "use4": "Finiture colorate su richiesta",
-   "ex1": { "s": "50 × 10 mm", "e": "Abete", "f": "Laccato bianco" },
-   "ex2": { "s": "70 × 12 mm", "e": "Pino", "f": "Tinto noce" },
-   "ex3": { "s": "80 × 15 mm", "e": "Rovere", "f": "Naturale" },
+   "ex1": {
+    "s": "50 × 10 mm",
+    "e": "Abete",
+    "f": "Laccato bianco"
+   },
+   "ex2": {
+    "s": "70 × 12 mm",
+    "e": "Pino",
+    "f": "Tinto noce"
+   },
+   "ex3": {
+    "s": "80 × 15 mm",
+    "e": "Rovere",
+    "f": "Naturale"
+   },
    "faq1q": "Che differenza c’è tra coprifili e fermavetri?",
    "faq1a": "Il coprifilo copre il giunto tra serramento e muro e rifinisce l’apertura; il fermavetro invece trattiene il vetro all’interno del serramento.",
    "faq2q": "Producete coprifili colorati?",
@@ -555,9 +725,21 @@
    "use2": "Schermature solari",
    "use3": "Progetti di architettura",
    "use4": "Sezioni su disegno",
-   "ex1": { "s": "60 × 30 mm", "e": "Larice", "f": "Impregnato" },
-   "ex2": { "s": "80 × 40 mm", "e": "Larice", "f": "Naturale" },
-   "ex3": { "s": "100 × 30 mm", "e": "Abete", "f": "Impregnato" },
+   "ex1": {
+    "s": "60 × 30 mm",
+    "e": "Larice",
+    "f": "Impregnato"
+   },
+   "ex2": {
+    "s": "80 × 40 mm",
+    "e": "Larice",
+    "f": "Naturale"
+   },
+   "ex3": {
+    "s": "100 × 30 mm",
+    "e": "Abete",
+    "f": "Impregnato"
+   },
    "faq1q": "Quale essenza è adatta ai frangisole?",
    "faq1a": "Per l’esterno si usano essenze resistenti agli agenti atmosferici, come il larice. Valutiamo insieme la scelta in base al progetto e all’esposizione.",
    "faq2q": "Potete realizzare la sezione indicata dal progettista?",
@@ -576,9 +758,21 @@
    "use2": "Semilavorati per porte e arredo",
    "use3": "Listelli e traversi",
    "use4": "Sezioni su misura",
-   "ex1": { "s": "40 × 40 mm", "e": "Abete", "f": "Piallato" },
-   "ex2": { "s": "50 × 30 mm", "e": "Pino", "f": "Piallato" },
-   "ex3": { "s": "70 × 45 mm", "e": "Larice", "f": "Piallato" },
+   "ex1": {
+    "s": "40 × 40 mm",
+    "e": "Abete",
+    "f": "Piallato"
+   },
+   "ex2": {
+    "s": "50 × 30 mm",
+    "e": "Pino",
+    "f": "Piallato"
+   },
+   "ex3": {
+    "s": "70 × 45 mm",
+    "e": "Larice",
+    "f": "Piallato"
+   },
    "faq1q": "Cosa sono i masselli piallati?",
    "faq1a": "Travetti e listelli in legno pieno con le superfici piallate e lisce, pronti per le lavorazioni successive.",
    "faq2q": "In che misure sono disponibili?",
@@ -597,9 +791,21 @@
    "use2": "Componenti per arredo",
    "use3": "Lavorazioni tornite",
    "use4": "Pezzi su disegno",
-   "ex1": { "s": "Ø 10 mm", "e": "Pino", "f": "Levigato" },
-   "ex2": { "s": "Ø 20 mm", "e": "Abete", "f": "Levigato" },
-   "ex3": { "s": "Ø 30 mm", "e": "Frassino", "f": "Naturale" },
+   "ex1": {
+    "s": "Ø 10 mm",
+    "e": "Pino",
+    "f": "Levigato"
+   },
+   "ex2": {
+    "s": "Ø 20 mm",
+    "e": "Abete",
+    "f": "Levigato"
+   },
+   "ex3": {
+    "s": "Ø 30 mm",
+    "e": "Frassino",
+    "f": "Naturale"
+   },
    "faq1q": "Che diametri producete?",
    "faq1a": "Diversi diametri e lunghezze, definiti in base al tuo disegno o campione.",
    "faq2q": "Fate anche lavorazioni sulle teste?",
@@ -618,9 +824,21 @@
    "use2": "Protezione degli spigoli",
    "use3": "Arredo e falegnameria",
    "use4": "Colorazioni personalizzate",
-   "ex1": { "s": "15 × 15 mm", "e": "Pino", "f": "Grezzo" },
-   "ex2": { "s": "25 × 25 mm", "e": "Rovere", "f": "Naturale" },
-   "ex3": { "s": "30 × 30 mm", "e": "Abete", "f": "Laccato bianco" },
+   "ex1": {
+    "s": "15 × 15 mm",
+    "e": "Pino",
+    "f": "Grezzo"
+   },
+   "ex2": {
+    "s": "25 × 25 mm",
+    "e": "Rovere",
+    "f": "Naturale"
+   },
+   "ex3": {
+    "s": "30 × 30 mm",
+    "e": "Abete",
+    "f": "Laccato bianco"
+   },
    "faq1q": "A cosa servono gli angolari in legno?",
    "faq1a": "Rifiniscono e proteggono gli spigoli di pareti, arredi e scale, nascondendo giunte e bordi.",
    "faq2q": "Producete angolari tinti?",
@@ -639,9 +857,21 @@
    "use2": "Balaustre e parapetti",
    "use3": "Scalifici e falegnamerie",
    "use4": "Essenze e tinte a scelta",
-   "ex1": { "s": "Ø 45 mm", "e": "Frassino", "f": "Naturale" },
-   "ex2": { "s": "50 × 40 mm", "e": "Rovere", "f": "Tinto noce" },
-   "ex3": { "s": "60 × 45 mm", "e": "Pino", "f": "Levigato" },
+   "ex1": {
+    "s": "Ø 45 mm",
+    "e": "Frassino",
+    "f": "Naturale"
+   },
+   "ex2": {
+    "s": "50 × 40 mm",
+    "e": "Rovere",
+    "f": "Tinto noce"
+   },
+   "ex3": {
+    "s": "60 × 45 mm",
+    "e": "Pino",
+    "f": "Levigato"
+   },
    "faq1q": "Che sagome di corrimano producete?",
    "faq1a": "Diverse sagome ergonomiche per scale interne e balaustre, anche su disegno o partendo da un campione.",
    "faq2q": "In quali essenze e tonalità sono disponibili?",

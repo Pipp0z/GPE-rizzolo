@@ -23,7 +23,7 @@ export const socials = [
 
 export const navLinks = [
   { key: 'products', href: '/prodotti' },
-  { key: 'custom', href: '/#su-misura' },
+  { key: 'custom', href: '/su-misura' },
   { key: 'company', href: '/azienda' },
   { key: 'certs', href: '/certificazioni' },
 ]

@@ -97,6 +97,11 @@ a('seo.certs.desc', 'G.P.E. Rizzolo è certificata FSC® (C184281) e ISO 14001:2
   'G.P.E. Rizzolo is FSC® (C184281) and ISO 14001:2015 (UKAS) certified. FSC®-certified wood products available on request.',
   'G.P.E. Rizzolo est certifiée FSC® (C184281) et ISO 14001:2015 (UKAS). Produits en bois certifiés FSC® disponibles sur demande.',
   'G.P.E. Rizzolo ist nach FSC® (C184281) und ISO 14001:2015 (UKAS) zertifiziert. FSC®-zertifizierte Holzprodukte auf Anfrage.')
+a('seo.custom.title', 'Profili in legno su misura', 'Custom-made wood profiles', 'Profilés en bois sur mesure', 'Holzprofile nach Maß')
+a('seo.custom.desc', "Profili in legno su misura: partiamo dal tuo disegno, da un campione o da un'idea, valutiamo insieme il profilo e lo realizziamo. G.P.E. Rizzolo, dal 1960.",
+  'Made-to-measure wood profiles: we start from your drawing, a sample or an idea, assess the profile together and produce it. G.P.E. Rizzolo, since 1960.',
+  "Profilés en bois sur mesure : nous partons de votre plan, d'un échantillon ou d'une idée, évaluons le profil ensemble et le réalisons. G.P.E. Rizzolo, depuis 1960.",
+  'Holzprofile nach Maß: Wir gehen von Ihrer Zeichnung, einem Muster oder einer Idee aus, prüfen das Profil gemeinsam und fertigen es. G.P.E. Rizzolo, seit 1960.')
 a('seo.privacy.title', 'Informativa privacy', 'Privacy notice', 'Politique de confidentialité', 'Datenschutzerklärung')
 a('seo.privacy.desc', 'Informativa sul trattamento dei dati personali raccolti tramite il sito di G.P.E. Rizzolo.', 'Information on the processing of personal data collected through the G.P.E. Rizzolo website.', 'Informations sur le traitement des données personnelles collectées via le site de G.P.E. Rizzolo.', 'Informationen zur Verarbeitung personenbezogener Daten über die Website von G.P.E. Rizzolo.')
 a('page.company', 'Tre generazioni di legno', 'Three generations of wood', 'Trois générations de bois', 'Drei Generationen Holz')
