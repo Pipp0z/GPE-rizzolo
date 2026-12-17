@@ -13,7 +13,7 @@ const props = withDefaults(defineProps<{
 const paths: Record<ProfileShape, string> = {
   cornice: 'M14 78 V56 Q14 52 17 50 L66 14 Q72 10 78 12 L92 18 V30 H110 Q130 30 130 50 V62 H146 V78 Z',
   // Battiscopa (dal disegno, coricato): naso arrotondato a sinistra, piccola gola, raccordo fino al piano, smusso in basso a destra
-  battiscopa: 'M14 78 C15 67.8 22 58.4 31.6 58.4 C35 58.4 36.5 61.7 39 61.4 C41.5 58.9 43 54.2 45.5 51.3 C48 48.4 51.5 44.5 58 44 H146 V60.5 L139.9 78 Z',
+  battiscopa: 'M14 78 C15 67.8 22 58.4 31.6 58.4 C35 58.4 36.5 61.7 39 61.4 C41.5 58.9 43 54.2 45.5 51.3 C48 48.4 51.5 44.5 58 44 H146 V55 L129 78 Z',
   // Corrimano (dal disegno, reso simmetrico): testa arrotondata, fianchi con strozzatura, due piedini e scanalatura sotto
   corrimano: 'M80 75 H49.5 V78 H38.9 Q32.8 78 32.8 72 V66 C32.8 60 41.4 57 41.4 48.5 C41.4 41 34.3 37 34.3 30.3 C34.3 25 37.5 21.5 42.9 19.6 C50 17 62 14 80 14 C98 14 110 17 117.1 19.6 C122.5 21.5 125.7 25 125.7 30.3 C125.7 37 118.6 41 118.6 48.5 C118.6 57 127.2 60 127.2 66 V72 Q127.2 78 121.1 78 H110.5 V75 Z',
   // Fermavetro (dal disegno): profilo alto e stretto, testa arrotondata, gradino a destra, fianco sinistro sagomato
