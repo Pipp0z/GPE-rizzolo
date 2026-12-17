@@ -15,7 +15,8 @@ const paths: Record<ProfileShape, string> = {
   // Battiscopa (dal disegno, coricato): naso arrotondato a sinistra, piccola gola, raccordo fino al piano, smusso in basso a destra
   battiscopa: 'M14 78 C15 67.8 22 58.4 31.6 58.4 C35 58.4 36.5 61.7 39 61.4 C41.5 58.9 43 54.2 45.5 51.3 C48 48.4 51.5 44.5 58 44 H146 V60.5 L139.9 78 Z',
   corrimano: 'M22 58 Q22 20 80 20 Q138 20 138 58 L138 64 H112 V78 H48 V64 H22 Z',
-  fermavetro: 'M30 78 V26 Q30 18 38 18 H84 Q94 18 94 28 V78 Z',
+  // Fermavetro (dal disegno): profilo alto e stretto, testa arrotondata, gradino a destra, fianco sinistro sagomato
+  fermavetro: 'M76 78 H56 Q54 78 54 76 V58 L60 51 Q64 46.5 69.5 44 C72 40.5 73.5 35 74 31.5 Q74.5 29 77 28.5 Q80 28 80.5 25 C82 18.5 88 16 95 16 C101 16 106.5 18 106.5 23 V33.5 H98 V76.5 Q98 78 96.5 78 Z',
   // Coprifilo / serramento: piatto, angoli superiori arrotondati, scanalatura poco profonda al centro del lato inferiore
   coprifilo: 'M14 78 V51 Q14 44 21 44 H139 Q146 44 146 51 V78 H118 V70.2 H44 V78 Z',
   // Perlinato (dal disegno): maschio a sinistra, femmina a destra, smussi sugli spigoli superiori
@@ -37,8 +38,12 @@ const paths: Record<ProfileShape, string> = {
 const d = computed(() => paths[props.shape])
 const sketch = computed(() => props.shape === 'schizzo')
 /** Quota verticale (B): parte dal punto più alto del profilo (i profili bassi non arrivano a 14) */
-const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 44, battiscopa: 44, perlinato: 44, massello: 44, frangisole: 44 }
+const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 44, battiscopa: 44, perlinato: 44, massello: 44, frangisole: 44, fermavetro: 16 }
 const top = computed(() => TOPS[props.shape] ?? 14)
+/** Profili stretti: le quote seguono la larghezza reale [sinistra, destra] invece di 14–146 */
+const SIDES: Partial<Record<ProfileShape, [number, number]>> = { fermavetro: [54, 106.5] }
+const left = computed(() => SIDES[props.shape]?.[0] ?? 14)
+const right = computed(() => SIDES[props.shape]?.[1] ?? 146)
 /** Id unico della maschera dello schizzo (più disegni nella stessa pagina) */
 const maskId = `sketch-${useId()}`
 </script>
@@ -62,12 +67,12 @@ const maskId = `sketch-${useId()}`
     <path v-if="shape === 'tondo'" d="M80 40 V88 M56 64 H104" pathLength="1" class="draw" :stroke="dim" stroke-width=".5" stroke-dasharray="2 1.5" />
     <!-- Quote -->
     <g :stroke="dim" stroke-width=".6" fill="none">
-      <path d="M12 90 H148 M12 87 V93 M148 87 V93" pathLength="1" class="draw draw-late" />
-      <path :d="`M156 ${top} V78 M153 ${top} H159 M153 78 H159`" pathLength="1" class="draw draw-late" />
+      <path :d="`M${left - 2} 90 H${right + 2} M${left - 2} 87 V93 M${right + 2} 87 V93`" pathLength="1" class="draw draw-late" />
+      <path :d="`M${right + 10} ${top} V78 M${right + 7} ${top} H${right + 13} M${right + 7} 78 H${right + 13}`" pathLength="1" class="draw draw-late" />
     </g>
     <g :fill="dim" font-family="'JetBrains Mono', monospace" font-size="5" class="fade-late">
-      <text x="80" y="98" text-anchor="middle">{{ sketch ? '?' : 'A' }}</text>
-      <text x="162" :y="(top + 78) / 2"text-anchor="middle" dominant-baseline="middle">{{ sketch ? '?' : 'B' }}</text>
+      <text :x="(left + right) / 2" y="98" text-anchor="middle">{{ sketch ? '?' : 'A' }}</text>
+      <text :x="right + 16" :y="(top + 78) / 2" text-anchor="middle" dominant-baseline="middle">{{ sketch ? '?' : 'B' }}</text>
     </g>
   </svg>
 </template>
