@@ -886,17 +886,18 @@
   "quoteA": "Fill in the form with product, wood and quantity, or call us on {phone}. We will reply as soon as possible."
  },
  "world": {
-  "t1": "From the Veneto",
-  "t2": "to Europe.",
-  "p": "From Santa Giustina in Colle our wood profiles reach companies in Italy and seven other European countries.",
+  "t1": "From Veneto",
+  "t2": "without borders.",
+  "p": "Our wood profiles ready to reach new markets.",
   "home": "Headquarters and production",
   "road": "By road",
   "sea": "By sea",
   "replay": "Replay the journey",
-  "aria": "Animated map of the routes from Santa Giustina in Colle to France, Germany, Austria, the Netherlands, Poland, North Macedonia and the United Kingdom.",
+  "aria": "Animated map of the routes from Santa Giustina in Colle to France, Spain, Germany, Austria, the Netherlands, Poland, North Macedonia and the United Kingdom.",
   "c": {
    "it": "Italy",
    "fr": "France",
+   "es": "Spain",
    "de": "Germany",
    "at": "Austria",
    "nl": "Netherlands",

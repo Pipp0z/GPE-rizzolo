@@ -163,6 +163,7 @@ const via = {
 /** Paesi in cui lavoriamo, nell'ordine in cui si animano sulla mappa */
 export const exportCountries: ExportCountry[] = [
   { key: 'fr', iso: '250', dest: [2.35, 48.86], legs: [{ mode: 'truck', points: [mapOrigin, via.verona, via.milano, [7.69, 45.07], [6.67, 45.2], [4.84, 45.76], [3.08, 46.99], [2.35, 48.86]] }] },
+  { key: 'es', iso: '724', dest: [-3.7, 40.42], legs: [{ mode: 'truck', points: [mapOrigin, via.verona, via.milano, [8.93, 44.41], [7.27, 43.7], [3.88, 43.61], [2.17, 41.39], [-0.88, 41.65], [-3.7, 40.42]] }] },
   { key: 'de', iso: '276', dest: [13.4, 52.52], legs: [{ mode: 'truck', points: [mapOrigin, via.trento, via.brennero, via.monaco, [11.08, 49.45], [12.37, 51.34], [13.4, 52.52]] }] },
   { key: 'at', iso: '040', dest: [16.37, 48.21], legs: [{ mode: 'truck', points: [mapOrigin, via.udine, [13.85, 46.61], [15.44, 47.07], [16.37, 48.21]] }] },
   { key: 'nl', iso: '528', dest: [4.9, 52.37], legs: [{ mode: 'truck', points: [mapOrigin, via.trento, via.brennero, via.monaco, [9.18, 48.78], [8.68, 50.11], [6.96, 50.94], [5.12, 52.09], [4.9, 52.37]] }] },
