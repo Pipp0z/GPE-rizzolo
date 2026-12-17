@@ -131,5 +131,51 @@ export const brochureFiles = [
   { key: 'en', href: '/docs/brochure-gpe-en.pdf' },
 ]
 
+/** [longitudine, latitudine] */
+export type LonLat = [number, number]
+
+export interface RouteLeg {
+  mode: 'truck' | 'ship'
+  /** Tappe in ordine: le rotte seguono le direttrici stradali, non la linea d'aria */
+  points: LonLat[]
+}
+
+export interface ExportCountry {
+  /** Chiave dei testi (world.c.<key>) */
+  key: string
+  /** Codice ISO numerico (id dei paesi nella mappa) */
+  iso: string
+  /** Punto d'arrivo sulla mappa */
+  dest: LonLat
+  legs: RouteLeg[]
+}
+
+/** Sede e punto di partenza delle rotte (Santa Giustina in Colle, PD) */
+export const mapOrigin: LonLat = [11.9, 45.57]
+export const homeCountry = { key: 'it', iso: '380' }
+
+// Tappe intermedie comuni
+const via = {
+  verona: [10.99, 45.44], milano: [9.19, 45.46], trento: [11.12, 46.07], brennero: [11.5, 47.0],
+  monaco: [11.58, 48.14], udine: [13.24, 46.06], trieste: [13.77, 45.65],
+} satisfies Record<string, LonLat>
+
+/** Paesi in cui lavoriamo, nell'ordine in cui si animano sulla mappa */
+export const exportCountries: ExportCountry[] = [
+  { key: 'fr', iso: '250', dest: [2.35, 48.86], legs: [{ mode: 'truck', points: [mapOrigin, via.verona, via.milano, [7.69, 45.07], [6.67, 45.2], [4.84, 45.76], [3.08, 46.99], [2.35, 48.86]] }] },
+  { key: 'de', iso: '276', dest: [13.4, 52.52], legs: [{ mode: 'truck', points: [mapOrigin, via.trento, via.brennero, via.monaco, [11.08, 49.45], [12.37, 51.34], [13.4, 52.52]] }] },
+  { key: 'at', iso: '040', dest: [16.37, 48.21], legs: [{ mode: 'truck', points: [mapOrigin, via.udine, [13.85, 46.61], [15.44, 47.07], [16.37, 48.21]] }] },
+  { key: 'nl', iso: '528', dest: [4.9, 52.37], legs: [{ mode: 'truck', points: [mapOrigin, via.trento, via.brennero, via.monaco, [9.18, 48.78], [8.68, 50.11], [6.96, 50.94], [5.12, 52.09], [4.9, 52.37]] }] },
+  { key: 'pl', iso: '616', dest: [21.01, 52.23], legs: [{ mode: 'truck', points: [mapOrigin, via.udine, [13.85, 46.61], [16.37, 48.21], [16.61, 49.2], [19.02, 50.26], [21.01, 52.23]] }] },
+  { key: 'mk', iso: '807', dest: [21.43, 41.99], legs: [{ mode: 'truck', points: [mapOrigin, via.trieste, [14.51, 46.06], [15.98, 45.81], [18.0, 45.16], [20.45, 44.79], [21.9, 43.32], [21.43, 41.99]] }] },
+  {
+    key: 'gb', iso: '826', dest: [-0.13, 51.51], legs: [
+      { mode: 'truck', points: [mapOrigin, via.verona, via.milano, [9.0, 45.95], [8.57, 46.56], [7.59, 47.56], [7.75, 48.57], [4.03, 49.26], [1.86, 50.95]] },
+      { mode: 'ship', points: [[1.86, 50.95], [1.31, 51.13]] },
+      { mode: 'truck', points: [[1.31, 51.13], [-0.13, 51.51]] },
+    ],
+  },
+]
+
 export const mailto = (subject: string) =>
   `mailto:${company.email}?subject=${encodeURIComponent(subject)}`

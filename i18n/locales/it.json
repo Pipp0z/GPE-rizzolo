@@ -884,5 +884,25 @@
   "title": "Domande frequenti",
   "quoteQ": "Come posso richiedere un preventivo?",
   "quoteA": "Compila il modulo indicando prodotto, essenza e quantità, oppure chiamaci al {phone}. Ti rispondiamo il prima possibile."
+ },
+ "world": {
+  "t1": "Dal Veneto",
+  "t2": "all’Europa.",
+  "p": "Da Santa Giustina in Colle i nostri profili in legno raggiungono aziende in Italia e in altri sette paesi europei.",
+  "home": "Sede e produzione",
+  "road": "Su strada",
+  "sea": "Via mare",
+  "replay": "Rivedi il viaggio",
+  "aria": "Mappa animata delle rotte da Santa Giustina in Colle verso Francia, Germania, Austria, Paesi Bassi, Polonia, Macedonia del Nord e Regno Unito.",
+  "c": {
+   "it": "Italia",
+   "fr": "Francia",
+   "de": "Germania",
+   "at": "Austria",
+   "nl": "Paesi Bassi",
+   "pl": "Polonia",
+   "mk": "Macedonia del Nord",
+   "gb": "Regno Unito"
+  }
  }
 }

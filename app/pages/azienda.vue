@@ -78,6 +78,9 @@ usePageSeo({
       </div>
     </section>
 
+    <!-- Mappamondo: dove arrivano i nostri profili -->
+    <WorldMap />
+
     <!-- Brochure -->
     <section class="section-pad bg-paper">
       <div class="wrap grid items-center gap-8 lg:grid-cols-12">
