@@ -8,7 +8,8 @@ if (!family.value) {
   throw createError({ statusCode: 404, statusMessage: t('prod.notFound'), fatal: true })
 }
 
-const SHAPES: Record<string, 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'perlinato' | 'semilavorato' | 'angolo' | 'boiserie' | 'quadro' | 'angolare' | 'tondo'> = {
+const SHAPES: Record<string, 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'perlinato' | 'semilavorato' | 'angolo' | 'boiserie' | 'quadro' | 'sauna' | 'angolare' | 'tondo'> = {
+  'profili-per-saune': 'sauna',
   'semilavorati': 'semilavorato',
   'perlinati': 'perlinato',
   'profili-per-quadri': 'quadro',

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-export type ProfileShape = 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'perlinato' | 'massello' | 'frangisole' | 'semilavorato' | 'angolo' | 'boiserie' | 'quadro' | 'angolare' | 'tondo' | 'modanatura' | 'campione' | 'schizzo'
+export type ProfileShape = 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'perlinato' | 'massello' | 'frangisole' | 'semilavorato' | 'angolo' | 'boiserie' | 'quadro' | 'sauna' | 'angolare' | 'tondo' | 'modanatura' | 'campione' | 'schizzo'
 
 const props = withDefaults(defineProps<{
   shape?: ProfileShape
@@ -34,6 +34,8 @@ const paths: Record<ProfileShape, string> = {
   boiserie: 'M80 78 H14 V72 C14 62 24 53 39 52 H45 C49.5 52 53 46 56.5 39.5 C61 31.5 67 27.3 80 27.3 C93 27.3 99 31.5 103.5 39.5 C107 46 110.5 52 115 52 H121 C136 53 146 62 146 72 V78 Z',
   // Profilo per quadri (dal disegno): angolo superiore sinistro arrotondato, piano in pendenza, dente sporgente a destra
   quadro: 'M71 78 H43 Q38 78 38 73 V27 C38 19 45 14 55.7 14 H68.5 C73 14 76 16.5 79.4 19 L94 30.5 C98 33.5 100.5 35.5 104.5 35.5 H122 V51.4 H104 V75 Q104 78 101 78 Z',
+  // Perlinato per saune (dal disegno, raddrizzato e portato all'altezza minima): maschio a gradino a sinistra, incastro a scalino a destra
+  sauna: 'M80 78 H24.5 Q23 78 23 76.5 V68.6 H16 Q14 68.6 14 66.6 V59.3 Q14 57.3 16 57.3 H35.2 V48 Q35.2 44 40.2 44 H144.5 Q146 44 146 45.5 V57.6 H137.8 V67.1 H143.3 V78 Z',
   angolare: 'M26 16 H62 V56 H136 V78 H26 Z',
   tondo: 'M80 14 a32 32 0 1 0 0.01 0 Z',
   // Bozza a mano libera (linea tratteggiata): un'idea non ancora definita
@@ -47,7 +49,7 @@ const paths: Record<ProfileShape, string> = {
 const d = computed(() => paths[props.shape])
 const sketch = computed(() => props.shape === 'schizzo')
 /** Quota verticale (B): parte dal punto più alto del profilo (i profili bassi non arrivano a 14) */
-const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 44, battiscopa: 44, perlinato: 44, massello: 44, frangisole: 44, fermavetro: 16, semilavorato: 16, angolo: 14, boiserie: 27.3 }
+const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 44, battiscopa: 44, perlinato: 44, massello: 44, frangisole: 44, fermavetro: 16, semilavorato: 16, angolo: 14, boiserie: 27.3, sauna: 44 }
 const top = computed(() => TOPS[props.shape] ?? 14)
 /** Profili stretti: le quote seguono la larghezza reale [sinistra, destra] invece di 14–146 */
 const SIDES: Partial<Record<ProfileShape, [number, number]>> = { fermavetro: [54, 106.5], semilavorato: [33, 127], angolo: [46, 114], corrimano: [32.8, 127.2], quadro: [38, 122] }
