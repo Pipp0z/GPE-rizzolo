@@ -8,7 +8,8 @@ if (!family.value) {
   throw createError({ statusCode: 404, statusMessage: t('prod.notFound'), fatal: true })
 }
 
-const SHAPES: Record<string, 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'angolare' | 'tondo'> = {
+const SHAPES: Record<string, 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'perlinato' | 'angolare' | 'tondo'> = {
+  'perlinati': 'perlinato',
   'profili-per-quadri': 'cornice',
   'boiserie': 'cornice',
   'battiscopa': 'battiscopa',

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-export type ProfileShape = 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'angolare' | 'tondo' | 'modanatura' | 'campione' | 'schizzo'
+export type ProfileShape = 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'perlinato' | 'angolare' | 'tondo' | 'modanatura' | 'campione' | 'schizzo'
 
 const props = withDefaults(defineProps<{
   shape?: ProfileShape
@@ -13,12 +13,14 @@ const props = withDefaults(defineProps<{
 const paths: Record<ProfileShape, string> = {
   cornice: 'M14 78 V56 Q14 52 17 50 L66 14 Q72 10 78 12 L92 18 V30 H110 Q130 30 130 50 V62 H146 V78 Z',
   // Battiscopa (dal disegno, coricato): naso arrotondato a sinistra, piccola gola, raccordo fino al piano, smusso in basso a destra
-  battiscopa: 'M14 78 C15 70.2 22 63 31.6 63 C35 63 36.5 65.5 39 65.3 C41.5 63.4 43 59.8 45.5 57.6 C48 55.4 51.5 52.4 58 52 H146 V64.6 L139.9 78 Z',
+  battiscopa: 'M14 78 C15 67.8 22 58.4 31.6 58.4 C35 58.4 36.5 61.7 39 61.4 C41.5 58.9 43 54.2 45.5 51.3 C48 48.4 51.5 44.5 58 44 H146 V60.5 L139.9 78 Z',
   corrimano: 'M22 58 Q22 20 80 20 Q138 20 138 58 L138 64 H112 V78 H48 V64 H22 Z',
   fermavetro: 'M30 78 V26 Q30 18 38 18 H84 Q94 18 94 28 V78 Z',
   // Coprifilo / serramento: piatto, angoli superiori arrotondati, scanalatura poco profonda al centro del lato inferiore
-  coprifilo: 'M14 78 V59 Q14 52 21 52 H139 Q146 52 146 59 V78 H118 V72 H44 V78 Z',
-  angolare: 'M26 16 H62 V56 H136 V78 H26 Z',
+  coprifilo: 'M14 78 V51 Q14 44 21 44 H139 Q146 44 146 51 V78 H118 V70.2 H44 V78 Z',
+  // Perlinato (dal disegno): maschio a sinistra, femmina a destra, smussi sugli spigoli superiori
+  perlinato: 'M26.6 78 V68.2 H14 V60.9 H26.6 V53.2 L33.4 44 H136.8 L146 50 V57 H125.1 V68.1 H146 V78 Z',
+  angolare:'M26 16 H62 V56 H136 V78 H26 Z',
   tondo: 'M80 14 a32 32 0 1 0 0.01 0 Z',
   // Bozza a mano libera (linea tratteggiata): un'idea non ancora definita
   // Sezione della modanatura fotografata (public/images/modanatura-campione.webp)
@@ -31,7 +33,7 @@ const paths: Record<ProfileShape, string> = {
 const d = computed(() => paths[props.shape])
 const sketch = computed(() => props.shape === 'schizzo')
 /** Quota verticale (B): parte dal punto più alto del profilo (i profili bassi non arrivano a 14) */
-const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 52, battiscopa: 52 }
+const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 44, battiscopa: 44, perlinato: 44 }
 const top = computed(() => TOPS[props.shape] ?? 14)
 /** Id unico della maschera dello schizzo (più disegni nella stessa pagina) */
 const maskId = `sketch-${useId()}`
