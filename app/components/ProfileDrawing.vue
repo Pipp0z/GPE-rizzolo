@@ -1,5 +1,5 @@
 <script setup lang="ts">
-export type ProfileShape = 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'angolare' | 'tondo' | 'modanatura' | 'schizzo'
+export type ProfileShape = 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'angolare' | 'tondo' | 'modanatura' | 'campione' | 'schizzo'
 
 const props = withDefaults(defineProps<{
   shape?: ProfileShape
@@ -18,22 +18,34 @@ const paths: Record<ProfileShape, string> = {
   angolare: 'M26 16 H62 V56 H136 V78 H26 Z',
   tondo: 'M80 14 a32 32 0 1 0 0.01 0 Z',
   // Bozza a mano libera (linea tratteggiata): un'idea non ancora definita
-  schizzo: 'M15 77 C14 70 16 65 15 60 L29 61 C28 52 33 46 44 47 L57 46 C56 36 63 30 73 31 C84 29 91 34 95 41 C99 48 103 49 111 48 L123 49 C131 48 134 43 131 37 C131 33 137 31 143 33 L146 33 C147 48 145 63 146 77 C110 79 52 76 15 77 Z',
+  // Sezione della modanatura fotografata (public/images/modanatura-campione.webp)
+  campione: 'M14.5 67.3 Q24.4 67.6 25.8 59.5 L39.5 59.2 C39.5 51 44 49 49.1 49 C55 49 59.5 51.5 60.4 54.6 L60.5 56.9 C72 58.5 87 50 93.4 30.2 L100.7 27.8 C100.7 20 108 16.5 116.4 16.5 C125 16.5 131.5 20 131.5 27.8 Q131.8 33.1 135 33.1 L146 33.1 V78 H16.6 Q14.2 78 14.2 75.6 Z',
+  // Stessa sezione, tracciata a mano libera (linea tratteggiata): un'idea non ancora definita
+  schizzo: 'M15 67 Q24 68.5 26.3 60 L39 59.8 C39.8 51.5 44.5 48.6 49.5 49.3 C55.4 49.6 59 52 60.9 55 L60.2 57.4 C72.5 58 86.5 50.8 93 30.8 L101.2 28.3 C100.4 19.6 108.5 16.2 116.8 17 C125.4 16.9 131.2 20.6 131 28.3 Q132.4 33.8 135.4 32.8 L145.6 33.5 C146.3 48 145.4 63 146.2 77.6 C110 78.8 52 77.2 16.9 78.3 Q14.6 77.4 14.6 75.2 Z',
   modanatura: 'M14 78 V60 H28 Q28 46 44 46 H56 Q56 32 72 30 Q88 28 94 40 Q98 48 110 48 H122 Q132 48 132 40 Q132 32 142 32 H146 V78 Z',
 }
 
 const d = computed(() => paths[props.shape])
 const sketch = computed(() => props.shape === 'schizzo')
+/** Id unico della maschera dello schizzo (più disegni nella stessa pagina) */
+const maskId = `sketch-${useId()}`
 </script>
 
 <template>
   <svg viewBox="0 0 168 100" fill="none" role="img" :aria-label="label || $t('draw.aria')" class="w-full">
     <!-- Profilo -->
-    <g v-if="sketch" class="fade-late" stroke-linecap="round" stroke-linejoin="round">
-      <!-- seconda passata a matita, leggermente spostata -->
-      <path :d="d" :stroke="stroke" stroke-width=".5" stroke-opacity=".35" transform="translate(1.6 -1.2) rotate(.6 80 50)" />
-      <path :d="d" :stroke="stroke" stroke-width="1.6" stroke-dasharray="4 3" />
-    </g>
+    <template v-if="sketch">
+      <!-- La linea tratteggiata non può "tracciarsi" da sola: la scopre una maschera
+           che si traccia con la stessa animazione (.draw) degli altri profili, così partono insieme -->
+      <mask :id="maskId" maskUnits="userSpaceOnUse" x="0" y="0" width="168" height="100">
+        <path :d="d" pathLength="1" class="draw" stroke="#fff" stroke-width="7" stroke-linejoin="round" />
+      </mask>
+      <g :mask="`url(#${maskId})`" stroke-linecap="round" stroke-linejoin="round">
+        <!-- seconda passata a matita, leggermente spostata -->
+        <path :d="d" :stroke="stroke" stroke-width=".5" stroke-opacity=".35" transform="translate(1.6 -1.2) rotate(.6 80 50)" />
+        <path :d="d" :stroke="stroke" stroke-width="1.6" stroke-dasharray="4 3" />
+      </g>
+    </template>
     <path v-else :d="d" pathLength="1" class="draw" :stroke="stroke" stroke-width="1.6" stroke-linejoin="round" />
     <path v-if="shape === 'tondo'" d="M80 40 V88 M56 64 H104" pathLength="1" class="draw" :stroke="dim" stroke-width=".5" stroke-dasharray="2 1.5" />
     <!-- Quote -->

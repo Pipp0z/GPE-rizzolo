@@ -19,6 +19,11 @@ export default defineNuxtPlugin((nuxtApp) => {
     mounted(el: HTMLElement, binding) {
       if (!io) return
       el.classList.add('reveal')
+      // I disegni (.draw, .fade-late) partono già al caricamento della pagina: qui vengono messi in pausa
+      // dalla classe .reveal, quindi li si riporta all'inizio così si tracciano davvero quando entrano in vista
+      for (const node of el.querySelectorAll<SVGElement>('.draw, .fade-late')) {
+        for (const anim of node.getAnimations?.() ?? []) anim.currentTime = 0
+      }
       if (binding.value) el.style.transitionDelay = `${binding.value}ms`
       io.observe(el)
     },

@@ -4,9 +4,15 @@ import type { ProfileShape } from '~/components/ProfileDrawing.vue'
 const { t } = useI18n()
 const { families, essences, faq } = useContent()
 
-const shapes: ProfileShape[] = ['modanatura', 'cornice', 'schizzo']
+const shapes: ProfileShape[] = ['campione', 'cornice', 'schizzo']
 // Ordine delle card: idea → disegno → campione (i numeri sono quelli delle chiavi cpage.wayN)
-const ways = computed(() => [3, 1, 2].map(n => ({ title: t(`cpage.way${n}t`), text: t(`cpage.way${n}`), shape: shapes[n - 1] })))
+// "Un campione" (n = 2) mostra la foto di un profilo vero al posto del disegno
+const ways = computed(() => [3, 1, 2].map(n => ({
+  title: t(`cpage.way${n}t`),
+  text: t(`cpage.way${n}`),
+  shape: shapes[n - 1],
+  photo: n === 2 ? '/images/modanatura-campione.webp' : undefined,
+})))
 const needs = computed(() => [1, 2, 3, 4, 5].map(n => t(`cpage.need${n}`)))
 const capabilities = computed<SpecRow[]>(() => [
   { label: t('spec.production'), value: t('spec.productionV') },
@@ -54,8 +60,18 @@ usePageSeo({
             v-reveal="i * 110"
             class="group flex flex-col border-2 border-white/20 bg-ink-2 transition duration-300 hover:-translate-y-1.5 hover:border-brand"
           >
-            <div class="blueprint relative border-b-2 border-white/10 bg-cream px-8 py-6">
-              <ProfileDrawing :shape="w.shape" class="mx-auto w-[78%]" />
+            <!-- Stessa altezza per disegni e foto -->
+            <div class="blueprint relative grid aspect-[16/10] place-items-center overflow-hidden border-b-2 border-white/10 bg-cream px-8">
+              <NuxtImg
+                v-if="w.photo"
+                :src="w.photo"
+                :alt="w.title"
+                width="1000"
+                height="666"
+                loading="lazy"
+                class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
+              />
+              <ProfileDrawing v-else :shape="w.shape" class="mx-auto w-[86%]" />
             </div>
             <div class="flex-1 p-6">
               <h3 class="display text-[36px] !text-white transition group-hover:!text-brand">{{ w.title }}</h3>
