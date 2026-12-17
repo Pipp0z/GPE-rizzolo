@@ -97,11 +97,6 @@ watchEffect(() => {
               ]"
             />
           </div>
-          <div v-if="family.gallery" class="mt-3 grid grid-cols-3 gap-3">
-            <div v-for="(g, i) in family.gallery" :key="g" class="border-2 border-ink bg-cream">
-              <NuxtImg format="webp" :src="g" :alt="`${family.name} ${i + 1}`" width="500" height="333" loading="lazy" class="photo-ink aspect-[3/2] w-full object-cover" />
-            </div>
-          </div>
         </div>
 
         <div class="lg:col-span-5">

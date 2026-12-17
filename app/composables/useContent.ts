@@ -34,7 +34,6 @@ export function useContent() {
       slug: b.slug,
       image: b.image,
       cover: b.cover,
-      gallery: b.gallery,
       name: t(`${k}.name`),
       seoTitle: t(`${k}.seoTitle`),
       seoDescription: t(`${k}.seoDescription`),

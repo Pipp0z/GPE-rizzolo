@@ -91,15 +91,14 @@ export interface Family {
   faqs: FaqItem[]
   image: string
   cover?: string
-  gallery?: string[]
   /** Prodotti compresi in questa categoria */
   children?: FamilyChild[]
 }
 
 /** Struttura delle famiglie: i testi stanno nei file di traduzione (i18n/locales). */
-export const familyBase: { slug: string, image: string, cover?: string, gallery?: string[], children?: { slug: string, image: string }[] }[] = [
+export const familyBase: { slug: string, image: string, cover?: string, children?: { slug: string, image: string }[] }[] = [
   { slug: 'battiscopa', image: '/images/battiscopa.webp', cover: '/images/battiscopa.webp' },
-  { slug: 'profili-per-quadri', image: '/images/profili-quadri-cornice-paesaggio.webp', cover: '/images/profili-quadri-cornice-paesaggio.webp', gallery: [img('profili-legno-cornici-quadri-2'), img('profili-legno-cornici-quadri-3'), img('profili-legno-cornici-quadri-4')] },
+  { slug: 'profili-per-quadri', image: '/images/profili-quadri-cornice-paesaggio.webp', cover: '/images/profili-quadri-cornice-paesaggio.webp' },
   {
     slug: 'profili-per-serramenti', image: '/images/profili-serramenti-finestra.webp', cover: '/images/profili-serramenti-finestra.webp',
     children: [{ slug: 'fermavetri', image: img('fermavetri-legno-sagome') }, { slug: 'coprifili', image: img('coprifili-fermavetri-legno-serramenti') }],
