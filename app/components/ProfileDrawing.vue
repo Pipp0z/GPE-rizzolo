@@ -14,7 +14,8 @@ const paths: Record<ProfileShape, string> = {
   cornice: 'M14 78 V56 Q14 52 17 50 L66 14 Q72 10 78 12 L92 18 V30 H110 Q130 30 130 50 V62 H146 V78 Z',
   // Battiscopa (dal disegno, coricato): naso arrotondato a sinistra, piccola gola, raccordo fino al piano, smusso in basso a destra
   battiscopa: 'M14 78 C15 67.8 22 58.4 31.6 58.4 C35 58.4 36.5 61.7 39 61.4 C41.5 58.9 43 54.2 45.5 51.3 C48 48.4 51.5 44.5 58 44 H146 V60.5 L139.9 78 Z',
-  corrimano: 'M22 58 Q22 20 80 20 Q138 20 138 58 L138 64 H112 V78 H48 V64 H22 Z',
+  // Corrimano (dal disegno, reso simmetrico): testa arrotondata, fianchi con strozzatura, due piedini e scanalatura sotto
+  corrimano: 'M80 75 H49.5 V78 H38.9 Q32.8 78 32.8 72 V66 C32.8 60 41.4 57 41.4 48.5 C41.4 41 34.3 37 34.3 30.3 C34.3 25 37.5 21.5 42.9 19.6 C50 17 62 14 80 14 C98 14 110 17 117.1 19.6 C122.5 21.5 125.7 25 125.7 30.3 C125.7 37 118.6 41 118.6 48.5 C118.6 57 127.2 60 127.2 66 V72 Q127.2 78 121.1 78 H110.5 V75 Z',
   // Fermavetro (dal disegno): profilo alto e stretto, testa arrotondata, gradino a destra, fianco sinistro sagomato
   fermavetro: 'M76 78 H56 Q54 78 54 76 V58 L60 51 Q64 46.5 69.5 44 C72 40.5 73.5 35 74 31.5 Q74.5 29 77 28.5 Q80 28 80.5 25 C82 18.5 88 16 95 16 C101 16 106.5 18 106.5 23 V33.5 H98 V76.5 Q98 78 96.5 78 Z',
   // Coprifilo / serramento: piatto, angoli superiori arrotondati, scanalatura poco profonda al centro del lato inferiore
@@ -47,7 +48,7 @@ const sketch = computed(() => props.shape === 'schizzo')
 const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 44, battiscopa: 44, perlinato: 44, massello: 44, frangisole: 44, fermavetro: 16, semilavorato: 16, angolo: 14, boiserie: 27.3 }
 const top = computed(() => TOPS[props.shape] ?? 14)
 /** Profili stretti: le quote seguono la larghezza reale [sinistra, destra] invece di 14–146 */
-const SIDES: Partial<Record<ProfileShape, [number, number]>> = { fermavetro: [54, 106.5], semilavorato: [33, 127], angolo: [46, 114] }
+const SIDES: Partial<Record<ProfileShape, [number, number]>> = { fermavetro: [54, 106.5], semilavorato: [33, 127], angolo: [46, 114], corrimano: [32.8, 127.2] }
 const left = computed(() => SIDES[props.shape]?.[0] ?? 14)
 const right = computed(() => SIDES[props.shape]?.[1] ?? 146)
 /** Id unico della maschera dello schizzo (più disegni nella stessa pagina) */
