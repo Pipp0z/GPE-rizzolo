@@ -12,7 +12,8 @@ const props = withDefaults(defineProps<{
 
 const paths: Record<ProfileShape, string> = {
   cornice: 'M14 78 V56 Q14 52 17 50 L66 14 Q72 10 78 12 L92 18 V30 H110 Q130 30 130 50 V62 H146 V78 Z',
-  battiscopa: 'M12 78 V42 H40 Q52 42 52 30 Q52 18 66 18 H146 V78 Z',
+  // Battiscopa (dal disegno, coricato): naso arrotondato a sinistra, piccola gola, raccordo fino al piano, smusso in basso a destra
+  battiscopa: 'M14 78 C15 70.2 22 63 31.6 63 C35 63 36.5 65.5 39 65.3 C41.5 63.4 43 59.8 45.5 57.6 C48 55.4 51.5 52.4 58 52 H146 V64.6 L139.9 78 Z',
   corrimano: 'M22 58 Q22 20 80 20 Q138 20 138 58 L138 64 H112 V78 H48 V64 H22 Z',
   fermavetro: 'M30 78 V26 Q30 18 38 18 H84 Q94 18 94 28 V78 Z',
   // Coprifilo / serramento: piatto, angoli superiori arrotondati, scanalatura poco profonda al centro del lato inferiore
@@ -30,7 +31,7 @@ const paths: Record<ProfileShape, string> = {
 const d = computed(() => paths[props.shape])
 const sketch = computed(() => props.shape === 'schizzo')
 /** Quota verticale (B): parte dal punto più alto del profilo (i profili bassi non arrivano a 14) */
-const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 52 }
+const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 52, battiscopa: 52 }
 const top = computed(() => TOPS[props.shape] ?? 14)
 /** Id unico della maschera dello schizzo (più disegni nella stessa pagina) */
 const maskId = `sketch-${useId()}`
