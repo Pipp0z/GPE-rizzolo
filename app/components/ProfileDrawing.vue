@@ -1,5 +1,5 @@
 <script setup lang="ts">
-export type ProfileShape = 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'angolare' | 'tondo' | 'modanatura' | 'campione' | 'schizzo'
+export type ProfileShape = 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'angolare' | 'tondo' | 'modanatura' | 'campione' | 'schizzo'
 
 const props = withDefaults(defineProps<{
   shape?: ProfileShape
@@ -15,6 +15,8 @@ const paths: Record<ProfileShape, string> = {
   battiscopa: 'M12 78 V42 H40 Q52 42 52 30 Q52 18 66 18 H146 V78 Z',
   corrimano: 'M22 58 Q22 20 80 20 Q138 20 138 58 L138 64 H112 V78 H48 V64 H22 Z',
   fermavetro: 'M30 78 V26 Q30 18 38 18 H84 Q94 18 94 28 V78 Z',
+  // Coprifilo / serramento: piatto, angoli superiori arrotondati, scanalatura poco profonda al centro del lato inferiore
+  coprifilo: 'M14 78 V59 Q14 52 21 52 H139 Q146 52 146 59 V78 H118 V72 H44 V78 Z',
   angolare: 'M26 16 H62 V56 H136 V78 H26 Z',
   tondo: 'M80 14 a32 32 0 1 0 0.01 0 Z',
   // Bozza a mano libera (linea tratteggiata): un'idea non ancora definita
@@ -27,6 +29,9 @@ const paths: Record<ProfileShape, string> = {
 
 const d = computed(() => paths[props.shape])
 const sketch = computed(() => props.shape === 'schizzo')
+/** Quota verticale (B): parte dal punto più alto del profilo (i profili bassi non arrivano a 14) */
+const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 52 }
+const top = computed(() => TOPS[props.shape] ?? 14)
 /** Id unico della maschera dello schizzo (più disegni nella stessa pagina) */
 const maskId = `sketch-${useId()}`
 </script>
@@ -51,11 +56,11 @@ const maskId = `sketch-${useId()}`
     <!-- Quote -->
     <g :stroke="dim" stroke-width=".6" fill="none">
       <path d="M12 90 H148 M12 87 V93 M148 87 V93" pathLength="1" class="draw draw-late" />
-      <path d="M156 14 V78 M153 14 H159 M153 78 H159" pathLength="1" class="draw draw-late" />
+      <path :d="`M156 ${top} V78 M153 ${top} H159 M153 78 H159`" pathLength="1" class="draw draw-late" />
     </g>
     <g :fill="dim" font-family="'JetBrains Mono', monospace" font-size="5" class="fade-late">
       <text x="80" y="98" text-anchor="middle">{{ sketch ? '?' : 'A' }}</text>
-      <text x="162" y="48" text-anchor="middle" dominant-baseline="middle">{{ sketch ? '?' : 'B' }}</text>
+      <text x="162" :y="(top + 78) / 2"text-anchor="middle" dominant-baseline="middle">{{ sketch ? '?' : 'B' }}</text>
     </g>
   </svg>
 </template>

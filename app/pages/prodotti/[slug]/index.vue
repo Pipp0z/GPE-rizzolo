@@ -8,11 +8,11 @@ if (!family.value) {
   throw createError({ statusCode: 404, statusMessage: t('prod.notFound'), fatal: true })
 }
 
-const SHAPES: Record<string, 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'angolare' | 'tondo'> = {
+const SHAPES: Record<string, 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'angolare' | 'tondo'> = {
   'profili-per-quadri': 'cornice',
   'boiserie': 'cornice',
   'battiscopa': 'battiscopa',
-  'profili-per-serramenti': 'fermavetro',
+  'profili-per-serramenti': 'coprifilo',
   'profili-di-finitura': 'angolare',
 }
 
