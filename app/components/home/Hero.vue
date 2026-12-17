@@ -18,7 +18,7 @@
       playsinline
       preload="metadata"
       aria-hidden="true"
-      class="hero-video absolute inset-0 size-full object-cover object-center md:scale-[.98]"
+      class="hero-video absolute inset-0 size-full object-cover object-center"
     />
     <div class="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/65 to-ink/35" />
 
