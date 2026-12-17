@@ -19,7 +19,7 @@ const { essences } = useContent()
         <p class="mt-3 font-mono text-[12px] uppercase tracking-[.1em] text-muted">{{ $t('mat.note') }}</p>
       </div>
 
-      <div v-reveal class="relative lg:col-span-7">
+      <div class="relative lg:col-span-7">
         <div class="absolute -right-3 top-6 h-full w-full border-2 border-ink" />
         <div class="relative bg-paper">
           <NuxtImg format="webp" :src="images.essenze" :alt="$t('mat.alt')" width="1600" height="1132" loading="lazy" class="photo-ink w-full" />
