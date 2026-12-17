@@ -41,7 +41,7 @@ watchEffect(() => {
       :title="child.seoTitle"
       :intro="child.text"
       :crumbs="[{ name: $t('nav.products'), to: '/prodotti' }, { name: family.name, to: `/prodotti/${family.slug}` }, { name: child.name }]"
-      :shape="child.slug === 'coprifili' ? 'coprifilo' : 'angolare'"
+      :shape="child.slug === 'coprifili' ? 'coprifilo' : child.slug === 'masselli-piallati' ? 'massello' : 'angolare'"
     />
 
     <section class="section-pad bg-paper">

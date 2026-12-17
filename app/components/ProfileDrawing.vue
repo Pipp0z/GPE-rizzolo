@@ -1,5 +1,5 @@
 <script setup lang="ts">
-export type ProfileShape = 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'perlinato' | 'angolare' | 'tondo' | 'modanatura' | 'campione' | 'schizzo'
+export type ProfileShape = 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'perlinato' | 'massello' | 'angolare' | 'tondo' | 'modanatura' | 'campione' | 'schizzo'
 
 const props = withDefaults(defineProps<{
   shape?: ProfileShape
@@ -20,7 +20,9 @@ const paths: Record<ProfileShape, string> = {
   coprifilo: 'M14 78 V51 Q14 44 21 44 H139 Q146 44 146 51 V78 H118 V70.2 H44 V78 Z',
   // Perlinato (dal disegno): maschio a sinistra, femmina a destra, smussi sugli spigoli superiori
   perlinato: 'M26.6 78 V68.2 H14 V60.9 H26.6 V53.2 L33.4 44 H136.8 L146 50 V57 H125.1 V68.1 H146 V78 Z',
-  angolare:'M26 16 H62 V56 H136 V78 H26 Z',
+  // Massello (dal disegno): rettangolo con spigoli appena arrotondati
+  massello: 'M17 44 H143 Q146 44 146 47 V75 Q146 78 143 78 H17 Q14 78 14 75 V47 Q14 44 17 44 Z',
+  angolare: 'M26 16 H62 V56 H136 V78 H26 Z',
   tondo: 'M80 14 a32 32 0 1 0 0.01 0 Z',
   // Bozza a mano libera (linea tratteggiata): un'idea non ancora definita
   // Sezione della modanatura fotografata (public/images/modanatura-campione.webp)
@@ -33,7 +35,7 @@ const paths: Record<ProfileShape, string> = {
 const d = computed(() => paths[props.shape])
 const sketch = computed(() => props.shape === 'schizzo')
 /** Quota verticale (B): parte dal punto più alto del profilo (i profili bassi non arrivano a 14) */
-const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 44, battiscopa: 44, perlinato: 44 }
+const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 44, battiscopa: 44, perlinato: 44, massello: 44 }
 const top = computed(() => TOPS[props.shape] ?? 14)
 /** Id unico della maschera dello schizzo (più disegni nella stessa pagina) */
 const maskId = `sketch-${useId()}`
