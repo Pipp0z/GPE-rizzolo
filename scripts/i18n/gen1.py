@@ -53,10 +53,10 @@ a('draw.aria', 'Sezione tecnica di un profilo', 'Technical section of a profile'
 
 # --- Trust bar
 a('trust.1', 'Anno di fondazione', 'Year founded', 'Année de fondation', 'Gründungsjahr')
-a('trust.2v', 'Tutte', 'Any', 'Toutes', 'Alle')
-a('trust.2', 'Le essenze di legno', 'Wood species', 'Les essences de bois', 'Holzarten')
-a('trust.3v', 'Locale', 'Local', 'Locale', 'Lokal')
-a('trust.3', 'Tutta la produzione a Santa Giustina in Colle', 'All production in Santa Giustina in Colle', 'Toute la production à Santa Giustina in Colle', 'Gesamte Fertigung in Santa Giustina in Colle')
+a('trust.2v', '200+', '200+', '200+', '200+')
+a('trust.2', 'Clienti che si affidano a noi', 'Customers who rely on us', 'Clients qui nous font confiance', 'Kunden, die uns vertrauen')
+a('trust.3v', '500.000', '500,000', '500 000', '500.000')
+a('trust.3', 'Metri di profili prodotti ogni anno', 'Metres of profiles produced every year', 'Mètres de profilés produits chaque année', 'Meter Profile pro Jahr gefertigt')
 a('trust.4', 'Prodotti certificati su richiesta', 'Certified products on request', 'Produits certifiés sur demande', 'Zertifizierte Produkte auf Anfrage')
 
 # --- Famiglie (home)
