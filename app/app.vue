@@ -59,5 +59,6 @@ useHead(() => ({
     </main>
     <AppFooter />
     <MobileContactBar />
+    <BackToTop />
   </div>
 </template>

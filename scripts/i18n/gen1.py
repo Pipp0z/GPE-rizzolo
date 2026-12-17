@@ -18,6 +18,7 @@ a('nav.skip', 'Vai al contenuto', 'Skip to content', 'Aller au contenu', 'Zum In
 a('nav.homeAria', 'G.P.E. Rizzolo - Home', 'G.P.E. Rizzolo - Home', 'G.P.E. Rizzolo - Accueil', 'G.P.E. Rizzolo - Startseite')
 a('bar.call', 'Chiama', 'Call', 'Appeler', 'Anrufen')
 a('bar.quote', 'Preventivo', 'Quote', 'Devis', 'Angebot')
+a('bar.top', 'Torna su', 'Back to top', 'Retour en haut', 'Nach oben')
 a('footer.desc', 'Profili in legno di qualità dal {year}. Profilatura in asta, in qualsiasi essenza, su disegno o campione.',
   'Quality wood profiles since {year}. Profiling in lengths, in any wood, to your drawing or sample.',
   'Profils en bois de qualité depuis {year}. Profilage en barres, dans toutes les essences, sur plan ou échantillon.',

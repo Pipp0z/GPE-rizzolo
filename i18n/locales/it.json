@@ -18,7 +18,8 @@
  },
  "bar": {
   "call": "Chiama",
-  "quote": "Preventivo"
+  "quote": "Preventivo",
+  "top": "Torna su"
  },
  "footer": {
   "desc": "Profili in legno di qualità dal {year}. Profilatura in asta, in qualsiasi essenza, su disegno o campione.",

@@ -18,7 +18,8 @@
  },
  "bar": {
   "call": "Call",
-  "quote": "Quote"
+  "quote": "Quote",
+  "top": "Back to top"
  },
  "footer": {
   "desc": "Quality wood profiles since {year}. Profiling in lengths, in any wood, to your drawing or sample.",
