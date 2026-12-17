@@ -13,7 +13,6 @@ const ways = computed(() => [3, 1, 2].map(n => ({
   shape: shapes[n - 1],
   photo: n === 2 ? '/images/modanatura-campione.webp' : undefined,
 })))
-const needs = computed(() => [1, 2, 3, 4, 5].map(n => t(`cpage.need${n}`)))
 const capabilities = computed<SpecRow[]>(() => [
   { label: t('spec.production'), value: t('spec.productionV') },
   { label: t('cpage.qty'), value: t('cpage.qtyV') },
@@ -80,14 +79,8 @@ usePageSeo({
           </li>
         </ul>
 
-        <div v-reveal class="mt-14 border-2 border-brand bg-brand p-6 text-ink shadow-[8px_8px_0_#ffffff] md:p-8">
-          <h3 class="display text-[clamp(1.8rem,3vw,2.4rem)] !text-ink">{{ $t('cpage.needT') }}</h3>
-          <ul class="mt-4 flex flex-wrap gap-2.5">
-            <li v-for="n in needs" :key="n" class="flex items-center gap-2 border-2 border-ink bg-paper px-3.5 py-2 font-mono text-[13px] uppercase tracking-[.06em]">
-              <span class="text-brand-ink" aria-hidden="true">✓</span>{{ n }}
-            </li>
-          </ul>
-          <NuxtLinkLocale to="/contatti" class="btn mt-6 !border-ink !bg-ink !text-white hover:!bg-white hover:!text-ink">{{ $t('cus.cta') }}</NuxtLinkLocale>
+        <div v-reveal class="mt-12">
+          <NuxtLinkLocale to="/contatti" class="btn">{{ $t('cus.cta') }}</NuxtLinkLocale>
         </div>
       </div>
     </section>
