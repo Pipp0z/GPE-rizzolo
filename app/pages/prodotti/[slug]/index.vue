@@ -8,14 +8,14 @@ if (!family.value) {
   throw createError({ statusCode: 404, statusMessage: t('prod.notFound'), fatal: true })
 }
 
-const SHAPES: Record<string, 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'perlinato' | 'semilavorato' | 'angolare' | 'tondo'> = {
+const SHAPES: Record<string, 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetro' | 'coprifilo' | 'perlinato' | 'semilavorato' | 'angolo' | 'angolare' | 'tondo'> = {
   'semilavorati': 'semilavorato',
   'perlinati': 'perlinato',
   'profili-per-quadri': 'cornice',
   'boiserie': 'cornice',
   'battiscopa': 'battiscopa',
   'profili-per-serramenti': 'coprifilo',
-  'profili-di-finitura': 'angolare',
+  'profili-di-finitura': 'angolo',
 }
 
 const related = computed(() => families.value.filter(f => f.slug !== family.value!.slug).slice(0, 3))
