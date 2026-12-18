@@ -21,7 +21,7 @@ const paths: Record<ProfileShape, string> = {
   // Coprifilo / serramento: piatto, angoli superiori arrotondati, scanalatura poco profonda al centro del lato inferiore
   coprifilo: 'M14 78 V51 Q14 44 21 44 H139 Q146 44 146 51 V78 H118 V70.2 H44 V78 Z',
   // Perlinato (dal disegno): maschio a sinistra, femmina a destra, smussi sugli spigoli superiori
-  perlinato: 'M26.6 78 V68.2 H14 V60.9 H26.6 V53.2 L33.4 44 H136.8 L146 50 V57 H125.1 V68.1 H146 V78 Z',
+  perlinato: 'M80 78 H34.9 V68.1 H14 V57 H34.9 V53.2 L41.7 44 H136.8 L146 50 V57 H125.1 V68.1 H146 V78 Z',
   // Massello (dal disegno): rettangolo con spigoli appena arrotondati
   massello: 'M17 44 H143 Q146 44 146 47 V75 Q146 78 143 78 H17 Q14 78 14 75 V47 Q14 44 17 44 Z',
   // Frangisole (dal disegno): parallelogramma inclinato, angoli appena arrotondati
