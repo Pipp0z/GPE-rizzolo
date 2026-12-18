@@ -37,7 +37,8 @@ const paths: Record<ProfileShape, string> = {
   // Perlinato per saune (dal disegno, raddrizzato e portato all'altezza minima): maschio a gradino a sinistra, incastro a scalino a destra
   sauna: 'M80 78 H24.5 Q23 78 23 76.5 V68.6 H16 Q14 68.6 14 66.6 V59.3 Q14 57.3 16 57.3 H35.2 V48 Q35.2 44 40.2 44 H144.5 Q146 44 146 45.5 V57.6 H127 V67.1 H136 V78 Z',
   angolare: 'M26 16 H62 V56 H136 V78 H26 Z',
-  tondo: 'M80 14 a32 32 0 1 0 0.01 0 Z',
+  // Tondo: cerchio semplice (due archi, chiude pulito in basso)
+  tondo: 'M80 78 A32 32 0 0 1 80 14 A32 32 0 0 1 80 78 Z',
   // Bozza a mano libera (linea tratteggiata): un'idea non ancora definita
   // Sezione della modanatura fotografata (public/images/modanatura-campione.webp)
   campione: 'M14.5 67.3 Q24.4 67.6 25.8 59.5 L39.5 59.2 C39.5 51 44 49 49.1 49 C55 49 59.5 51.5 60.4 54.6 L60.5 56.9 C72 58.5 87 50 93.4 30.2 L100.7 27.8 C100.7 20 108 16.5 116.4 16.5 C125 16.5 131.5 20 131.5 27.8 Q131.8 33.1 135 33.1 L146 33.1 V78 H16.6 Q14.2 78 14.2 75.6 Z',
@@ -52,7 +53,7 @@ const sketch = computed(() => props.shape === 'schizzo')
 const TOPS: Partial<Record<ProfileShape, number>> = { coprifilo: 44, battiscopa: 44, perlinato: 44, massello: 44, frangisole: 44, fermavetro: 16, semilavorato: 16, angolo: 14, boiserie: 27.3, sauna: 44 }
 const top = computed(() => TOPS[props.shape] ?? 14)
 /** Profili stretti: le quote seguono la larghezza reale [sinistra, destra] invece di 14–146 */
-const SIDES: Partial<Record<ProfileShape, [number, number]>> = { fermavetro: [54, 106.5], semilavorato: [33, 127], angolo: [46, 114], corrimano: [32.8, 127.2], quadro: [38, 122] }
+const SIDES: Partial<Record<ProfileShape, [number, number]>> = { fermavetro: [54, 106.5], semilavorato: [33, 127], angolo: [46, 114], corrimano: [32.8, 127.2], quadro: [38, 122], tondo: [48, 112] }
 const left = computed(() => SIDES[props.shape]?.[0] ?? 14)
 const right = computed(() => SIDES[props.shape]?.[1] ?? 146)
 /** Id unico della maschera dello schizzo (più disegni nella stessa pagina) */
@@ -75,7 +76,6 @@ const maskId = `sketch-${useId()}`
       </g>
     </template>
     <path v-else :d="d" pathLength="1" class="draw" :stroke="stroke" stroke-width="1.6" stroke-linejoin="round" />
-    <path v-if="shape === 'tondo'" d="M80 40 V88 M56 64 H104" pathLength="1" class="draw" :stroke="dim" stroke-width=".5" stroke-dasharray="2 1.5" />
     <!-- Quote -->
     <g :stroke="dim" stroke-width=".6" fill="none">
       <path :d="`M${left - 2} 90 H${right + 2} M${left - 2} 87 V93 M${right + 2} 87 V93`" pathLength="1" class="draw draw-late" />
