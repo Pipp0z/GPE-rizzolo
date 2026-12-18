@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import type { ProfileShape } from '~/components/ProfileDrawing.vue'
+
 const route = useRoute()
 const { t } = useI18n()
 const { familyBySlug, specSheet, steps, faq } = useContent()
@@ -9,6 +11,17 @@ const child = computed(() => family.value?.children?.find(c => c.slug === String
 if (!family.value || !child.value) {
   throw createError({ statusCode: 404, statusMessage: t('prod.notFound'), fatal: true })
 }
+
+const SHAPES: Record<string, ProfileShape> = {
+  'coprifili': 'coprifilo',
+  'masselli-piallati': 'massello',
+  'frangisole': 'frangisole',
+  'fermavetri': 'fermavetro',
+  'angolari': 'angolo',
+  'corrimano': 'corrimano',
+  'profili-tondi': 'tondo',
+}
+const shape = computed<ProfileShape>(() => SHAPES[child.value?.slug ?? ''] ?? 'angolare')
 
 const siblings = computed(() => (family.value?.children ?? []).filter(c => c.slug !== child.value?.slug))
 
@@ -41,7 +54,7 @@ watchEffect(() => {
       :title="child.seoTitle"
       :intro="child.text"
       :crumbs="[{ name: $t('nav.products'), to: '/prodotti' }, { name: family.name, to: `/prodotti/${family.slug}` }, { name: child.name }]"
-      :shape="child.slug === 'coprifili' ? 'coprifilo' : child.slug === 'masselli-piallati' ? 'massello' : child.slug === 'frangisole' ? 'frangisole' : child.slug === 'fermavetri' ? 'fermavetro' : child.slug === 'angolari' ? 'angolo' : child.slug === 'corrimano' ? 'corrimano' : child.slug === 'profili-tondi' ? 'tondo' : 'angolare'"
+      :shape="shape"
     />
 
     <section class="section-pad bg-paper">
@@ -57,7 +70,7 @@ watchEffect(() => {
             <p v-for="p in child.body" :key="p" v-reveal>{{ p }}</p>
           </div>
 
-          <SpecSheet class="mt-10" :rows="specSheet()" :examples="child.examples" :quote-to="{ path: '/contatti', query: { prodotto: family.slug, dettaglio: child.name } }" />
+          <SpecSheet class="mt-10" :shape="shape" :rows="specSheet()" :examples="child.examples" :quote-to="{ path: '/contatti', query: { prodotto: family.slug, dettaglio: child.name } }" />
 
           <h2 v-reveal class="display mt-10 text-[32px]">{{ $t('prod.uses') }}</h2>
           <ul class="mt-3 grid gap-2 text-[16px]">

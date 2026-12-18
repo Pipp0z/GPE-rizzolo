@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { RouteLocationRaw } from 'vue-router'
+import type { ProfileShape } from './ProfileDrawing.vue'
 
 defineProps<{
   rows: SpecRow[]
@@ -8,12 +9,17 @@ defineProps<{
   /** Link al preventivo, già precompilato con il prodotto */
   quoteTo: RouteLocationRaw
   pdf?: string
+  /** Disegno del profilo: mostrato qui solo su mobile (su desktop è nell'intestazione della pagina) */
+  shape?: ProfileShape
 }>()
 </script>
 
 <template>
   <div>
     <h2 v-reveal class="display text-[32px]">{{ $t('spec.title') }}</h2>
+    <div v-if="shape" v-reveal class="blueprint mt-3 border-2 border-ink bg-cream px-6 py-4 md:hidden">
+      <ProfileDrawing :shape="shape" />
+    </div>
     <dl class="mt-3 border-t-2 border-ink font-mono text-[13px]">
       <div v-for="(r, i) in rows" :key="r.label" v-reveal="100 + i * 80" class="reveal-x grid grid-cols-[150px_1fr] gap-5 border-b border-line py-3">
         <dt class="uppercase tracking-[.1em] text-muted">{{ r.label }}</dt>
