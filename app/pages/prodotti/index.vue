@@ -14,7 +14,7 @@ usePageSeo({
         '@type': 'ListItem',
         'position': i + 1,
         'name': f.name,
-        'url': `${useRuntimeConfig().public.siteUrl}${localePath(`/prodotti/${f.slug}`)}`,
+        'url': `${useRuntimeConfig().public.siteUrl}${localePath(f.to)}`,
       })),
     },
   ],
@@ -32,7 +32,7 @@ usePageSeo({
     <section class="section-pad bg-paper">
       <ul class="wrap grid gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
         <li v-for="(f, i) in families" :key="f.slug">
-          <NuxtLinkLocale :to="`/prodotti/${f.slug}`" class="group block">
+          <NuxtLinkLocale :to="f.to" class="group block">
             <div class="relative overflow-hidden border-2 border-ink bg-cream">
               <NuxtImg
                 format="webp"

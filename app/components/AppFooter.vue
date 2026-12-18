@@ -27,7 +27,7 @@ const { nav, families } = useContent()
         <div>
           <h4 class="mb-4 font-mono text-[12px] uppercase tracking-[.14em] text-brand">{{ $t('footer.products') }}</h4>
           <ul class="space-y-2 text-[15px]">
-            <li v-for="f in families.slice(0, 6)" :key="f.slug"><NuxtLinkLocale :to="`/prodotti/${f.slug}`" class="hover:text-white">{{ f.name }}</NuxtLinkLocale></li>
+            <li v-for="f in families.slice(0, 6)" :key="f.slug"><NuxtLinkLocale :to="f.to" class="hover:text-white">{{ f.name }}</NuxtLinkLocale></li>
             <li><NuxtLinkLocale to="/prodotti" class="font-semibold text-white">{{ $t('footer.all') }}</NuxtLinkLocale></li>
           </ul>
         </div>

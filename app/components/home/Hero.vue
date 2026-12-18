@@ -35,6 +35,8 @@
           <span class="hero-in block" style="--d: .1s">{{ $t('hero.h1a') }}</span>
           <span v-if="$t('hero.h1b')" class="hero-in block" style="--d: .18s">{{ $t('hero.h1b') }}</span>
           <span class="hero-hl relative inline-block bg-brand px-3 pb-1 pt-1.5 text-ink md:px-5">{{ $t('hero.h1hl') }}</span>
+          <!-- Sottotitolo non visibile: fa parte dell'H1 per Google e per i lettori di schermo -->
+          <span class="sr-only"> – {{ $t('hero.h1seo') }}</span>
         </h1>
 
         <div class="mt-10 grid max-w-[850px] gap-8 md:grid-cols-[1fr_auto] md:items-end">

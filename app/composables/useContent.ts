@@ -1,6 +1,6 @@
 /** Contenuti localizzati: struttura da utils/site.ts, testi dai file i18n. */
 export function useContent() {
-  const { t, te } = useI18n()
+  const { t, te, locale } = useI18n()
   const localePath = useLocalePath()
   /** Percorso di un file in public/ con la sottocartella del sito (es. /GPE-rizzolo/ su GitHub Pages) */
   const baseURL = useRuntimeConfig().app.baseURL
@@ -30,8 +30,12 @@ export function useContent() {
       for (let i = 1; te(`${k}.${prefix}${i}`); i++) out.push(t(`${k}.${prefix}${i}`))
       return out
     }
+    const localSlug = slugFor(b, locale.value)
     return {
       slug: b.slug,
+      localSlug,
+      to: { name: 'prodotti-slug', params: { slug: localSlug } },
+      related: b.related,
       image: b.image,
       cover: b.cover,
       name: t(`${k}.name`),
@@ -49,8 +53,11 @@ export function useContent() {
           for (let i = 1; te(`${ck}.${prefix}${i}`); i++) out.push(t(`${ck}.${prefix}${i}`))
           return out
         }
+        const childSlug = slugFor(c, locale.value)
         return {
           slug: c.slug,
+          localSlug: childSlug,
+          to: { name: 'prodotti-slug-child', params: { slug: localSlug, child: childSlug } },
           image: c.image,
           name: t(`${ck}.name`),
           text: t(`${ck}.text`),
@@ -65,7 +72,15 @@ export function useContent() {
     }
   }))
 
-  const familyBySlug = (slug: string) => families.value.find(f => f.slug === slug)
+  /** Cerca un prodotto per slug, in qualsiasi lingua (gli indirizzi inglesi hanno slug tradotti) */
+  const familyBySlug = (slug: string) => {
+    const base = familyBase.find(f => f.slug === slug || f.en === slug)
+    return base && families.value.find(f => f.slug === base.slug)
+  }
+  const childBySlug = (family: Family | undefined, slug: string) => {
+    const base = familyBase.find(f => f.slug === family?.slug)?.children?.find(c => c.slug === slug || c.en === slug)
+    return base && family?.children?.find(c => c.slug === base.slug)
+  }
 
   const nav = computed(() => navLinks.map(l => ({ label: t(`nav.${l.key}`), href: l.href })))
 
@@ -107,5 +122,5 @@ export function useContent() {
     return rows
   }
 
-  return { asset, families, familyBySlug, nav, essences, otherProducts, steps, history, values, goals, certifications, brochures, faq, specSheet, localePath }
+  return { asset, families, familyBySlug, childBySlug, nav, essences, otherProducts, steps, history, values, goals, certifications, brochures, faq, specSheet, localePath }
 }

@@ -21,7 +21,7 @@ const pad = (n: number) => String(n).padStart(2, '0')
       <!-- Griglia a schede (mobile e tablet) -->
       <ul class="grid grid-cols-2 gap-x-3 gap-y-5 md:grid-cols-4 md:gap-x-5 lg:hidden">
         <li v-for="(f, i) in families" :key="f.slug" v-reveal>
-          <NuxtLinkLocale :to="`/prodotti/${f.slug}`" class="group block active:translate-x-[2px] active:translate-y-[2px]">
+          <NuxtLinkLocale :to="f.to" class="group block active:translate-x-[2px] active:translate-y-[2px]">
             <div class="relative aspect-[4/5] overflow-hidden border-2 border-ink bg-cream shadow-[4px_4px_0_#16120e] transition group-active:shadow-[2px_2px_0_#16120e]">
               <NuxtImg
                 format="webp"
@@ -47,7 +47,7 @@ const pad = (n: number) => String(n).padStart(2, '0')
         <ul class="border-b-2 border-ink">
           <li v-for="(f, i) in families" :key="f.slug" v-reveal class="border-t-2 border-ink">
             <NuxtLinkLocale
-              :to="`/prodotti/${f.slug}`"
+              :to="f.to"
               class="group flex items-center gap-4 py-4 transition md:gap-6 md:py-5"
               @mouseenter="activeSlug = f.slug"
               @focus="activeSlug = f.slug"
@@ -91,7 +91,7 @@ const pad = (n: number) => String(n).padStart(2, '0')
               <span class="absolute left-4 top-4 bg-brand px-2 py-1 font-mono text-[11px] font-medium uppercase tracking-[.12em] text-ink">{{ $t('fam.fig') }} {{ pad(families.indexOf(active) + 1) }}</span>
               <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink via-ink/80 to-transparent p-6 pt-24">
                 <p class="text-[15px] leading-relaxed text-white/85">{{ active.intro }}</p>
-                <NuxtLinkLocale :to="`/prodotti/${active.slug}`" class="mt-3 inline-block font-mono text-[12px] font-medium uppercase tracking-[.12em] text-brand underline underline-offset-4">{{ $t('fam.go') }}</NuxtLinkLocale>
+                <NuxtLinkLocale :to="active.to" class="mt-3 inline-block font-mono text-[12px] font-medium uppercase tracking-[.12em] text-brand underline underline-offset-4">{{ $t('fam.go') }}</NuxtLinkLocale>
               </div>
             </div>
           </div>

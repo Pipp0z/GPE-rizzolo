@@ -3,10 +3,10 @@ import type { ProfileShape } from '~/components/ProfileDrawing.vue'
 
 const route = useRoute()
 const { t } = useI18n()
-const { familyBySlug, specSheet, steps, faq } = useContent()
+const { familyBySlug, childBySlug, specSheet, steps, faq } = useContent()
 
 const family = computed(() => familyBySlug(String(route.params.slug)))
-const child = computed(() => family.value?.children?.find(c => c.slug === String(route.params.child)))
+const child = computed(() => childBySlug(family.value, String(route.params.child)))
 
 if (!family.value || !child.value) {
   throw createError({ statusCode: 404, statusMessage: t('prod.notFound'), fatal: true })
@@ -25,11 +25,19 @@ const shape = computed<ProfileShape>(() => SHAPES[child.value?.slug ?? ''] ?? 'a
 
 const siblings = computed(() => (family.value?.children ?? []).filter(c => c.slug !== child.value?.slug))
 
+// Slug giusti in ogni lingua per il selettore lingua e gli hreflang
+const baseFamily = familyBase.find(f => f.slug === family.value!.slug)!
+const baseChild = baseFamily.children!.find(c => c.slug === child.value!.slug)!
+useSetI18nParams()({
+  it: { slug: baseFamily.slug, child: baseChild.slug },
+  en: { slug: baseFamily.en, child: baseChild.en },
+})
+
 watchEffect(() => {
   const f = family.value
   const c = child.value
   if (!f || !c) return
-  const path = `/prodotti/${f.slug}/${c.slug}`
+  const path = c.to
   usePageSeo({
     title: c.seoTitle,
     description: c.seoDescription,
@@ -39,7 +47,7 @@ watchEffect(() => {
       breadcrumbLd([
         { name: t('crumb.home'), path: '/' },
         { name: t('nav.products'), path: '/prodotti' },
-        { name: f.name, path: `/prodotti/${f.slug}` },
+        { name: f.name, path: f.to },
         { name: c.name, path },
       ]),
       faqLd(faq(c.faqs)),
@@ -53,7 +61,7 @@ watchEffect(() => {
     <PageHeader
       :title="child.seoTitle"
       :intro="child.text"
-      :crumbs="[{ name: $t('nav.products'), to: '/prodotti' }, { name: family.name, to: `/prodotti/${family.slug}` }, { name: child.name }]"
+      :crumbs="[{ name: $t('nav.products'), to: { name: 'prodotti' } }, { name: family.name, to: family.to }, { name: child.name }]"
       :shape="shape"
     />
 
@@ -70,7 +78,7 @@ watchEffect(() => {
             <p v-for="p in child.body" :key="p" v-reveal>{{ p }}</p>
           </div>
 
-          <SpecSheet class="mt-10" :shape="shape" :rows="specSheet()" :examples="child.examples" :quote-to="{ path: '/contatti', query: { prodotto: family.slug, dettaglio: child.name } }" />
+          <SpecSheet class="mt-10" :shape="shape" :rows="specSheet()" :examples="child.examples" :quote-to="{ name: 'contatti', query: { prodotto: family.slug, dettaglio: child.name } }" />
 
           <h2 v-reveal class="display mt-10 text-[32px]">{{ $t('prod.uses') }}</h2>
           <ul class="mt-3 grid gap-2 text-[16px]">
@@ -78,7 +86,7 @@ watchEffect(() => {
           </ul>
 
           <div v-reveal class="mt-10 flex flex-wrap gap-3">
-            <NuxtLinkLocale :to="{ path: '/contatti', query: { prodotto: family.slug, dettaglio: child.name } }" class="btn">{{ $t('cta.btn') }}</NuxtLinkLocale>
+            <NuxtLinkLocale :to="{ name: 'contatti', query: { prodotto: family.slug, dettaglio: child.name } }" class="btn">{{ $t('cta.btn') }}</NuxtLinkLocale>
             <a :href="company.phoneHref" class="btn btn-secondary">☎ {{ company.phone }}</a>
           </div>
         </div>
@@ -90,13 +98,13 @@ watchEffect(() => {
         <h2 v-reveal class="display text-[clamp(2.4rem,5vw,4rem)]">{{ $t('prod.sibling', { name: family.name }) }}</h2>
         <ul class="mt-8 grid gap-5 sm:grid-cols-3">
           <li v-for="c in siblings" :key="c.slug" v-reveal>
-            <NuxtLinkLocale :to="`/prodotti/${family.slug}/${c.slug}`" class="group block border-2 border-ink bg-paper">
+            <NuxtLinkLocale :to="c.to" class="group block border-2 border-ink bg-paper">
               <NuxtImg format="webp" :src="c.image" :alt="c.name" width="500" height="333" loading="lazy" class="photo-ink aspect-[3/2] w-full object-cover" />
               <span class="display block border-t-2 border-ink p-4 text-[28px] transition group-hover:bg-brand">{{ c.name }}</span>
             </NuxtLinkLocale>
           </li>
         </ul>
-        <p class="mt-8"><NuxtLinkLocale :to="`/prodotti/${family.slug}`" class="font-mono text-[13px] font-medium uppercase tracking-[.1em] text-brand-ink underline underline-offset-4">{{ $t('prod.back', { name: family.name }) }}</NuxtLinkLocale></p>
+        <p class="mt-8"><NuxtLinkLocale :to="family.to" class="font-mono text-[13px] font-medium uppercase tracking-[.1em] text-brand-ink underline underline-offset-4">{{ $t('prod.back', { name: family.name }) }}</NuxtLinkLocale></p>
       </div>
     </section>
 

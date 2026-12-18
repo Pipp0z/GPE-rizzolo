@@ -19,12 +19,17 @@ const SHAPES: Record<string, 'cornice' | 'battiscopa' | 'corrimano' | 'fermavetr
   'profili-di-finitura': 'angolo',
 }
 
-const related = computed(() => families.value.filter(f => f.slug !== family.value!.slug).slice(0, 3))
+// Prodotti consigliati: scelti a mano in utils/site.ts (familyBase.related)
+const related = computed(() => family.value!.related.map(s => families.value.find(f => f.slug === s)!).filter(Boolean))
+
+// Slug giusto in ogni lingua per il selettore lingua e gli hreflang (gli URL inglesi hanno slug tradotti)
+const base = familyBase.find(f => f.slug === family.value!.slug)!
+useSetI18nParams()({ it: { slug: base.slug }, en: { slug: base.en } })
 
 watchEffect(() => {
   const f = family.value
   if (!f) return
-  const path = `/prodotti/${f.slug}`
+  const path = f.to
   usePageSeo({
     title: f.seoTitle,
     description: f.seoDescription,
@@ -43,7 +48,7 @@ watchEffect(() => {
     <PageHeader
       :title="family.seoTitle"
       :intro="family.intro"
-      :crumbs="[{ name: $t('nav.products'), to: '/prodotti' }, { name: family.name }]"
+      :crumbs="[{ name: $t('nav.products'), to: { name: 'prodotti' } }, { name: family.name }]"
       :shape="SHAPES[family.slug] ?? 'battiscopa'"
     />
 
@@ -53,7 +58,7 @@ watchEffect(() => {
         <ul class="mt-5 grid gap-4 md:grid-cols-2">
           <li v-for="(c, i) in family.children" :key="c.slug" v-reveal>
             <NuxtLinkLocale
-              :to="`/prodotti/${family.slug}/${c.slug}`"
+              :to="c.to"
               :aria-label="`${$t('prod.moreInfo')}: ${c.name}`"
               class="group flex h-full flex-col overflow-hidden border-2 border-ink bg-paper shadow-[4px_4px_0_#16120e] transition-shadow hover:shadow-[6px_6px_0_#e8b94f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink md:flex-row"
             >
@@ -107,7 +112,7 @@ watchEffect(() => {
             <p v-for="p in family.body" :key="p" v-reveal>{{ p }}</p>
           </div>
 
-          <SpecSheet class="mt-10" :shape="SHAPES[family.slug] ?? 'battiscopa'" :rows="specSheet()" :examples="family.examples" :quote-to="{ path: '/contatti', query: { prodotto: family.slug } }" />
+          <SpecSheet class="mt-10" :shape="SHAPES[family.slug] ?? 'battiscopa'" :rows="specSheet()" :examples="family.examples" :quote-to="{ name: 'contatti', query: { prodotto: family.slug } }" />
 
           <h2 v-reveal class="display mt-10 text-[32px]">{{ $t('prod.uses') }}</h2>
           <ul class="mt-3 grid gap-2 text-[16px]">
@@ -115,7 +120,7 @@ watchEffect(() => {
           </ul>
 
           <div v-reveal class="mt-10 flex flex-wrap gap-3">
-            <NuxtLinkLocale :to="{ path: '/contatti', query: { prodotto: family.slug } }" class="btn">{{ $t('cta.btn') }}</NuxtLinkLocale>
+            <NuxtLinkLocale :to="{ name: 'contatti', query: { prodotto: family.slug } }" class="btn">{{ $t('cta.btn') }}</NuxtLinkLocale>
             <a :href="company.phoneHref" class="btn btn-secondary">☎ {{ company.phone }}</a>
           </div>
         </div>
@@ -127,7 +132,7 @@ watchEffect(() => {
         <h2 v-reveal class="display text-[clamp(2.4rem,5vw,4rem)]">{{ $t('prod.related') }}</h2>
         <ul class="mt-8 grid gap-5 sm:grid-cols-3">
           <li v-for="f in related" :key="f.slug" v-reveal>
-            <NuxtLinkLocale :to="`/prodotti/${f.slug}`" class="group block border-2 border-ink bg-paper">
+            <NuxtLinkLocale :to="f.to" class="group block border-2 border-ink bg-paper">
               <NuxtImg format="webp" :src="f.image" :alt="f.name" width="500" height="333" loading="lazy" class="photo-ink aspect-[3/2] w-full object-cover" />
               <span class="display block border-t-2 border-ink p-4 text-[28px] transition group-hover:bg-brand">{{ f.name }}</span>
             </NuxtLinkLocale>

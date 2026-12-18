@@ -47,6 +47,18 @@ export default defineNuxtConfig({
       // { code: 'fr', language: 'fr-FR', name: 'Français', file: 'fr.json' },
       // { code: 'de', language: 'de-DE', name: 'Deutsch', file: 'de.json' },
     ],
+    // Indirizzi tradotti per le lingue diverse dall'italiano (chiave = nome della pagina).
+    // Gli slug dei prodotti in inglese stanno in app/utils/site.ts (campo `en` di familyBase).
+    customRoutes: 'config',
+    pages: {
+      'prodotti': { en: '/products' },
+      'prodotti-slug': { en: '/products/[slug]' },
+      'prodotti-slug-child': { en: '/products/[slug]/[child]' },
+      'su-misura': { en: '/made-to-measure' },
+      'azienda': { en: '/company' },
+      'certificazioni': { en: '/certifications' },
+      'contatti': { en: '/contact' },
+    },
   },
 
   // robots.txt vale solo alla radice del dominio: in una sottocartella (GitHub Pages) non va generato

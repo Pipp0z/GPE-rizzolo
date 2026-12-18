@@ -1,3 +1,5 @@
+import type { RouteLocationNamedRaw } from 'vue-router'
+
 export const company = {
   name: 'G.P.E. Rizzolo',
   legalName: 'G.P.E. Rizzolo snc',
@@ -12,6 +14,8 @@ export const company = {
   phoneHref: 'tel:+390495790523',
   email: 'info@gperizzolo.it',
   vat: '00042850289',
+  /** Orari di apertura (lun–ven). Il sabato si riceve su appuntamento: è solo nel testo, non nei dati per Google. */
+  hours: [{ opens: '08:00', closes: '12:00' }, { opens: '13:30', closes: '18:00' }],
   partners: ['Paolo', 'Elio'],
 }
 
@@ -59,6 +63,10 @@ export interface SpecExample {
 
 export interface FamilyChild {
   slug: string
+  /** Slug nella lingua corrente (indirizzo della pagina) */
+  localSlug: string
+  /** Link alla pagina, da passare a NuxtLinkLocale / localePath */
+  to: RouteLocationNamedRaw
   name: string
   /** Frase breve (card e intro della pagina) */
   text: string
@@ -78,6 +86,12 @@ export interface FamilyChild {
 
 export interface Family {
   slug: string
+  /** Slug nella lingua corrente (indirizzo della pagina) */
+  localSlug: string
+  /** Link alla pagina, da passare a NuxtLinkLocale / localePath */
+  to: RouteLocationNamedRaw
+  /** Slug dei prodotti consigliati */
+  related: string[]
   name: string
   /** Titolo SEO (senza suffisso brand) */
   seoTitle: string
@@ -95,30 +109,44 @@ export interface Family {
   children?: FamilyChild[]
 }
 
-/** Struttura delle famiglie: i testi stanno nei file di traduzione (i18n/locales). */
-export const familyBase: { slug: string, image: string, cover?: string, children?: { slug: string, image: string }[] }[] = [
-  { slug: 'battiscopa', image: '/images/battiscopa.webp', cover: '/images/battiscopa.webp' },
-  { slug: 'profili-per-quadri', image: '/images/profili-quadri-cornice-paesaggio.webp', cover: '/images/profili-quadri-cornice-paesaggio.webp' },
+/** Struttura delle famiglie: i testi stanno nei file di traduzione (i18n/locales).
+ *  `slug` è l'indirizzo italiano (e l'identificativo interno), `en` quello della versione inglese.
+ *  `related`: prodotti consigliati in fondo alla scheda, scelti a mano (slug italiani). */
+export const familyBase: { slug: string, en: string, image: string, cover?: string, related: string[], children?: { slug: string, en: string, image: string }[] }[] = [
+  { slug: 'battiscopa', en: 'skirting-boards', image: '/images/battiscopa.webp', cover: '/images/battiscopa.webp', related: ['profili-per-serramenti', 'profili-di-finitura', 'boiserie'] },
+  { slug: 'profili-per-quadri', en: 'picture-frame-mouldings', image: '/images/profili-quadri-cornice-paesaggio.webp', cover: '/images/profili-quadri-cornice-paesaggio.webp', related: ['boiserie', 'profili-di-finitura', 'semilavorati'] },
   {
-    slug: 'profili-per-serramenti', image: '/images/profili-serramenti-finestra.webp', cover: '/images/profili-serramenti-finestra.webp',
-    children: [{ slug: 'fermavetri', image: img('fermavetri-legno-sagome') }, { slug: 'coprifili', image: img('coprifili-fermavetri-legno-serramenti') }],
-  },
-  {
-    slug: 'perlinati', image: '/images/perlinati-facciata.webp', cover: '/images/perlinati-facciata.webp',
-    children: [{ slug: 'frangisole', image: img('frangisole-legno-larice') }, { slug: 'masselli-piallati', image: img('masselli-piallati-legno') }],
-  },
-  { slug: 'profili-per-saune', image: '/images/sauna-legno-secchio.webp', cover: '/images/sauna-legno-secchio.webp' },
-  { slug: 'semilavorati', image: '/images/semilavorati.webp', cover: '/images/semilavorati.webp' },
-  {
-    slug: 'profili-di-finitura', image: '/images/profili-legno-finitura.webp', cover: '/images/profili-legno-finitura.webp',
+    slug: 'profili-per-serramenti', en: 'window-door-profiles', image: '/images/profili-serramenti-finestra.webp', cover: '/images/profili-serramenti-finestra.webp', related: ['battiscopa', 'perlinati', 'semilavorati'],
     children: [
-      { slug: 'profili-tondi', image: img('profili-tondi-legno') },
-      { slug: 'angolari', image: img('angolari-legno-essenze-tinte') },
-      { slug: 'corrimano', image: img('corrimano-legno-massello') },
+      { slug: 'fermavetri', en: 'glazing-beads', image: img('fermavetri-legno-sagome') },
+      { slug: 'coprifili', en: 'architraves', image: img('coprifili-fermavetri-legno-serramenti') },
     ],
   },
-  { slug: 'boiserie', image: '/images/boiserie.webp', cover: '/images/boiserie.webp' },
+  {
+    slug: 'perlinati', en: 'tongue-and-groove-boards', image: '/images/perlinati-facciata.webp', cover: '/images/perlinati-facciata.webp', related: ['profili-per-saune', 'boiserie', 'semilavorati'],
+    children: [
+      { slug: 'frangisole', en: 'sunshades', image: img('frangisole-legno-larice') },
+      { slug: 'masselli-piallati', en: 'planed-solid-timber', image: img('masselli-piallati-legno') },
+    ],
+  },
+  { slug: 'profili-per-saune', en: 'sauna-profiles', image: '/images/sauna-legno-secchio.webp', cover: '/images/sauna-legno-secchio.webp', related: ['perlinati', 'semilavorati', 'profili-di-finitura'] },
+  { slug: 'semilavorati', en: 'semi-finished-products', image: '/images/semilavorati.webp', cover: '/images/semilavorati.webp', related: ['perlinati', 'profili-per-serramenti', 'profili-per-quadri'] },
+  {
+    slug: 'profili-di-finitura', en: 'finishing-profiles', image: '/images/profili-legno-finitura.webp', cover: '/images/profili-legno-finitura.webp', related: ['battiscopa', 'boiserie', 'profili-per-quadri'],
+    children: [
+      { slug: 'profili-tondi', en: 'round-profiles', image: img('profili-tondi-legno') },
+      { slug: 'angolari', en: 'angle-profiles', image: img('angolari-legno-essenze-tinte') },
+      { slug: 'corrimano', en: 'handrails', image: img('corrimano-legno-massello') },
+    ],
+  },
+  { slug: 'boiserie', en: 'wall-panelling', image: '/images/boiserie.webp', cover: '/images/boiserie.webp', related: ['profili-di-finitura', 'profili-per-quadri', 'profili-per-saune'] },
 ]
+
+/** Slug di un prodotto nella lingua richiesta (l'italiano è quello di base) */
+export const slugFor = (item: { slug: string, en: string }, locale: string) => (locale === 'en' ? item.en : item.slug)
+
+/** Coordinate della sede per Google (schema.org): punto del civico Via Pio X 35 (geocodifica Esri, precisione "PointAddress") */
+export const geo = { latitude: 45.57672, longitude: 11.89997 }
 
 export const certificationImages = [
   { key: 'fsc', name: 'FSC® C184281', image: '/images/cert-fsc.webp' },

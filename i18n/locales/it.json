@@ -49,7 +49,8 @@
   "alt": "Blocchetti di legno massello in fila",
   "fig": "Fig. 01 — Massello",
   "section": "Sezione · profilo per cornici",
-  "since": "Dal"
+  "since": "Dal",
+  "h1seo": "Profili in legno su misura"
  },
  "draw": {
   "aria": "Sezione tecnica di un profilo"
@@ -167,8 +168,7 @@
   "kicker": "Certificazioni",
   "t1": "Legno",
   "t2": "responsabile.",
-  "p": "Prodotti certificati FSC® disponibili su richiesta. Impegno etico e politica ambientale sono consultabili sul {link}.",
-  "link": "sito aziendale",
+  "p": "Prodotti certificati FSC® disponibili su richiesta.",
   "fsc": "Prodotti certificati FSC® disponibili su richiesta.",
   "iso": "Sistema di gestione ambientale, certificato con accreditamento UKAS.",
   "fscAlt": "Certificato FSC G.P.E. Rizzolo",
@@ -252,7 +252,10 @@
  "contact": {
   "title": "Richiedi un preventivo",
   "intro": "Raccontaci cosa ti serve: profilo, essenza, quantità. Se hai un disegno o un campione, mandacelo e valutiamo insieme.",
-  "maps": "Apri su Google Maps ↗"
+  "maps": "Apri su Google Maps ↗",
+  "hoursT": "Orari",
+  "hoursWeek": "Lun–Ven: 8:00–12:00 · 13:30–18:00",
+  "hoursSat": "Sabato su appuntamento"
  },
  "seo": {
   "home": {
@@ -269,7 +272,7 @@
   },
   "company": {
    "title": "L’azienda: storia, valori e obiettivi",
-   "desc": "Scopri G.P.E. Rizzolo, azienda familiare specializzata dal 1960 nella profilatura in asta e nella produzione di profili in legno su misura a Santa Giustina in Colle (PD)."
+   "desc": "Azienda familiare dal 1960: profilatura in asta e profili in legno su misura, prodotti a Santa Giustina in Colle (PD)."
   },
   "certs": {
    "title": "Certificazioni FSC® e ISO 14001",
@@ -891,6 +894,56 @@
    "pl": "Polonia",
    "mk": "Macedonia del Nord",
    "gb": "Regno Unito"
+  }
+ },
+ "certpage": {
+  "intro": "Legno tracciato lungo tutta la filiera e una produzione gestita con un sistema ambientale certificato: due garanzie verificate da un ente indipendente.",
+  "whyT": "Perché conta per i tuoi progetti",
+  "why1t": "Capitolati e appalti",
+  "why1": "Molti capitolati, gli appalti pubblici e i protocolli di edilizia sostenibile richiedono o premiano il legno certificato.",
+  "why2t": "Filiera tracciabile",
+  "why2": "Sai da dove arriva il legno che acquisti e puoi dimostrarlo ai tuoi clienti con i documenti di vendita.",
+  "why3t": "Controlli indipendenti",
+  "why3": "Le certificazioni non sono un’autodichiarazione: vengono verificate periodicamente da un ente esterno.",
+  "ask": "Ti serve un prodotto certificato FSC®? Indicalo nella richiesta e ti diremo essenze e tempi disponibili.",
+  "askLink": "Richiedi un preventivo →",
+  "h1seo": "FSC® e ISO 14001",
+  "whatT": "Cosa certificano",
+  "whatP": "Due certificazioni diverse: una riguarda il legno, l’altra il modo in cui lavoriamo.",
+  "youL": "Per te",
+  "fsc": {
+   "kicker": "Catena di custodia",
+   "name": "FSC®",
+   "code": "C184281",
+   "lead": "Il legno certificato FSC® resta tracciato lungo tutta la lavorazione, dall’acquisto della materia prima al profilo finito.",
+   "you": "Profili certificati FSC® su richiesta: la dichiarazione FSC® sui documenti di vendita ti permette di dimostrare l’origine del legno.",
+   "r1l": "Standard",
+   "r1v": "FSC-STD-40-004, catena di custodia",
+   "r2l": "Ente certificatore",
+   "r2v": "Interface NRM Ltd",
+   "r3l": "Certificato",
+   "r3v": "INT-COC-001707",
+   "r4l": "Metodo",
+   "r4v": "Sistema a trasferimento (transfer system)",
+   "r5l": "Sui documenti",
+   "r5v": "Dichiarazione FSC® e codice del certificato"
+  },
+  "iso": {
+   "kicker": "Gestione ambientale",
+   "name": "ISO 14001",
+   "code": "2015",
+   "lead": "Un sistema di gestione ambientale che tiene sotto controllo l’impatto della produzione e lo migliora nel tempo.",
+   "you": "Un fornitore con processi controllati anche dal punto di vista ambientale.",
+   "r1l": "Norma",
+   "r1v": "ISO 14001:2015",
+   "r2l": "Ente certificatore",
+   "r2v": "Interface NRM Ltd, accreditato UKAS",
+   "r3l": "Certificato",
+   "r3v": "ITA-COC-1043",
+   "r4l": "Campo di applicazione",
+   "r4v": "Produzione di profili, telai, corrimano, boiserie e altri articoli su misura in legno massello",
+   "r5l": "Verifiche",
+   "r5v": "Controlli periodici dell’ente certificatore"
   }
  }
 }

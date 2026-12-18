@@ -37,6 +37,7 @@ usePageSeo({
   <div>
     <PageHeader
       :title="$t('nav.custom')"
+      :hidden-title="$t('seo.custom.title')"
       :intro="$t('cpage.intro')"
       :crumbs="[{ name: $t('nav.custom') }]"
       shape="modanatura"
@@ -119,7 +120,7 @@ usePageSeo({
         </div>
         <ul class="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
           <li v-for="(f, i) in families" :key="f.slug" v-reveal="(i % 4) * 70">
-            <NuxtLinkLocale :to="`/prodotti/${f.slug}`" class="group block border-2 border-ink bg-paper transition hover:shadow-[6px_6px_0_#16120e]">
+            <NuxtLinkLocale :to="f.to" class="group block border-2 border-ink bg-paper transition hover:shadow-[6px_6px_0_#16120e]">
               <div class="overflow-hidden border-b-2 border-ink bg-cream">
                 <NuxtImg format="webp" :src="f.image" :alt="$t('prod.alt', { name: f.name })" width="500" height="333" loading="lazy" class="photo-ink aspect-[3/2] w-full object-cover transition duration-500 group-hover:scale-105" />
               </div>

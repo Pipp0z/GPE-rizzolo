@@ -8,9 +8,7 @@ const { certifications } = useContent()
       <div v-reveal class="lg:col-span-5">
         <!-- <p class="kicker"><b>06</b> {{ $t('cert.kicker') }}</p> -->
         <h2 class="display mt-5 text-[clamp(3rem,6.5vw,5.5rem)]">{{ $t('cert.t1') }}<br>{{ $t('cert.t2') }}</h2>
-        <i18n-t keypath="cert.p" tag="p" class="mt-6 max-w-[440px] text-[17px] leading-[1.7]" scope="global">
-          <template #link><a href="https://www.gperizzolo.it" class="font-bold text-brand-ink underline underline-offset-4" target="_blank" rel="noopener">{{ $t('cert.link') }}</a></template>
-        </i18n-t>
+        <p class="mt-6 max-w-[440px] text-[17px] leading-[1.7]">{{ $t('cert.p') }}</p>
       </div>
 
       <div class="grid grid-cols-2 gap-4 lg:col-span-7">

@@ -49,7 +49,8 @@
   "alt": "Solid wood blocks in a row",
   "fig": "Fig. 01 — Solid wood",
   "section": "Section · frame moulding",
-  "since": "Since"
+  "since": "Since",
+  "h1seo": "Made-to-measure wood profiles"
  },
  "draw": {
   "aria": "Technical section of a profile"
@@ -167,8 +168,7 @@
   "kicker": "Certifications",
   "t1": "Responsible",
   "t2": "wood.",
-  "p": "FSC®-certified products available on request. Our ethical commitment and environmental policy can be found on the {link}.",
-  "link": "company website",
+  "p": "FSC®-certified products available on request.",
   "fsc": "FSC®-certified products available on request.",
   "iso": "Environmental management system, certified under UKAS accreditation.",
   "fscAlt": "G.P.E. Rizzolo FSC certificate",
@@ -252,7 +252,10 @@
  "contact": {
   "title": "Request a quote",
   "intro": "Tell us what you need: profile, wood, quantity. If you have a drawing or a sample, send it to us and we will assess it together.",
-  "maps": "Open in Google Maps ↗"
+  "maps": "Open in Google Maps ↗",
+  "hoursT": "Opening hours",
+  "hoursWeek": "Mon–Fri: 8:00–12:00 · 13:30–18:00",
+  "hoursSat": "Saturday by appointment"
  },
  "seo": {
   "home": {
@@ -269,7 +272,7 @@
   },
   "company": {
    "title": "The company: history, values and goals",
-   "desc": "Discover G.P.E. Rizzolo, a family company specialising since 1960 in profiling lengths and made-to-measure wood profiles in Santa Giustina in Colle (Padua)."
+   "desc": "Family company since 1960: profiling in lengths and made-to-measure wood profiles, made in Santa Giustina in Colle (Padua)."
   },
   "certs": {
    "title": "FSC® and ISO 14001 certifications",
@@ -891,6 +894,56 @@
    "pl": "Poland",
    "mk": "North Macedonia",
    "gb": "United Kingdom"
+  }
+ },
+ "certpage": {
+  "intro": "Wood traced along the whole supply chain and production run under a certified environmental system: two guarantees checked by an independent body.",
+  "whyT": "Why it matters for your projects",
+  "why1t": "Specifications and tenders",
+  "why1": "Many specifications, public tenders and green building schemes require or reward certified wood.",
+  "why2t": "Traceable supply chain",
+  "why2": "You know where the wood you buy comes from and can prove it to your customers with the sales documents.",
+  "why3t": "Independent checks",
+  "why3": "The certifications are not a self-declaration: they are checked periodically by an external body.",
+  "ask": "Do you need an FSC®-certified product? Mention it in your request and we will tell you which woods and lead times are available.",
+  "askLink": "Request a quote →",
+  "h1seo": "FSC® and ISO 14001",
+  "whatT": "What they certify",
+  "whatP": "Two different certifications: one covers the wood, the other the way we work.",
+  "youL": "For you",
+  "fsc": {
+   "kicker": "Chain of custody",
+   "name": "FSC®",
+   "code": "C184281",
+   "lead": "FSC®-certified wood stays traceable throughout processing, from the purchase of raw material to the finished profile.",
+   "you": "FSC®-certified profiles on request: the FSC® claim on the sales documents lets you prove where the wood comes from.",
+   "r1l": "Standard",
+   "r1v": "FSC-STD-40-004, chain of custody",
+   "r2l": "Certification body",
+   "r2v": "Interface NRM Ltd",
+   "r3l": "Certificate",
+   "r3v": "INT-COC-001707",
+   "r4l": "Method",
+   "r4v": "Transfer system",
+   "r5l": "On documents",
+   "r5v": "FSC® claim and certificate code"
+  },
+  "iso": {
+   "kicker": "Environmental management",
+   "name": "ISO 14001",
+   "code": "2015",
+   "lead": "An environmental management system that keeps the impact of production under control and improves it over time.",
+   "you": "A supplier whose processes are also checked from an environmental point of view.",
+   "r1l": "Standard",
+   "r1v": "ISO 14001:2015",
+   "r2l": "Certification body",
+   "r2v": "Interface NRM Ltd, UKAS accredited",
+   "r3l": "Certificate",
+   "r3v": "ITA-COC-1043",
+   "r4l": "Scope",
+   "r4v": "Manufacturing of profiles, frames, handrails, wall panelling and other custom items in solid wood",
+   "r5l": "Audits",
+   "r5v": "Periodic audits by the certification body"
   }
  }
 }

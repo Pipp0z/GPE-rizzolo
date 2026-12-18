@@ -43,6 +43,15 @@ useHead(() => ({
         'addressRegion': company.address.province,
         'addressCountry': 'IT',
       },
+      'geo': { '@type': 'GeoCoordinates', ...geo },
+      'openingHoursSpecification': company.hours.map(h => ({
+        '@type': 'OpeningHoursSpecification',
+        'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+        ...h,
+      })),
+      'hasMap': `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${company.name}, ${company.address.street}, ${company.address.zip} ${company.address.city}`)}`,
+      // Paesi serviti: Italia + quelli della mappa export (utils/site.ts)
+      'areaServed': ['IT', ...exportCountries.map(c => c.key.toUpperCase())],
       }],
     }),
   }],

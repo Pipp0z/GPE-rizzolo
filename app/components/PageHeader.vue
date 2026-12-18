@@ -1,10 +1,13 @@
 <script setup lang="ts">
+import type { RouteLocationRaw } from 'vue-router'
 import type { ProfileShape } from './ProfileDrawing.vue'
 
 defineProps<{
   title: string
+  /** Testo aggiunto all'H1 solo per Google e lettori di schermo (non si vede) */
+  hiddenTitle?: string
   intro?: string
-  crumbs?: { name: string, to?: string }[]
+  crumbs?: { name: string, to?: RouteLocationRaw }[]
   shape?: ProfileShape
 }>()
 </script>
@@ -23,7 +26,7 @@ defineProps<{
           <span v-else aria-current="page" class="text-brand">{{ c.name }}</span>
         </template>
       </nav>
-      <h1 class="display max-w-[900px] text-[clamp(2.8rem,7vw,6rem)] !text-white">{{ title }}</h1>
+      <h1 class="display max-w-[900px] text-[clamp(2.8rem,7vw,6rem)] !text-white">{{ title }}<span v-if="hiddenTitle" class="sr-only"> – {{ hiddenTitle }}</span></h1>
       <p v-if="intro" class="mt-5 max-w-[600px] text-[17px] leading-[1.65] text-white/75">{{ intro }}</p>
     </section>
   </div>

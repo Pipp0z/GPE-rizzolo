@@ -32,6 +32,11 @@ const mapQuery = encodeURIComponent(`${company.name}, ${company.address.street},
             {{ $t('footer.vat', { vat: company.vat }) }}
           </address>
         </div>
+        <div>
+          <p class="mb-2 font-mono text-[12px] uppercase tracking-[.14em] text-muted">{{ $t('contact.hoursT') }}</p>
+          <p class="text-ink">{{ $t('contact.hoursWeek') }}</p>
+          <p class="text-muted">{{ $t('contact.hoursSat') }}</p>
+        </div>
         <ul class="space-y-2 font-semibold">
           <li><a :href="company.phoneHref" class="text-brand-ink hover:underline">☎ {{ company.phone }}</a></li>
           <li><a :href="`mailto:${company.email}`" class="text-brand-ink hover:underline">✉ {{ company.email }}</a></li>
