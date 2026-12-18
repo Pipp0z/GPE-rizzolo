@@ -105,6 +105,10 @@
   opacity: 1;
   transform: none;
 }
+
+/* Variante: .reveal-x entra da sinistra */
+.reveal.reveal-x { transform: translateX(-26px); }
+.reveal.reveal-x.visible { transform: none; }
 @keyframes marquee {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
