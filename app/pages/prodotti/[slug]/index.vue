@@ -49,9 +49,9 @@ watchEffect(() => {
 
     <section v-if="family.children?.length" class="bg-sand py-8 sm:py-10">
       <div class="wrap">
-        <h2 class="display text-[clamp(2rem,4vw,3rem)]">{{ $t('prod.childProducts') }}</h2>
+        <h2 v-reveal class="display text-[clamp(2rem,4vw,3rem)]">{{ $t('prod.childProducts') }}</h2>
         <ul class="mt-5 grid gap-4 md:grid-cols-2">
-          <li v-for="(c, i) in family.children" :key="c.slug">
+          <li v-for="(c, i) in family.children" :key="c.slug" v-reveal>
             <NuxtLinkLocale
               :to="`/prodotti/${family.slug}/${c.slug}`"
               :aria-label="`${$t('prod.moreInfo')}: ${c.name}`"
@@ -104,17 +104,17 @@ watchEffect(() => {
 
         <div class="lg:col-span-5">
           <div class="space-y-4 text-[17px] leading-[1.75]">
-            <p v-for="p in family.body" :key="p">{{ p }}</p>
+            <p v-for="p in family.body" :key="p" v-reveal>{{ p }}</p>
           </div>
 
           <SpecSheet class="mt-10" :rows="specSheet()" :examples="family.examples" :quote-to="{ path: '/contatti', query: { prodotto: family.slug } }" />
 
-          <h2 class="display mt-10 text-[32px]">{{ $t('prod.uses') }}</h2>
+          <h2 v-reveal class="display mt-10 text-[32px]">{{ $t('prod.uses') }}</h2>
           <ul class="mt-3 grid gap-2 text-[16px]">
-            <li v-for="u in family.uses" :key="u" class="flex gap-3"><span class="font-mono text-brand-ink">→</span>{{ u }}</li>
+            <li v-for="(u, i) in family.uses" :key="u" v-reveal="100 + i * 80" class="reveal-x flex gap-3"><span class="font-mono text-brand-ink">→</span>{{ u }}</li>
           </ul>
 
-          <div class="mt-10 flex flex-wrap gap-3">
+          <div v-reveal class="mt-10 flex flex-wrap gap-3">
             <NuxtLinkLocale :to="{ path: '/contatti', query: { prodotto: family.slug } }" class="btn">{{ $t('cta.btn') }}</NuxtLinkLocale>
             <a :href="company.phoneHref" class="btn btn-secondary">☎ {{ company.phone }}</a>
           </div>
@@ -124,9 +124,9 @@ watchEffect(() => {
 
     <section class="section-pad bg-paper">
       <div class="wrap">
-        <h2 class="display text-[clamp(2.4rem,5vw,4rem)]">{{ $t('prod.related') }}</h2>
+        <h2 v-reveal class="display text-[clamp(2.4rem,5vw,4rem)]">{{ $t('prod.related') }}</h2>
         <ul class="mt-8 grid gap-5 sm:grid-cols-3">
-          <li v-for="f in related" :key="f.slug">
+          <li v-for="f in related" :key="f.slug" v-reveal>
             <NuxtLinkLocale :to="`/prodotti/${f.slug}`" class="group block border-2 border-ink bg-paper">
               <NuxtImg format="webp" :src="f.image" :alt="f.name" width="500" height="333" loading="lazy" class="photo-ink aspect-[3/2] w-full object-cover" />
               <span class="display block border-t-2 border-ink p-4 text-[28px] transition group-hover:bg-brand">{{ f.name }}</span>
@@ -138,9 +138,9 @@ watchEffect(() => {
     <!-- Come richiedere un preventivo -->
     <section class="section-pad bg-brand text-ink">
       <div class="wrap grid items-start gap-10 lg:grid-cols-12">
-        <h2 class="display text-[clamp(2.4rem,5vw,4rem)] !text-ink lg:col-span-4">{{ $t('prod.how') }}</h2>
+        <h2 v-reveal class="display text-[clamp(2.4rem,5vw,4rem)] !text-ink lg:col-span-4">{{ $t('prod.how') }}</h2>
         <ol class="grid gap-0 sm:grid-cols-3 lg:col-span-8">
-          <li v-for="s in steps" :key="s.n" class="border-t-2 border-ink py-5 sm:pr-6">
+          <li v-for="(s, i) in steps" :key="s.n" v-reveal="150 + i * 150" class="border-t-2 border-ink py-5 sm:pr-6">
             <span class="display text-[44px]">{{ s.n }}</span>
             <h3 class="display text-[26px] !text-ink">{{ s.title }}</h3>
             <p class="mt-1 text-[15px]">{{ s.text }}</p>
