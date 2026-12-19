@@ -27,7 +27,7 @@ usePageSeo({
       :title="$t('prods.title')"
       :intro="$t('prods.intro')"
       :crumbs="[{ name: $t('nav.products') }]"
-      shape="battiscopa"
+      shape="modanatura"
     />
     <section class="section-pad bg-paper">
       <ul class="wrap grid gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
@@ -46,7 +46,7 @@ usePageSeo({
                 :class="f.slug === 'boiserie' ? 'object-[52%_center] scale-[1.03]' : 'object-center'"
               />
               <span class="absolute left-0 top-0 bg-ink px-2.5 py-1 font-mono text-[12px] text-white">{{ String(i + 1).padStart(2, '0') }}</span>
-              <span class="absolute bottom-0 right-0 grid size-11 place-items-center bg-brand font-mono text-lg text-ink transition group-hover:bg-ink group-hover:text-white">→</span>
+              <span class="absolute bottom-0 right-0 grid size-11 place-items-center bg-ink font-mono text-lg text-white transition group-hover:bg-brand-ink">→</span>
             </div>
             <h2 class="display mt-4 text-[34px] transition group-hover:text-brand-ink">{{ f.name }}</h2>
             <p class="mt-1.5 text-[15px] leading-relaxed text-muted">{{ f.intro }}</p>
