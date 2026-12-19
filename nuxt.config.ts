@@ -12,7 +12,13 @@ export default defineNuxtConfig({
   modules: ['@nuxt/image', '@nuxt/fonts', '@nuxtjs/i18n', '@nuxtjs/sitemap', '@nuxtjs/robots'],
   css: ['~/assets/css/main.css'],
   vite: {
-    plugins: [tailwindcss()]
+    plugins: [tailwindcss()],
+    // Librerie del mappamondo preparate già all'avvio del server di sviluppo: se Vite le scopre solo
+    // al primo caricamento della pagina, le ricalcola a sessione in corso e le pagine aperte falliscono
+    // con "Failed to fetch dynamically imported module"
+    optimizeDeps: {
+      include: ['d3-geo', 'topojson-client']
+    }
   },
 
   site: {
