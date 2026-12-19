@@ -5,7 +5,7 @@ import { feature } from 'topojson-client'
 
 /**
  * Mappamondo animato in 3D: il globo ruota e si avvicina all'Europa restando una sfera,
- * poi da Santa Giustina in Colle partono archi luminosi che si alzano sopra il globo
+ * poi dal Veneto partono archi luminosi che si alzano sopra il globo
  * fino ai paesi in cui lavoriamo. A viaggio finito, piccole luci continuano a scorrere sugli archi.
  * Dati in utils/site.ts (exportCountries), confini in assets/geo/map.json (scripts/geo/build-map.mjs).
  */
@@ -307,7 +307,7 @@ onBeforeUnmount(() => {
           <g v-if="origin && geo">
             <circle :cx="origin.x" :cy="origin.y" r="6" fill="none" stroke="#ffffff" stroke-width="1.5" class="world-pulse" />
             <circle :cx="origin.x" :cy="origin.y" :r="5.5 * k" fill="#ffffff" stroke="#ee7623" stroke-width="2.5" />
-            <text :x="origin.x + 4" :y="origin.y + 26 * k" text-anchor="middle" class="font-mono" :font-size="12 * k" font-weight="500" letter-spacing=".06em" fill="#ffffff" paint-order="stroke" stroke="#16120e" stroke-width="4">SANTA GIUSTINA IN COLLE</text>
+            <text :x="origin.x + 4" :y="origin.y + 26 * k" text-anchor="middle" class="font-mono" :font-size="12 * k" font-weight="500" letter-spacing=".06em" fill="#ffffff" paint-order="stroke" stroke="#16120e" stroke-width="4">VENETO</text>
           </g>
       </svg>
       <p v-if="!geo" class="absolute inset-0 grid place-items-center font-mono text-[12px] uppercase tracking-[.12em] text-white/40">…</p>

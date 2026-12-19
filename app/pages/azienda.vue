@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const { t } = useI18n()
-const { history, values, goals, brochures } = useContent()
+const { values, goals, brochures } = useContent()
 
 usePageSeo({
   title: t('seo.company.title'),
@@ -29,14 +29,7 @@ usePageSeo({
           <p class="mt-6 max-w-[620px] text-[17px] leading-[1.75]">{{ $t('hist.p') }}</p>
         </div>
 
-        <ol class="mt-14 grid gap-0 md:grid-cols-4">
-          <li v-for="(h, i) in history" :key="h.label" v-reveal="i * 100" class="relative border-t-2 border-ink pb-10 pt-6 md:pr-6">
-            <span class="absolute -top-[9px] left-0 size-4 bg-brand" />
-            <p class="font-mono text-[12px] uppercase tracking-[.14em] text-brand-ink">{{ h.label }}</p>
-            <h3 class="display mt-2 text-[34px]">{{ h.title }}</h3>
-            <p class="mt-2 text-[15px] leading-relaxed text-[#3a332c]">{{ h.text }}</p>
-          </li>
-        </ol>
+        <HistoryTimeline />
       </div>
     </section>
 
