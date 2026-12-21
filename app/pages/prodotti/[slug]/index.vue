@@ -63,7 +63,7 @@ watchEffect(() => {
               class="group flex h-full flex-col overflow-hidden border-2 border-ink bg-paper shadow-[4px_4px_0_#16120e] transition-shadow hover:shadow-[6px_6px_0_#e8b94f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-ink md:flex-row"
             >
               <div class="relative aspect-[16/9] w-full shrink-0 overflow-hidden border-b-2 border-ink bg-cream md:aspect-auto md:w-[38%] md:border-b-0 md:border-r-2">
-                <NuxtImg format="webp" :src="c.image" :alt="$t('prod.alt', { name: c.name })" width="700" height="467" loading="lazy" class="absolute inset-0 size-full object-cover transition duration-500 group-hover:scale-105" />
+                <NuxtImg format="webp" :src="c.image" alt="" width="700" height="467" loading="lazy" class="absolute inset-0 size-full object-cover transition duration-500 group-hover:scale-105" />
                 <span class="absolute left-3 top-3 bg-ink px-2 py-1 font-mono text-[11px] text-white">{{ String(i + 1).padStart(2, '0') }}</span>
               </div>
               <div class="flex min-w-0 flex-1 flex-col p-4 sm:p-5">
@@ -116,12 +116,12 @@ watchEffect(() => {
 
           <h2 v-reveal class="display mt-10 text-[32px]">{{ $t('prod.uses') }}</h2>
           <ul class="mt-3 grid gap-2 text-[16px]">
-            <li v-for="(u, i) in family.uses" :key="u" v-reveal="100 + i * 80" class="reveal-x flex gap-3"><span class="font-mono text-brand-ink">→</span>{{ u }}</li>
+            <li v-for="(u, i) in family.uses" :key="u" v-reveal="100 + i * 80" class="reveal-x flex gap-3"><span class="font-mono text-brand-ink" aria-hidden="true">→</span>{{ u }}</li>
           </ul>
 
           <div v-reveal class="mt-10 flex flex-wrap gap-3">
             <NuxtLinkLocale :to="{ name: 'contatti', query: { prodotto: family.slug } }" class="btn">{{ $t('cta.btn') }}</NuxtLinkLocale>
-            <a :href="company.phoneHref" class="btn btn-secondary">☎ {{ company.phone }}</a>
+            <a :href="company.phoneHref" class="btn btn-secondary"><span role="img" :aria-label="$t('nav.phone')">☎</span> {{ company.phone }}</a>
           </div>
         </div>
       </div>
@@ -133,7 +133,7 @@ watchEffect(() => {
         <ul class="mt-8 grid gap-5 sm:grid-cols-3">
           <li v-for="f in related" :key="f.slug" v-reveal>
             <NuxtLinkLocale :to="f.to" class="group block border-2 border-ink bg-paper">
-              <NuxtImg format="webp" :src="f.image" :alt="f.name" width="500" height="333" loading="lazy" class="photo-ink aspect-[3/2] w-full object-cover" />
+              <NuxtImg format="webp" :src="f.image" alt="" width="500" height="333" loading="lazy" class="photo-ink aspect-[3/2] w-full object-cover" />
               <span class="display block border-t-2 border-ink p-4 text-[28px] transition group-hover:bg-brand">{{ f.name }}</span>
             </NuxtLinkLocale>
           </li>

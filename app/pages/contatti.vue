@@ -38,14 +38,14 @@ const mapQuery = encodeURIComponent(`${company.name}, ${company.address.street},
           <p class="text-muted">{{ $t('contact.hoursSat') }}</p>
         </div>
         <ul class="space-y-2 font-semibold">
-          <li><a :href="company.phoneHref" class="text-brand-ink hover:underline">☎ {{ company.phone }}</a></li>
-          <li><a :href="`mailto:${company.email}`" class="text-brand-ink hover:underline">✉ {{ company.email }}</a></li>
+          <li><a :href="company.phoneHref" class="text-brand-ink hover:underline"><span role="img" :aria-label="$t('nav.phone')">☎</span> {{ company.phone }}</a></li>
+          <li><a :href="`mailto:${company.email}`" class="text-brand-ink hover:underline"><span role="img" :aria-label="$t('nav.email')">✉</span> {{ company.email }}</a></li>
         </ul>
         <div>
           <p class="mb-3 font-mono text-[12px] uppercase tracking-[.14em] text-muted">{{ $t('footer.follow') }}</p>
           <SocialLinks />
         </div>
-        <a :href="`https://www.google.com/maps/search/?api=1&query=${mapQuery}`" target="_blank" rel="noopener" class="btn btn-secondary">{{ $t('contact.maps') }}</a>
+        <a :href="`https://www.google.com/maps/search/?api=1&query=${mapQuery}`" target="_blank" rel="noopener" class="btn btn-secondary">{{ $t('contact.maps') }} <span aria-hidden="true">↗</span><span class="sr-only">{{ $t('nav.newTab') }}</span></a>
       </aside>
      </div>
     </section>

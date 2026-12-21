@@ -14,7 +14,10 @@
   "close": "Close menu",
   "lang": "Language",
   "skip": "Skip to content",
-  "homeAria": "G.P.E. Rizzolo - Home"
+  "homeAria": "G.P.E. Rizzolo - Home",
+  "newTab": "(opens in a new tab)",
+  "phone": "Phone",
+  "email": "Email"
  },
  "bar": {
   "call": "Call",
@@ -186,6 +189,7 @@
   "company": "Company",
   "email": "Email *",
   "phone": "Phone",
+  "dial": "International dialling code",
   "product": "Product of interest",
   "select": "Select…",
   "other": "Other / to drawing",
@@ -195,14 +199,24 @@
   "messagePh": "Section, length, quantity, finish… You can also reply to our email with a drawing or a photo.",
   "privacy": "I have read the {link} and consent to the processing of my data to answer my request. *",
   "privacyLink": "privacy notice",
-  "send": "Send request ↗",
+  "send": "Send request",
   "sending": "Sending…",
   "sentTitle": "Request sent",
   "sentText": "Thank you {name}, we have received your request and will reply as soon as possible.",
   "errValid": "Please fill in your name, a valid email and a message.",
+  "errTitle": "Message not sent",
   "errUnavail": "Sending is currently unavailable. Please write to {email}.",
   "errGeneric": "Sending failed. Try again or write to {email}.",
-  "prefill": "Request for: {detail}"
+  "prefill": "Request for: {detail}",
+  "required": "Fields marked * are required.",
+  "errName": "Please enter your full name.",
+  "errEmail": "Please enter a valid email address.",
+  "errEmailDomain": "This email address does not seem to exist: please check it is spelled correctly.",
+  "errMessage": "Please describe your request (at least 5 characters).",
+  "errPrivacy": "To send your request you need to accept the privacy notice.",
+  "errPhone": "Invalid phone number: please check the digits. Choose the international code from the menu next to it.",
+  "errHtml": "The text cannot contain HTML code or scripts.",
+  "errTooMany": "You have sent too many requests. Please try again in a few minutes."
  },
  "spec": {
   "title": "Technical sheet",
@@ -252,7 +266,7 @@
  "contact": {
   "title": "Request a quote",
   "intro": "Tell us what you need: profile, wood, quantity. If you have a drawing or a sample, send it to us and we will assess it together.",
-  "maps": "Open in Google Maps ↗",
+  "maps": "Open in Google Maps",
   "hoursT": "Opening hours",
   "hoursWeek": "Mon–Fri: 8:00–12:00 · 13:30–18:00",
   "hoursSat": "Saturday by appointment"

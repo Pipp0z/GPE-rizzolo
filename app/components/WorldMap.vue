@@ -328,7 +328,7 @@ onBeforeUnmount(() => {
             :disabled="playing || !geo"
             @click="replay"
           >
-            ↻ {{ $t('world.replay') }}
+            <span aria-hidden="true">↻</span> {{ $t('world.replay') }}
           </button>
         </div>
       </div>

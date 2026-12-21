@@ -37,7 +37,7 @@ usePageSeo({
               <NuxtImg
                 format="webp"
                 :src="f.image"
-                :alt="$t('prod.alt', { name: f.name })"
+                alt=""
                 :width="f.slug === 'battiscopa' ? 900 : 700"
                 :height="f.slug === 'battiscopa' ? 600 : 467"
                 :quality="f.slug === 'battiscopa' ? 90 : undefined"
@@ -46,7 +46,7 @@ usePageSeo({
                 :class="f.slug === 'boiserie' ? 'object-[52%_center] scale-[1.03]' : 'object-center'"
               />
               <span class="absolute left-0 top-0 bg-ink px-2.5 py-1 font-mono text-[12px] text-white">{{ String(i + 1).padStart(2, '0') }}</span>
-              <span class="absolute bottom-0 right-0 grid size-11 place-items-center bg-ink font-mono text-lg text-white transition group-hover:bg-brand-ink">→</span>
+              <span class="absolute bottom-0 right-0 grid size-11 place-items-center bg-ink font-mono text-lg text-white transition group-hover:bg-brand-ink" aria-hidden="true">→</span>
             </div>
             <h2 class="display mt-4 text-[34px] transition group-hover:text-brand-ink">{{ f.name }}</h2>
             <p class="mt-1.5 text-[15px] leading-relaxed text-muted">{{ f.intro }}</p>

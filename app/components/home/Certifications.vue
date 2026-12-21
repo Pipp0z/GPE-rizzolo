@@ -24,6 +24,7 @@ const { certifications } = useContent()
           <NuxtImg format="webp" :src="c.image" :alt="c.alt" width="600" height="840" loading="lazy" class="photo-ink h-52 w-full object-contain sm:h-80" />
           <h3 class="display mt-4 text-[28px]">{{ c.name }}</h3>
           <p class="mt-1 text-[14px] leading-snug text-muted">{{ c.text }}</p>
+          <span class="sr-only">{{ $t('nav.newTab') }}</span>
         </a>
       </div>
     </div>

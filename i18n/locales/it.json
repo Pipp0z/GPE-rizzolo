@@ -14,7 +14,10 @@
   "close": "Chiudi menu",
   "lang": "Lingua",
   "skip": "Vai al contenuto",
-  "homeAria": "G.P.E. Rizzolo - Home"
+  "homeAria": "G.P.E. Rizzolo - Home",
+  "newTab": "(si apre in una nuova scheda)",
+  "phone": "Telefono",
+  "email": "Email"
  },
  "bar": {
   "call": "Chiama",
@@ -186,6 +189,7 @@
   "company": "Azienda",
   "email": "Email *",
   "phone": "Telefono",
+  "dial": "Prefisso internazionale",
   "product": "Prodotto di interesse",
   "select": "Seleziona…",
   "other": "Altro / su disegno",
@@ -195,14 +199,24 @@
   "messagePh": "Sezione, lunghezza, quantità, finitura… Puoi anche rispondere alla nostra email con un disegno o una foto.",
   "privacy": "Ho letto l’{link} e acconsento al trattamento dei dati per rispondere alla richiesta. *",
   "privacyLink": "informativa privacy",
-  "send": "Invia richiesta ↗",
+  "send": "Invia richiesta",
   "sending": "Invio in corso…",
   "sentTitle": "Richiesta inviata",
   "sentText": "Grazie {name}, abbiamo ricevuto la tua richiesta e ti risponderemo il prima possibile.",
   "errValid": "Compila nome, email valida e messaggio.",
+  "errTitle": "Messaggio non inviato",
   "errUnavail": "Invio non disponibile al momento. Scrivici a {email}.",
   "errGeneric": "Invio non riuscito. Riprova o scrivici a {email}.",
-  "prefill": "Richiesta per: {detail}"
+  "prefill": "Richiesta per: {detail}",
+  "required": "I campi con * sono obbligatori.",
+  "errName": "Inserisci nome e cognome.",
+  "errEmail": "Inserisci un indirizzo email valido.",
+  "errEmailDomain": "Questo indirizzo email non sembra esistere: controlla di averlo scritto bene.",
+  "errMessage": "Descrivi la tua richiesta (almeno 5 caratteri).",
+  "errPrivacy": "Per inviare la richiesta devi accettare l’informativa privacy.",
+  "errPhone": "Numero di telefono non valido: controlla le cifre. Il prefisso internazionale si sceglie dal menu accanto.",
+  "errHtml": "Il testo non può contenere codice HTML o script.",
+  "errTooMany": "Hai inviato troppe richieste. Riprova tra qualche minuto."
  },
  "spec": {
   "title": "Scheda tecnica",
@@ -252,7 +266,7 @@
  "contact": {
   "title": "Richiedi un preventivo",
   "intro": "Raccontaci cosa ti serve: profilo, essenza, quantità. Se hai un disegno o un campione, mandacelo e valutiamo insieme.",
-  "maps": "Apri su Google Maps ↗",
+  "maps": "Apri su Google Maps",
   "hoursT": "Orari",
   "hoursWeek": "Lun–Ven: 8:00–12:00 · 13:30–18:00",
   "hoursSat": "Sabato su appuntamento"

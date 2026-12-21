@@ -82,12 +82,12 @@ watchEffect(() => {
 
           <h2 v-reveal class="display mt-10 text-[32px]">{{ $t('prod.uses') }}</h2>
           <ul class="mt-3 grid gap-2 text-[16px]">
-            <li v-for="(u, i) in child.uses" :key="u" v-reveal="100 + i * 80" class="reveal-x flex gap-3"><span class="font-mono text-brand-ink">→</span>{{ u }}</li>
+            <li v-for="(u, i) in child.uses" :key="u" v-reveal="100 + i * 80" class="reveal-x flex gap-3"><span class="font-mono text-brand-ink" aria-hidden="true">→</span>{{ u }}</li>
           </ul>
 
           <div v-reveal class="mt-10 flex flex-wrap gap-3">
             <NuxtLinkLocale :to="{ name: 'contatti', query: { prodotto: family.slug, dettaglio: child.name } }" class="btn">{{ $t('cta.btn') }}</NuxtLinkLocale>
-            <a :href="company.phoneHref" class="btn btn-secondary">☎ {{ company.phone }}</a>
+            <a :href="company.phoneHref" class="btn btn-secondary"><span role="img" :aria-label="$t('nav.phone')">☎</span> {{ company.phone }}</a>
           </div>
         </div>
       </div>
@@ -99,7 +99,7 @@ watchEffect(() => {
         <ul class="mt-8 grid gap-5 sm:grid-cols-3">
           <li v-for="c in siblings" :key="c.slug" v-reveal>
             <NuxtLinkLocale :to="c.to" class="group block border-2 border-ink bg-paper">
-              <NuxtImg format="webp" :src="c.image" :alt="c.name" width="500" height="333" loading="lazy" class="photo-ink aspect-[3/2] w-full object-cover" />
+              <NuxtImg format="webp" :src="c.image" alt="" width="500" height="333" loading="lazy" class="photo-ink aspect-[3/2] w-full object-cover" />
               <span class="display block border-t-2 border-ink p-4 text-[28px] transition group-hover:bg-brand">{{ c.name }}</span>
             </NuxtLinkLocale>
           </li>

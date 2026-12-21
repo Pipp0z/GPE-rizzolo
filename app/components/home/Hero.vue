@@ -45,7 +45,7 @@
             <template #year>{{ company.since }}</template>
           </i18n-t>
           <div class="hero-in flex flex-wrap gap-3" style="--d: .65s">
-            <NuxtLinkLocale class="btn group" to="/contatti">{{ $t('hero.cta') }} <span class="transition group-hover:translate-x-1">→</span></NuxtLinkLocale>
+            <NuxtLinkLocale class="btn group" to="/contatti">{{ $t('hero.cta') }} <span class="transition group-hover:translate-x-1" aria-hidden="true">→</span></NuxtLinkLocale>
             <NuxtLinkLocale class="btn btn-light" to="/prodotti">{{ $t('hero.products') }}</NuxtLinkLocale>
           </div>
         </div>

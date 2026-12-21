@@ -65,7 +65,7 @@ usePageSeo({
             </dl>
 
             <p class="mt-auto flex gap-3 border-t-2 border-ink bg-brand px-6 py-4 text-[15px] leading-snug text-ink">
-              <span class="shrink-0 font-mono text-[12px] font-medium uppercase leading-[22px] tracking-[.1em]">{{ $t('certpage.youL') }} →</span>
+              <span class="shrink-0 font-mono text-[12px] font-medium uppercase leading-[22px] tracking-[.1em]">{{ $t('certpage.youL') }} <span aria-hidden="true">→</span></span>
               <span>{{ c.you }}</span>
             </p>
           </article>

@@ -26,7 +26,7 @@ const pad = (n: number) => String(n).padStart(2, '0')
               <NuxtImg
                 format="webp"
                 :src="f.image"
-                :alt="$t('prod.alt', { name: f.name })"
+                alt=""
                 width="400"
                 height="500"
                 loading="lazy"
@@ -37,7 +37,7 @@ const pad = (n: number) => String(n).padStart(2, '0')
             </div>
             <div class="mt-3 flex items-start justify-between gap-2">
               <span class="display text-[1.15rem] leading-[1.05] [hyphens:auto] [overflow-wrap:anywhere] md:text-[1.3rem]">{{ f.name }}</span>
-              <span class="mt-0.5 font-mono text-[14px] text-brand-ink">→</span>
+              <span class="mt-0.5 font-mono text-[14px] text-brand-ink" aria-hidden="true">→</span>
             </div>
           </NuxtLinkLocale>
         </li>
@@ -57,7 +57,7 @@ const pad = (n: number) => String(n).padStart(2, '0')
                 class="display flex-1 text-[clamp(1.9rem,4.2vw,3.4rem)] transition duration-300 group-hover:translate-x-2"
                 :class="f.slug === activeSlug ? '!text-brand-ink' : '!text-ink'"
               >{{ f.name }}</span>
-              <span class="hidden font-mono text-xl text-muted transition group-hover:translate-x-1 group-hover:text-brand-ink lg:inline">→</span>
+              <span class="hidden font-mono text-xl text-muted transition group-hover:translate-x-1 group-hover:text-brand-ink lg:inline" aria-hidden="true">→</span>
             </NuxtLinkLocale>
           </li>
         </ul>

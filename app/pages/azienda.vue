@@ -83,7 +83,7 @@ usePageSeo({
           <p class="mt-4 max-w-[520px] text-[17px] leading-[1.7]">{{ $t('brochure.p') }}</p>
         </div>
         <div v-reveal class="flex flex-wrap gap-3 lg:col-span-5 lg:justify-end">
-          <a v-for="b in brochures" :key="b.href" :href="b.href" target="_blank" rel="noopener" download class="btn btn-secondary">{{ b.label }} ↓</a>
+          <a v-for="b in brochures" :key="b.href" :href="b.href" target="_blank" rel="noopener" download class="btn btn-secondary">{{ b.label }} <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </section>
