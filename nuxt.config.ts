@@ -108,7 +108,12 @@ export default defineNuxtConfig({
     head: {
       htmlAttrs: { lang: 'it' },
       meta: [{ name: 'theme-color', content: '#e87524' }],
-      link: [{ rel: 'icon', type: 'image/png', href: `${baseURL}favicon.png` }]
+      // Favicon: solo il simbolo GPE su sfondo trasparente (si vede anche con le schede in tema scuro)
+      link: [
+        { rel: 'icon', href: `${baseURL}favicon.ico`, sizes: '48x48' },
+        { rel: 'icon', type: 'image/png', href: `${baseURL}favicon.png`, sizes: '192x192' },
+        { rel: 'apple-touch-icon', href: `${baseURL}apple-touch-icon.png` },
+      ]
     }
   }
 })
