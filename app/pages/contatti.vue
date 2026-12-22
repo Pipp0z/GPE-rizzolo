@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const { t } = useI18n()
+const { closure } = useClosure()
 const address = `${company.address.street}, ${company.address.zip} ${company.address.city} (${company.address.province})`
 
 usePageSeo({
@@ -36,6 +37,11 @@ const mapQuery = encodeURIComponent(`${company.name}, ${company.address.street},
           <p class="mb-2 font-mono text-[12px] uppercase tracking-[.14em] text-muted">{{ $t('contact.hoursT') }}</p>
           <p class="text-ink">{{ $t('contact.hoursWeek') }}</p>
           <p class="text-muted">{{ $t('contact.hoursSat') }}</p>
+          <div v-if="closure" class="mt-4 border-l-4 border-brand bg-brand-soft px-4 py-3 text-[15px]">
+            <p class="font-semibold text-ink">{{ closure.text }}</p>
+            <p class="text-ink">{{ closure.back }}</p>
+            <p class="mt-1 text-muted">{{ $t('closure.write') }}</p>
+          </div>
         </div>
         <ul class="space-y-2 font-semibold">
           <li><a :href="company.phoneHref" class="text-brand-ink hover:underline"><span role="img" :aria-label="$t('nav.phone')">☎</span> {{ company.phone }}</a></li>

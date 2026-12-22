@@ -959,5 +959,27 @@
    "r5l": "Verifiche",
    "r5v": "Controlli periodici dell’ente certificatore"
   }
+ },
+ "closure": {
+  "banner": "Chiusi {reason} dal {from} al {to}",
+  "back": "Riapriamo {date}",
+  "write": "Puoi comunque scriverci: ti rispondiamo il prima possibile.",
+  "reason": {
+   "holidays": "per le festività natalizie",
+   "summer": "per ferie estive",
+   "other": "per chiusura straordinaria"
+  },
+  "stampNow": "Chiusi",
+  "stampSoon": "Avviso",
+  "backLabel": "Riapriamo",
+  "cta": "Scrivici",
+  "dismiss": "Chiudi avviso",
+  "title": {
+   "holidays": "Chiusura per le feste",
+   "summer": "Chiusura per ferie estive",
+   "other": "Chiusura straordinaria"
+  },
+  "bar": "Chiusi dal {from} al {to}",
+  "ok": "Ho capito"
  }
 }

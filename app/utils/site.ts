@@ -19,6 +19,17 @@ export const company = {
   partners: ['Paolo', 'Elio'],
 }
 
+/**
+ * Chiusure straordinarie (ferie, festività). Date AAAA-MM-GG, entrambe comprese.
+ * `reason` sceglie il testo in i18n (closure.reason.*): holidays = festività natalizie, summer = ferie estive, other = generico.
+ * La fascia in cima al sito compare `closureNoticeDays` giorni prima e sparisce dopo l'ultimo giorno di chiusura.
+ * Ricordarsi di impostare le stesse date anche come "Orari speciali" nel Profilo dell'Attività su Google.
+ */
+export const closures: { from: string, to: string, reason: 'holidays' | 'summer' | 'other' }[] = [
+  { from: '2026-12-23', to: '2027-01-06', reason: 'holidays' },
+]
+export const closureNoticeDays = 14
+
 export const socials = [
   { name: 'Instagram', href: 'https://www.instagram.com/gpe_rizzolo/' },
   { name: 'YouTube', href: 'https://www.youtube.com/channel/UCQkj1cOTQMWi18hqT2lkp6A' },

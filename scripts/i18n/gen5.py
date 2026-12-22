@@ -829,6 +829,24 @@ TESTI = [
     ("certpage.iso.r4v", "Produzione di profili, telai, corrimano, boiserie e altri articoli su misura in legno massello", "Manufacturing of profiles, frames, handrails, wall panelling and other custom items in solid wood"),
     ("certpage.iso.r5l", "Verifiche", "Audits"),
     ("certpage.iso.r5v", "Controlli periodici dell’ente certificatore", "Periodic audits by the certification body"),
+
+    # --- closure (chiusure straordinarie: fascia in cima al sito e avviso in Contatti)
+    ("closure.banner", "Chiusi {reason} dal {from} al {to}", "Closed {reason} from {from} to {to}"),
+    ("closure.back", "Riapriamo {date}", "We reopen on {date}"),
+    ("closure.write", "Puoi comunque scriverci: ti rispondiamo il prima possibile.", "You can still write to us: we will reply as soon as possible."),
+    ("closure.reason.holidays", "per le festività natalizie", "for the Christmas holidays"),
+    ("closure.reason.summer", "per ferie estive", "for the summer break"),
+    ("closure.reason.other", "per chiusura straordinaria", "for an extraordinary closure"),
+    ("closure.stampNow", "Chiusi", "Closed"),
+    ("closure.stampSoon", "Avviso", "Notice"),
+    ("closure.backLabel", "Riapriamo", "We reopen"),
+    ("closure.cta", "Scrivici", "Write to us"),
+    ("closure.dismiss", "Chiudi avviso", "Dismiss notice"),
+    ("closure.title.holidays", "Chiusura per le feste", "Christmas closure"),
+    ("closure.title.summer", "Chiusura per ferie estive", "Summer closure"),
+    ("closure.title.other", "Chiusura straordinaria", "Extraordinary closure"),
+    ("closure.bar", "Chiusi dal {from} al {to}", "Closed from {from} to {to}"),
+    ("closure.ok", "Ho capito", "Got it"),
 ]
 
 T = {}

@@ -1,5 +1,7 @@
 <script setup lang="ts">
 const { nav } = useContent()
+const { closure } = useClosure()
+const closurePopup = useState('closure-popup', () => false)
 
 const open = ref(false)
 const scrolled = ref(false)
@@ -23,8 +25,24 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
     <div class="fixed left-0 top-0 z-50 h-[3px] bg-brand" :style="{ width: `${progress}%` }" />
 
     <div class="flex items-center justify-between gap-4 bg-ink px-[5.5%] py-1.5 font-mono text-[11px] uppercase tracking-[.12em] text-white/70">
-      <span class="hidden sm:inline">{{ $t('top.loc', { city: company.address.city, prov: company.address.province, year: company.since }) }}</span>
-      <span class="sm:hidden">{{ $t('top.short', { year: company.since }) }}</span>
+      <!-- Durante una chiusura straordinaria la scritta a sinistra diventa l'avviso, e riapre il popup -->
+      <button
+        v-if="closure"
+        type="button"
+        class="flex items-center gap-2 text-left font-medium uppercase text-brand transition hover:text-white"
+        aria-haspopup="dialog"
+        @click="closurePopup = true"
+      >
+        <span class="relative flex size-2 shrink-0" aria-hidden="true">
+          <span class="absolute inline-flex size-full rounded-full bg-brand opacity-75 motion-safe:animate-ping" />
+          <span class="relative inline-flex size-2 rounded-full bg-brand" />
+        </span>
+        {{ $t('closure.bar', { from: closure.fromShort, to: closure.toShort }) }}
+      </button>
+      <template v-else>
+        <span class="hidden sm:inline">{{ $t('top.loc', { city: company.address.city, prov: company.address.province, year: company.since }) }}</span>
+        <span class="sm:hidden">{{ $t('top.short', { year: company.since }) }}</span>
+      </template>
       <div class="flex items-center gap-4">
         <LangSwitcher dark />
         <a :href="company.phoneHref" class="hidden font-medium text-brand hover:text-white sm:inline">{{ company.phone }}</a>

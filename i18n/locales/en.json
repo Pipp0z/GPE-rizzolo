@@ -959,5 +959,27 @@
    "r5l": "Audits",
    "r5v": "Periodic audits by the certification body"
   }
+ },
+ "closure": {
+  "banner": "Closed {reason} from {from} to {to}",
+  "back": "We reopen on {date}",
+  "write": "You can still write to us: we will reply as soon as possible.",
+  "reason": {
+   "holidays": "for the Christmas holidays",
+   "summer": "for the summer break",
+   "other": "for an extraordinary closure"
+  },
+  "stampNow": "Closed",
+  "stampSoon": "Notice",
+  "backLabel": "We reopen",
+  "cta": "Write to us",
+  "dismiss": "Dismiss notice",
+  "title": {
+   "holidays": "Christmas closure",
+   "summer": "Summer closure",
+   "other": "Extraordinary closure"
+  },
+  "bar": "Closed from {from} to {to}",
+  "ok": "Got it"
  }
 }

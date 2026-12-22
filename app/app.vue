@@ -44,11 +44,21 @@ useHead(() => ({
         'addressCountry': 'IT',
       },
       'geo': { '@type': 'GeoCoordinates', ...geo },
-      'openingHoursSpecification': company.hours.map(h => ({
-        '@type': 'OpeningHoursSpecification',
-        'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-        ...h,
-      })),
+      'openingHoursSpecification': [
+        ...company.hours.map(h => ({
+          '@type': 'OpeningHoursSpecification',
+          'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+          ...h,
+        })),
+        // Chiusure straordinarie: per schema.org "chiuso tutto il giorno" = opens e closes 00:00 nel periodo indicato
+        ...closures.map(c => ({
+          '@type': 'OpeningHoursSpecification',
+          'opens': '00:00',
+          'closes': '00:00',
+          'validFrom': c.from,
+          'validThrough': c.to,
+        })),
+      ],
       'hasMap': `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${company.name}, ${company.address.street}, ${company.address.zip} ${company.address.city}`)}`,
       // Paesi serviti: Italia + quelli della mappa export (utils/site.ts)
       'areaServed': ['IT', ...exportCountries.map(c => c.key.toUpperCase())],
@@ -62,6 +72,7 @@ useHead(() => ({
   <div class="pb-[52px] md:pb-0">
     <NuxtRouteAnnouncer />
     <a href="#contenuto" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[70] focus:bg-white focus:p-3">{{ $t('nav.skip') }}</a>
+    <ClosurePopup />
     <AppHeader />
     <main id="contenuto">
       <NuxtPage />
