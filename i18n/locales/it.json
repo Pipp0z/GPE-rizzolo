@@ -657,14 +657,17 @@
    "exNote": "Altre misure su richiesta.",
    "ex1": {
     "s": "Battuta 13 mm",
+    "e": "Su richiesta",
     "f": "Grezzo"
    },
    "ex2": {
     "s": "Battuta 15 mm",
+    "e": "Su richiesta",
     "f": "Grezzo"
    },
    "ex3": {
     "s": "Battuta 17 mm",
+    "e": "Su richiesta",
     "f": "Grezzo"
    },
    "faq1q": "Potete riprodurre i fermavetri di un serramento esistente?",
@@ -679,33 +682,37 @@
    "text": "Coprifili in legno per serramenti e infissi, in diverse sezioni.",
    "seoTitle": "Coprifili in legno su misura",
    "seoDescription": "Coprifili in legno per serramenti e porte, in diverse sezioni ed essenze, anche su disegno. Produzione a Santa Giustina in Colle (PD).",
-   "body1": "I coprifili coprono il giunto tra serramento e muro e rifiniscono l’apertura. Produciamo coprifili in legno in diverse sezioni, al naturale o colorati.",
-   "body2": "Essenze, sezioni e lunghezze si concordano con il cliente, in serie o su disegno. Come tutti i nostri profili per serramenti, sono levigati su ogni lato a vista e spurgati dai difetti.",
-   "use1": "Porte e finestre interne",
-   "use2": "Ristrutturazioni e nuove costruzioni",
-   "use3": "Falegnamerie e posatori",
-   "use4": "Finiture colorate su richiesta",
+   "body1": "I coprifili coprono il giunto tra serramento e muro e rifiniscono l’apertura. Produciamo coprifili in legno in diverse sezioni.",
+   "body2": "Essenze e sezioni si concordano con il cliente, in serie o su disegno. Come tutti i nostri profili per serramenti, sono levigati su ogni lato a vista e spurgati dai difetti.",
+   "use1": "Serramenti e infissi in legno",
+   "use2": "Falegnamerie",
+   "spec": {
+    "essences": "Su richiesta",
+    "finishes": "Grezzo"
+   },
+   "exTitle": "Misure standard",
+   "exNote": "Altre misure su richiesta.",
    "ex1": {
-    "s": "50 × 10 mm",
-    "e": "Abete",
-    "f": "Laccato bianco"
+    "s": "60 × 10 mm",
+    "e": "Su richiesta",
+    "f": "Grezzo"
    },
    "ex2": {
-    "s": "70 × 12 mm",
-    "e": "Pino",
-    "f": "Tinto noce"
+    "s": "70 × 10 mm",
+    "e": "Su richiesta",
+    "f": "Grezzo"
    },
    "ex3": {
-    "s": "80 × 15 mm",
-    "e": "Rovere",
-    "f": "Naturale"
+    "s": "80 × 10 mm",
+    "e": "Su richiesta",
+    "f": "Grezzo"
    },
    "faq1q": "Che differenza c’è tra coprifili e fermavetri?",
    "faq1a": "Il coprifilo copre il giunto tra serramento e muro e rifinisce l’apertura; il fermavetro invece trattiene il vetro all’interno del serramento.",
-   "faq2q": "Producete coprifili colorati?",
-   "faq2a": "Sì. Oltre al naturale li realizziamo laccati bianchi, tinti noce o con colorazioni personalizzate.",
+   "faq2q": "Fornite anche piccole quantità?",
+   "faq2a": "Sì. Le misure standard sono sempre disponibili a magazzino. Per misure diverse contattaci con una richiesta di preventivo: verifichiamo la disponibilità e ti rispondiamo.",
    "faq3q": "Posso avere coprifili coordinati con i battiscopa?",
-   "faq3a": "Sì. Coprifili e battiscopa possono essere prodotti nella stessa essenza e finitura, per un risultato uniforme in tutto l’ambiente."
+   "faq3a": "Sì. Coprifili e battiscopa possono essere prodotti nella stessa essenza, per un risultato uniforme in tutto l’ambiente."
   },
   "frangisole": {
    "name": "Frangisole",

@@ -657,14 +657,17 @@
    "exNote": "Other sizes on request.",
    "ex1": {
     "s": "13 mm rebate",
+    "e": "On request",
     "f": "Unfinished"
    },
    "ex2": {
     "s": "15 mm rebate",
+    "e": "On request",
     "f": "Unfinished"
    },
    "ex3": {
     "s": "17 mm rebate",
+    "e": "On request",
     "f": "Unfinished"
    },
    "faq1q": "Can you reproduce the glazing beads of an existing window?",
@@ -679,33 +682,37 @@
    "text": "Wooden architraves for windows, doors and frames, in different sections.",
    "seoTitle": "Custom wooden architraves",
    "seoDescription": "Wooden architraves for doors and windows, in different sections and woods, also to your drawing. Made in Santa Giustina in Colle, Padua.",
-   "body1": "Architraves cover the joint between frame and wall and finish the opening. We make wooden architraves in different sections, natural or coloured.",
-   "body2": "Woods, sections and lengths are agreed with the customer, in series or to your drawing. Like all our window profiles, they are sanded on every visible side and free of defects.",
-   "use1": "Interior doors and windows",
-   "use2": "Renovations and new builds",
-   "use3": "Joiners and fitters",
-   "use4": "Coloured finishes on request",
+   "body1": "Architraves cover the joint between frame and wall and finish the opening. We make wooden architraves in different sections.",
+   "body2": "Woods and sections are agreed with the customer, in series or to your drawing. Like all our window profiles, they are sanded on every visible side and free of defects.",
+   "use1": "Wooden windows and frames",
+   "use2": "Joinery workshops",
+   "spec": {
+    "essences": "On request",
+    "finishes": "Unfinished"
+   },
+   "exTitle": "Standard sizes",
+   "exNote": "Other sizes on request.",
    "ex1": {
-    "s": "50 × 10 mm",
-    "e": "Fir",
-    "f": "White lacquered"
+    "s": "60 × 10 mm",
+    "e": "On request",
+    "f": "Unfinished"
    },
    "ex2": {
-    "s": "70 × 12 mm",
-    "e": "Pine",
-    "f": "Walnut stained"
+    "s": "70 × 10 mm",
+    "e": "On request",
+    "f": "Unfinished"
    },
    "ex3": {
-    "s": "80 × 15 mm",
-    "e": "Oak",
-    "f": "Natural"
+    "s": "80 × 10 mm",
+    "e": "On request",
+    "f": "Unfinished"
    },
    "faq1q": "What is the difference between architraves and glazing beads?",
    "faq1a": "Architraves cover the joint between the frame and the wall and finish the opening; glazing beads hold the glass inside the window frame.",
-   "faq2q": "Do you make coloured architraves?",
-   "faq2a": "Yes. As well as natural wood, we make them lacquered white, walnut-stained or in custom colours.",
+   "faq2q": "Do you supply small quantities too?",
+   "faq2a": "Yes. Our standard sizes are always in stock. For other sizes, send us a quote request: we will check availability and get back to you.",
    "faq3q": "Can I get architraves matching the skirting boards?",
-   "faq3a": "Yes. Architraves and skirting boards can be made in the same wood and finish, for a consistent look throughout the room."
+   "faq3a": "Yes. Architraves and skirting boards can be made in the same wood, for a consistent look throughout the room."
   },
   "frangisole": {
    "name": "Sunshades",

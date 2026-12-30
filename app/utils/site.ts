@@ -141,7 +141,7 @@ export const familyBase: { slug: string, en: string, image: string, cover?: stri
     slug: 'profili-per-serramenti', en: 'window-door-profiles', image: '/images/profili-serramenti-finestra.webp', cover: '/images/profili-serramenti-finestra.webp', related: ['battiscopa', 'perlinati', 'semilavorati'],
     children: [
       { slug: 'fermavetri', en: 'glazing-beads', image: img('fermavetri-legno-sagome'), specHide: ['origin'] },
-      { slug: 'coprifili', en: 'architraves', image: img('coprifili-fermavetri-legno-serramenti') },
+      { slug: 'coprifili', en: 'architraves', image: img('coprifili-legno-serramenti'), specHide: ['origin', 'sizes'] },
     ],
   },
   {
