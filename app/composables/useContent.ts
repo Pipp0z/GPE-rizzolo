@@ -10,8 +10,8 @@ export function useContent() {
   const examples = (k: string): SpecExample[] => {
     const out: SpecExample[] = []
     for (let i = 1; te(`${k}.ex${i}.s`); i++) {
-      // L'essenza è facoltativa: se nessuna riga ce l'ha, la colonna non si mostra
-      out.push({ section: t(`${k}.ex${i}.s`), essence: te(`${k}.ex${i}.e`) ? t(`${k}.ex${i}.e`) : '', finish: t(`${k}.ex${i}.f`) })
+      // Essenza e finitura sono facoltative: se nessuna riga le ha, la colonna non si mostra
+      out.push({ section: t(`${k}.ex${i}.s`), essence: te(`${k}.ex${i}.e`) ? t(`${k}.ex${i}.e`) : '', finish: te(`${k}.ex${i}.f`) ? t(`${k}.ex${i}.f`) : '' })
     }
     return out
   }
@@ -81,6 +81,7 @@ export function useContent() {
           examples: examples(ck),
           examplesTitle: te(`${ck}.exTitle`) ? t(`${ck}.exTitle`) : undefined,
           examplesNote: te(`${ck}.exNote`) ? t(`${ck}.exNote`) : undefined,
+          examplesFirstCol: te(`${ck}.exCol`) ? t(`${ck}.exCol`) : undefined,
           specs: specSheet(ck, c.specHide),
           faqs: faqList(ck),
         }

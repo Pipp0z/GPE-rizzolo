@@ -20,6 +20,8 @@ const props = defineProps<{
 
 // La colonna essenza si mostra solo se almeno una riga ce l'ha
 const showEssence = computed(() => props.examples?.some(ex => ex.essence) ?? false)
+// Idem per la finitura
+const showFinish = computed(() => props.examples?.some(ex => ex.finish) ?? false)
 </script>
 
 <template>
@@ -49,14 +51,14 @@ const showEssence = computed(() => props.examples?.some(ex => ex.essence) ?? fal
             <tr class="border-b border-line text-left uppercase tracking-[.1em] text-muted">
               <th scope="col" class="py-2.5 pr-4 font-medium">{{ examplesFirstCol ?? $t('spec.exSection') }}</th>
               <th v-if="showEssence" scope="col" class="py-2.5 pr-4 font-medium">{{ $t('spec.exEssence') }}</th>
-              <th scope="col" class="py-2.5 font-medium">{{ $t('spec.exFinish') }}</th>
+              <th v-if="showFinish" scope="col" class="py-2.5 font-medium">{{ $t('spec.exFinish') }}</th>
             </tr>
           </thead>
           <tbody>
             <tr v-for="(ex, i) in examples" :key="ex.section + ex.essence" v-reveal="100 + i * 90" class="reveal-x border-b border-line text-ink">
               <td class="whitespace-nowrap py-2.5 pr-4 font-medium">{{ ex.section }}</td>
               <td v-if="showEssence" class="py-2.5 pr-4">{{ ex.essence }}</td>
-              <td class="py-2.5">{{ ex.finish }}</td>
+              <td v-if="showFinish" class="py-2.5">{{ ex.finish }}</td>
             </tr>
           </tbody>
         </table>

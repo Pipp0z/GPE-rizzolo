@@ -784,33 +784,59 @@
    "text": "Tondini e profili torniti in legno, in varie misure ed essenze.",
    "seoTitle": "Profili tondi in legno",
    "seoDescription": "Tondini e profili tondi torniti in legno, in varie misure ed essenze, anche su disegno. Produzione a Santa Giustina in Colle (PD).",
-   "body1": "Produciamo tondini e profili tondi in legno, anche con teste e lavorazioni accessorie, in diversi diametri e lunghezze.",
-   "body2": "Essenza e misure si definiscono secondo il tuo disegno o campione. Come tutti i nostri profili di finitura, sono levigati su ogni lato a vista e spurgati dai difetti.",
+   "body1": "Produciamo tondini e profili tondi in legno in diversi diametri e lunghezze.",
+   "body2": "Essenza e misure si definiscono secondo il tuo disegno o campione. Come tutti i nostri profili di finitura, vengono levigati con cura e spurgati dai difetti.",
    "use1": "Tondini e aste",
    "use2": "Componenti per arredo",
-   "use3": "Lavorazioni tornite",
-   "use4": "Pezzi su disegno",
+   "use3": "Corrimano",
+   "spec": {
+    "essences": "Su richiesta",
+    "finishes": "Grezzo"
+   },
+   "exTitle": "Misure standard",
+   "exNote": "Altre misure su richiesta.",
+   "exCol": "Diametro",
    "ex1": {
-    "s": "Ø 10 mm",
-    "e": "Pino",
-    "f": "Levigato"
+    "s": "Ø 5 mm",
+    "e": "Su richiesta",
+    "f": "Grezzo"
    },
    "ex2": {
-    "s": "Ø 20 mm",
-    "e": "Abete",
-    "f": "Levigato"
+    "s": "Ø 8 mm",
+    "e": "Su richiesta",
+    "f": "Grezzo"
    },
    "ex3": {
-    "s": "Ø 30 mm",
-    "e": "Frassino",
-    "f": "Naturale"
+    "s": "Ø 10 mm",
+    "e": "Su richiesta",
+    "f": "Grezzo"
    },
-   "faq1q": "Che diametri producete?",
-   "faq1a": "Diversi diametri e lunghezze, definiti in base al tuo disegno o campione.",
-   "faq2q": "Fate anche lavorazioni sulle teste?",
-   "faq2a": "Sì. I profili tondi possono essere forniti anche con teste lavorate e altre lavorazioni accessorie, su richiesta.",
-   "faq3q": "Per cosa si usano i profili tondi?",
-   "faq3a": "Per tondini e aste, componenti per arredo e pezzi torniti su disegno."
+   "ex4": {
+    "s": "Ø 20 mm",
+    "e": "Su richiesta",
+    "f": "Grezzo"
+   },
+   "ex5": {
+    "s": "Ø 40 mm",
+    "e": "Su richiesta",
+    "f": "Grezzo"
+   },
+   "ex6": {
+    "s": "Ø 45 mm",
+    "e": "Su richiesta",
+    "f": "Grezzo"
+   },
+   "ex7": {
+    "s": "Ø 60 mm",
+    "e": "Su richiesta",
+    "f": "Grezzo"
+   },
+   "faq1q": "Come vengono rifiniti i vostri profili tondi?",
+   "faq1a": "Tutti i profili tondi vengono levigati con cura e spurgati dai difetti: togliamo dal legno nodi, crepe e altre imperfezioni prima della consegna. Ricevi un prodotto finito, pronto per il montaggio o la verniciatura.",
+   "faq2q": "Cosa comprendono i profili tondi?",
+   "faq2a": "Tondini e aste in legno in diversi diametri: le misure standard vanno da Ø 5 a Ø 60 mm, altre misure su richiesta. Si usano per componenti d’arredo, corrimano e altre finiture di interni.",
+   "faq3q": "Si possono abbinare ad altri profili?",
+   "faq3a": "Sì. Possiamo produrli nella stessa essenza di corrimano, angolari o altri profili di finitura, per un risultato coordinato."
   },
   "angolari": {
    "name": "Angolari",

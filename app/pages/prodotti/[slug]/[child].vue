@@ -78,7 +78,7 @@ watchEffect(() => {
             <p v-for="p in child.body" :key="p" v-reveal>{{ p }}</p>
           </div>
 
-          <SpecSheet class="mt-10" :shape="shape" :rows="child.specs" :examples="child.examples" :examples-title="child.examplesTitle" :examples-note="child.examplesNote" :quote-to="{ name: 'contatti', query: { prodotto: family.slug, dettaglio: child.name } }" />
+          <SpecSheet class="mt-10" :shape="shape" :rows="child.specs" :examples="child.examples" :examples-title="child.examplesTitle" :examples-note="child.examplesNote" :examples-first-col="child.examplesFirstCol" :quote-to="{ name: 'contatti', query: { prodotto: family.slug, dettaglio: child.name } }" />
 
           <h2 v-reveal class="display mt-10 text-[32px]">{{ $t('prod.uses') }}</h2>
           <ul class="mt-3 grid gap-2 text-[16px]">

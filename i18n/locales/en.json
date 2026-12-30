@@ -784,33 +784,59 @@
    "text": "Wooden dowels and turned profiles, in various sizes and woods.",
    "seoTitle": "Round wooden profiles",
    "seoDescription": "Wooden dowels and turned round profiles in various sizes and woods, also to your drawing. Made in Santa Giustina in Colle, Padua.",
-   "body1": "We make wooden dowels and round profiles, also with heads and extra machining, in different diameters and lengths.",
-   "body2": "Wood and sizes are defined from your drawing or sample. Like all our finishing profiles, they are sanded on every visible side and free of defects.",
+   "body1": "We make wooden dowels and round profiles in different diameters and lengths.",
+   "body2": "Wood and sizes are defined from your drawing or sample. Like all our finishing profiles, they are carefully sanded and free of defects.",
    "use1": "Dowels and rods",
    "use2": "Furniture components",
-   "use3": "Turned parts",
-   "use4": "Pieces to your drawing",
+   "use3": "Handrails",
+   "spec": {
+    "essences": "On request",
+    "finishes": "Unfinished"
+   },
+   "exTitle": "Standard sizes",
+   "exNote": "Other sizes on request.",
+   "exCol": "Diameter",
    "ex1": {
-    "s": "Ø 10 mm",
-    "e": "Pine",
-    "f": "Sanded"
+    "s": "Ø 5 mm",
+    "e": "On request",
+    "f": "Unfinished"
    },
    "ex2": {
-    "s": "Ø 20 mm",
-    "e": "Fir",
-    "f": "Sanded"
+    "s": "Ø 8 mm",
+    "e": "On request",
+    "f": "Unfinished"
    },
    "ex3": {
-    "s": "Ø 30 mm",
-    "e": "Ash",
-    "f": "Natural"
+    "s": "Ø 10 mm",
+    "e": "On request",
+    "f": "Unfinished"
    },
-   "faq1q": "Which diameters do you make?",
-   "faq1a": "Many diameters and lengths, defined according to your drawing or sample.",
-   "faq2q": "Do you also machine the ends?",
-   "faq2a": "Yes. Round profiles can also be supplied with shaped ends and other additional machining, on request.",
-   "faq3q": "What are round profiles used for?",
-   "faq3a": "For dowels and rods, furniture components and turned parts made to drawing."
+   "ex4": {
+    "s": "Ø 20 mm",
+    "e": "On request",
+    "f": "Unfinished"
+   },
+   "ex5": {
+    "s": "Ø 40 mm",
+    "e": "On request",
+    "f": "Unfinished"
+   },
+   "ex6": {
+    "s": "Ø 45 mm",
+    "e": "On request",
+    "f": "Unfinished"
+   },
+   "ex7": {
+    "s": "Ø 60 mm",
+    "e": "On request",
+    "f": "Unfinished"
+   },
+   "faq1q": "How are your round profiles processed?",
+   "faq1a": "All round profiles are carefully sanded and defects are removed: we cut knots, cracks and other flaws out of the wood before delivery. You receive a finished product, ready to be fitted or painted.",
+   "faq2q": "What do round profiles include?",
+   "faq2a": "Wooden dowels and rods in different diameters: standard sizes range from Ø 5 to Ø 60 mm, other sizes on request. They are used for furniture components, handrails and other interior finishes.",
+   "faq3q": "Can they match other profiles?",
+   "faq3a": "Yes. We can produce them in the same wood as handrails, angle profiles or other finishing profiles, for a coordinated result."
   },
   "angolari": {
    "name": "Angle profiles",

@@ -89,6 +89,8 @@ export interface FamilyChild {
   /** Titolo e nota della tabella esempi, se diversi da quelli generali (es. "Misure standard") */
   examplesTitle?: string
   examplesNote?: string
+  /** Intestazione della prima colonna della tabella esempi, se diversa da "Sezione" */
+  examplesFirstCol?: string
   /** Domande frequenti specifiche del prodotto */
   faqs: FaqItem[]
   image: string
@@ -158,7 +160,7 @@ export const familyBase: { slug: string, en: string, image: string, cover?: stri
   {
     slug: 'profili-di-finitura', en: 'finishing-profiles', image: '/images/profili-legno-finitura.webp', cover: '/images/profili-legno-finitura.webp', related: ['battiscopa', 'boiserie', 'profili-per-quadri'],
     children: [
-      { slug: 'profili-tondi', en: 'round-profiles', image: img('profili-tondi-legno') },
+      { slug: 'profili-tondi', en: 'round-profiles', image: img('profili-tondi-legno'), specHide: ['origin'] },
       { slug: 'angolari', en: 'angle-profiles', image: img('angolari-legno-essenze-tinte') },
       { slug: 'corrimano', en: 'handrails', image: img('corrimano-legno-massello') },
     ],
