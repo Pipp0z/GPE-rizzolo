@@ -648,23 +648,24 @@
    "body1": "Wooden glazing beads hold the glass in a window frame and complete its look. We make them in many shapes and sections, in lengths, ready to be cut and fitted.",
    "body2": "We work with any wood and can develop a dedicated profile from your window, a drawing or a sample. Like all our window profiles, they are sanded on every visible side and free of defects.",
    "use1": "Wooden windows and frames",
-   "use2": "Window and French-door manufacturers",
-   "use3": "Joinery workshops",
-   "use4": "Profiles to your drawing",
+   "use2": "Joinery workshops",
+   "spec": {
+    "essences": "On request",
+    "finishes": "Unfinished"
+   },
+   "exTitle": "Standard sizes",
+   "exNote": "Other sizes on request.",
    "ex1": {
-    "s": "15 × 15 mm",
-    "e": "Ayous",
+    "s": "13 mm rebate",
     "f": "Unfinished"
    },
    "ex2": {
-    "s": "18 × 12 mm",
-    "e": "Pine",
+    "s": "15 mm rebate",
     "f": "Unfinished"
    },
    "ex3": {
-    "s": "20 × 15 mm",
-    "e": "Okoumé",
-    "f": "Unfinished or painted"
+    "s": "17 mm rebate",
+    "f": "Unfinished"
    },
    "faq1q": "Can you reproduce the glazing beads of an existing window?",
    "faq1a": "Yes. From a sample or a drawing we recreate the shape and reproduce it, so you can replace or complete the original glazing beads.",

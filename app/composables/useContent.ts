@@ -78,6 +78,9 @@ export function useContent() {
           body: clist('body'),
           uses: clist('use'),
           examples: examples(ck),
+          examplesTitle: te(`${ck}.exTitle`) ? t(`${ck}.exTitle`) : undefined,
+          examplesNote: te(`${ck}.exNote`) ? t(`${ck}.exNote`) : undefined,
+          specs: specSheet(ck, c.specHide),
           faqs: faqList(ck),
         }
       }),

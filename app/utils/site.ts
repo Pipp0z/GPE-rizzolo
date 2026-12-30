@@ -86,11 +86,14 @@ export interface FamilyChild {
   body: string[]
   uses: string[]
   examples: SpecExample[]
+  /** Titolo e nota della tabella esempi, se diversi da quelli generali (es. "Misure standard") */
+  examplesTitle?: string
+  examplesNote?: string
   /** Domande frequenti specifiche del prodotto */
   faqs: FaqItem[]
   image: string
-  /** Righe della scheda tecnica: sovrascrivono/integrano quelle di default */
-  specs?: SpecRow[]
+  /** Righe della scheda tecnica, già adattate al prodotto */
+  specs: SpecRow[]
   /** Link a una scheda tecnica scaricabile (PDF) */
   pdf?: string
 }
@@ -131,13 +134,13 @@ export interface Family {
  *  `slug` è l'indirizzo italiano (e l'identificativo interno), `en` quello della versione inglese.
  *  `related`: prodotti consigliati in fondo alla scheda, scelti a mano (slug italiani).
  *  `specHide`: righe della scheda tecnica da non mostrare (essences, production, origin, sizes, finishes, cert). */
-export const familyBase: { slug: string, en: string, image: string, cover?: string, related: string[], specHide?: string[], children?: { slug: string, en: string, image: string }[] }[] = [
+export const familyBase: { slug: string, en: string, image: string, cover?: string, related: string[], specHide?: string[], children?: { slug: string, en: string, image: string, specHide?: string[] }[] }[] = [
   { slug: 'battiscopa', en: 'skirting-boards', image: '/images/battiscopa.webp', cover: '/images/battiscopa.webp', related: ['profili-per-serramenti', 'profili-di-finitura', 'boiserie'], specHide: ['production', 'sizes'] },
   { slug: 'profili-per-quadri', en: 'picture-frame-mouldings', image: '/images/profili-quadri-cornice-paesaggio.webp', cover: '/images/profili-quadri-cornice-paesaggio.webp', related: ['boiserie', 'profili-di-finitura', 'semilavorati'], specHide: ['production'] },
   {
     slug: 'profili-per-serramenti', en: 'window-door-profiles', image: '/images/profili-serramenti-finestra.webp', cover: '/images/profili-serramenti-finestra.webp', related: ['battiscopa', 'perlinati', 'semilavorati'],
     children: [
-      { slug: 'fermavetri', en: 'glazing-beads', image: img('fermavetri-legno-sagome') },
+      { slug: 'fermavetri', en: 'glazing-beads', image: img('fermavetri-legno-sagome'), specHide: ['origin'] },
       { slug: 'coprifili', en: 'architraves', image: img('coprifili-fermavetri-legno-serramenti') },
     ],
   },

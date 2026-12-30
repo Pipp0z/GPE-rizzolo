@@ -648,23 +648,24 @@
    "body1": "I fermavetri in legno trattengono il vetro nel serramento e ne completano l’estetica. Li produciamo in molte sagome e sezioni, in asta, pronti per il taglio e il montaggio.",
    "body2": "Lavoriamo qualsiasi essenza e possiamo sviluppare una sagoma dedicata partendo dal tuo serramento, da un disegno o da un campione. Come tutti i nostri profili per serramenti, sono levigati su ogni lato a vista e spurgati dai difetti.",
    "use1": "Serramenti e infissi in legno",
-   "use2": "Produttori di finestre e porte-finestre",
-   "use3": "Falegnamerie",
-   "use4": "Sagome su disegno",
+   "use2": "Falegnamerie",
+   "spec": {
+    "essences": "Su richiesta",
+    "finishes": "Grezzo"
+   },
+   "exTitle": "Misure standard",
+   "exNote": "Altre misure su richiesta.",
    "ex1": {
-    "s": "15 × 15 mm",
-    "e": "Ayous",
+    "s": "Battuta 13 mm",
     "f": "Grezzo"
    },
    "ex2": {
-    "s": "18 × 12 mm",
-    "e": "Pino",
+    "s": "Battuta 15 mm",
     "f": "Grezzo"
    },
    "ex3": {
-    "s": "20 × 15 mm",
-    "e": "Okumè",
-    "f": "Grezzo o verniciato"
+    "s": "Battuta 17 mm",
+    "f": "Grezzo"
    },
    "faq1q": "Potete riprodurre i fermavetri di un serramento esistente?",
    "faq1a": "Sì. Da un campione o da un disegno ricaviamo la sagoma e la riproduciamo, così da sostituire o integrare i fermavetri originali.",
