@@ -426,29 +426,17 @@
   },
   "profili-per-quadri": {
    "name": "Picture frame mouldings",
-   "seoTitle": "Wooden mouldings for picture frames",
+   "seoTitle": "Wooden picture mouldings",
    "seoDescription": "Wooden mouldings for picture frames: many profiles and finishes, any wood, also to your drawing. Made in Santa Giustina in Colle, Padua.",
    "intro": "Lengths of moulding for picture frames and framing, in a range of profiles and finishes.",
-   "body1": "We produce wooden mouldings for picture frames, for framing workshops, companies and designers. Profiles range from simple sections to elaborate mouldings, supplied in lengths ready to be cut and assembled.",
+   "body1": "We produce wooden picture mouldings for framing workshops, retailers, companies and designers. Profiles range from simple sections to elaborate mouldings, supplied in lengths ready to be cut and assembled.",
    "body2": "We work with any kind of wood and can develop a new profile from your drawing or sample.",
    "use1": "Frames for pictures and mirrors",
    "use2": "Framing workshops",
    "use3": "Furnishing and decoration",
-   "use4": "Custom profiles from your drawing",
-   "ex1": {
-    "s": "20 × 15 mm",
-    "e": "Fir",
-    "f": "Unfinished"
-   },
-   "ex2": {
-    "s": "35 × 25 mm",
-    "e": "Ash",
-    "f": "Sanded or stained"
-   },
-   "ex3": {
-    "s": "50 × 30 mm",
-    "e": "Pine",
-    "f": "Unfinished, ready to lacquer"
+   "spec": {
+    "essences": "Ayous, linden, beech, oak",
+    "origin": "Africa and Europe"
    },
    "faq1q": "Do you supply framing workshops?",
    "faq1a": "Yes. We supply framing workshops, companies and designers with mouldings in lengths, ready to be cut and assembled. Quantities and sections are agreed on request.",

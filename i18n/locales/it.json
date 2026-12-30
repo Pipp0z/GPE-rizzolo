@@ -426,29 +426,17 @@
   },
   "profili-per-quadri": {
    "name": "Profili per quadri",
-   "seoTitle": "Profili in legno per cornici e quadri",
+   "seoTitle": "Profili in legno per quadri",
    "seoDescription": "Profili in legno per cornici e quadri: tante sezioni e finiture, in qualsiasi essenza, anche su disegno. Produzione a Santa Giustina in Colle (PD).",
    "intro": "Profili in asta per cornici e incorniciatura, in diverse sezioni e finiture.",
-   "body1": "Produciamo profili in legno per cornici e quadri destinati a laboratori di incorniciatura, aziende e progettisti. Le sezioni vanno dal profilo semplice alla modanatura più elaborata, in asta, pronti per essere tagliati e assemblati.",
+   "body1": "Produciamo profili in legno per quadri destinati a laboratori di incorniciatura, rivenditori, aziende e progettisti. Le sezioni vanno dal profilo semplice alla modanatura più elaborata, in asta, pronti per essere tagliati e assemblati.",
    "body2": "Lavoriamo qualsiasi essenza di legno e possiamo sviluppare una sagoma nuova partendo da un tuo disegno o da un campione.",
    "use1": "Cornici per quadri e specchi",
    "use2": "Laboratori di incorniciatura",
    "use3": "Arredo e decorazione",
-   "use4": "Sagome personalizzate su disegno",
-   "ex1": {
-    "s": "20 × 15 mm",
-    "e": "Abete",
-    "f": "Grezzo"
-   },
-   "ex2": {
-    "s": "35 × 25 mm",
-    "e": "Frassino",
-    "f": "Levigato o tinto"
-   },
-   "ex3": {
-    "s": "50 × 30 mm",
-    "e": "Pino",
-    "f": "Grezzo da laccare"
+   "spec": {
+    "essences": "Ayous, tiglio, faggio, rovere",
+    "origin": "Africa ed Europa"
    },
    "faq1q": "Lavorate per laboratori di incorniciatura?",
    "faq1a": "Sì. Forniamo laboratori di incorniciatura, aziende e progettisti con profili in asta pronti per essere tagliati e assemblati. Quantità e sezioni si concordano in base alla richiesta.",

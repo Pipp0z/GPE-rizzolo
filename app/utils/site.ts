@@ -131,7 +131,7 @@ export interface Family {
  *  `specHide`: righe della scheda tecnica da non mostrare (essences, production, origin, sizes, finishes, cert). */
 export const familyBase: { slug: string, en: string, image: string, cover?: string, related: string[], specHide?: string[], children?: { slug: string, en: string, image: string }[] }[] = [
   { slug: 'battiscopa', en: 'skirting-boards', image: '/images/battiscopa.webp', cover: '/images/battiscopa.webp', related: ['profili-per-serramenti', 'profili-di-finitura', 'boiserie'], specHide: ['production', 'sizes'] },
-  { slug: 'profili-per-quadri', en: 'picture-frame-mouldings', image: '/images/profili-quadri-cornice-paesaggio.webp', cover: '/images/profili-quadri-cornice-paesaggio.webp', related: ['boiserie', 'profili-di-finitura', 'semilavorati'] },
+  { slug: 'profili-per-quadri', en: 'picture-frame-mouldings', image: '/images/profili-quadri-cornice-paesaggio.webp', cover: '/images/profili-quadri-cornice-paesaggio.webp', related: ['boiserie', 'profili-di-finitura', 'semilavorati'], specHide: ['production'] },
   {
     slug: 'profili-per-serramenti', en: 'window-door-profiles', image: '/images/profili-serramenti-finestra.webp', cover: '/images/profili-serramenti-finestra.webp', related: ['battiscopa', 'perlinati', 'semilavorati'],
     children: [
