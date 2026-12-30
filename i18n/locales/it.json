@@ -80,16 +80,17 @@
   "t2": "essenza.",
   "p": "Dalla scelta del legno alla profilatura: lavoriamo l’essenza che serve al tuo progetto, con attenzione a precisione e qualità della finitura.",
   "note": "Alcune tipologie. Altre essenze su richiesta.",
-  "alt": "Alcune tipologie di legno: abete, pino, larice, meranti, okumè, rovere, frassino"
+  "alt": "Alcune tipologie di legno: abete, pino, larice, ayous, okumè, rovere, frassino"
  },
  "essence": {
   "1": "Abete",
   "2": "Pino",
   "3": "Larice",
-  "4": "Meranti",
+  "4": "Ayous",
   "5": "Okumè",
   "6": "Rovere",
-  "7": "Frassino"
+  "7": "Frassino",
+  "8": "Red Grandis"
  },
  "cus": {
   "kicker": "Su misura",
@@ -117,14 +118,14 @@
   "capP": "Produciamo su misura in asta, in serie o su disegno, con la stessa cura per il pezzo singolo e per la fornitura continuativa.",
   "qty": "Quantità",
   "qtyV": "Dalle richieste singole alle forniture in serie",
-  "essV": "Abete, pino, larice, meranti, okumè, rovere, frassino e altre essenze su richiesta",
+  "essV": "Abete, pino, larice, ayous, okumè, rovere, frassino e altre essenze su richiesta",
   "finV": "Grezzo, piallato, levigato, laccato, tinto o con colorazione personalizzata",
   "famT": "Anche su misura",
   "famP": "Ogni famiglia del nostro catalogo può essere prodotta nelle tue misure.",
   "faq1q": "Potete riprodurre un profilo esistente?",
   "faq1a": "Sì. Partendo da un campione o da un disegno ricaviamo la sagoma e la riproduciamo nell’essenza che preferisci: utile nelle ristrutturazioni e nei restauri, quando bisogna integrare o sostituire solo una parte.",
   "faq2q": "In quali essenze lavorate?",
-  "faq2a": "In qualsiasi essenza di legno, ad esempio abete, pino, larice, meranti, okumè, rovere e frassino. Se non sai quale scegliere, valutiamo insieme la più adatta all’uso.",
+  "faq2a": "In qualsiasi essenza di legno, ad esempio abete, pino, larice, ayous, okumè, rovere e frassino. Se non sai quale scegliere, valutiamo insieme la più adatta all’uso.",
   "faq3q": "Producete anche piccole quantità?",
   "faq3a": "Seguiamo sia richieste singole sia forniture in serie: quantità e tempi di consegna si concordano insieme in fase di preventivo.",
   "faq4q": "I profili su misura sono forniti già rifiniti?",
@@ -466,7 +467,7 @@
    "use4": "Serie e pezzi su misura",
    "ex1": {
     "s": "15 × 15 mm",
-    "e": "Meranti",
+    "e": "Ayous",
     "f": "Grezzo"
    },
    "ex2": {
@@ -484,7 +485,7 @@
    "faq2q": "Potete produrre profili per serramenti già esistenti?",
    "faq2a": "Sì. Partendo da un campione del profilo o da un disegno riproduciamo la sagoma, così da integrare o sostituire parti di serramenti esistenti.",
    "faq3q": "In quali essenze producete i profili per serramenti?",
-   "faq3a": "In qualsiasi essenza, ad esempio meranti, pino, larice o rovere. Di solito si sceglie la stessa essenza del serramento: valutiamo insieme la soluzione più adatta."
+   "faq3a": "In qualsiasi essenza, ad esempio ayous, pino, larice o rovere. Di solito si sceglie la stessa essenza del serramento: valutiamo insieme la soluzione più adatta."
   },
   "perlinati": {
    "name": "Perlinati",
@@ -574,7 +575,7 @@
    },
    "ex3": {
     "s": "60 × 40 mm",
-    "e": "Meranti",
+    "e": "Ayous",
     "f": "Piallato"
    },
    "faq1q": "Quali semilavorati producete?",
@@ -665,7 +666,7 @@
    "use4": "Sagome su disegno",
    "ex1": {
     "s": "15 × 15 mm",
-    "e": "Meranti",
+    "e": "Ayous",
     "f": "Grezzo"
    },
    "ex2": {

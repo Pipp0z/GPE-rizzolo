@@ -84,7 +84,7 @@ export function useContent() {
 
   const nav = computed(() => navLinks.map(l => ({ label: t(`nav.${l.key}`), href: l.href })))
 
-  const essences = computed(() => Array.from({ length: 7 }, (_, i) => t(`essence.${i + 1}`)))
+  const essences = computed(() => Array.from({ length: 8 }, (_, i) => t(`essence.${i + 1}`)))
   const otherProducts = computed(() => Array.from({ length: 4 }, (_, i) => t(`other.${i + 1}`)))
   const steps = computed(() => [1, 2, 3].map(n => ({ n: `0${n}`, title: t(`step.${n}t`), text: t(`step.${n}`) })))
   const history = computed(() => [1, 2, 3, 4].map(n => ({ label: t(`hist.${n}l`), title: t(`hist.${n}t`), text: t(`hist.${n}`) })))

@@ -80,16 +80,17 @@
   "t2": "wood.",
   "p": "From choosing the wood to profiling: we work the wood your project needs, with attention to precision and finish quality.",
   "note": "Some of our woods. Others on request.",
-  "alt": "Some wood types: fir, pine, larch, meranti, okoumé, oak, ash"
+  "alt": "Some wood types: fir, pine, larch, ayous, okoumé, oak, ash"
  },
  "essence": {
   "1": "Fir",
   "2": "Pine",
   "3": "Larch",
-  "4": "Meranti",
+  "4": "Ayous",
   "5": "Okoumé",
   "6": "Oak",
-  "7": "Ash"
+  "7": "Ash",
+  "8": "Red Grandis"
  },
  "cus": {
   "kicker": "Made to measure",
@@ -117,14 +118,14 @@
   "capP": "We make to measure in lengths, in series or to drawing, with the same care for a single piece and for an ongoing supply.",
   "qty": "Quantities",
   "qtyV": "From single requests to series supply",
-  "essV": "Fir, pine, larch, meranti, okoume, oak, ash and other species on request",
+  "essV": "Fir, pine, larch, ayous, okoume, oak, ash and other species on request",
   "finV": "Raw, planed, sanded, lacquered, stained or custom-coloured",
   "famT": "Also made to measure",
   "famP": "Every product family in our catalogue can be made to your measurements.",
   "faq1q": "Can you reproduce an existing profile?",
   "faq1a": "Yes. From a sample or a drawing we take the shape and reproduce it in the wood you prefer: useful in renovations and restorations, when only part needs to be matched or replaced.",
   "faq2q": "Which woods do you work with?",
-  "faq2a": "Any wood species, for example fir, pine, larch, meranti, okoume, oak and ash. If you’re unsure which to choose, we’ll assess together the one best suited to the use.",
+  "faq2a": "Any wood species, for example fir, pine, larch, ayous, okoume, oak and ash. If you’re unsure which to choose, we’ll assess together the one best suited to the use.",
   "faq3q": "Do you also produce small quantities?",
   "faq3a": "We handle both single requests and series supply: quantities and delivery times are agreed together when quoting.",
   "faq4q": "Are custom profiles supplied already finished?",
@@ -466,7 +467,7 @@
    "use4": "Series and made-to-measure pieces",
    "ex1": {
     "s": "15 × 15 mm",
-    "e": "Meranti",
+    "e": "Ayous",
     "f": "Unfinished"
    },
    "ex2": {
@@ -484,7 +485,7 @@
    "faq2q": "Can you make profiles for existing windows?",
    "faq2a": "Yes. From a sample of the profile or a drawing we reproduce the shape, so you can complete or replace parts of existing windows and doors.",
    "faq3q": "Which woods do you use for window profiles?",
-   "faq3a": "Any wood, for example meranti, pine, larch or oak. The same wood as the window frame is usually chosen: we can help you pick the best option."
+   "faq3a": "Any wood, for example ayous, pine, larch or oak. The same wood as the window frame is usually chosen: we can help you pick the best option."
   },
   "perlinati": {
    "name": "Tongue-and-groove boards",
@@ -574,7 +575,7 @@
    },
    "ex3": {
     "s": "60 × 40 mm",
-    "e": "Meranti",
+    "e": "Ayous",
     "f": "Planed"
    },
    "faq1q": "Which semi-finished products do you make?",
@@ -665,7 +666,7 @@
    "use4": "Profiles to your drawing",
    "ex1": {
     "s": "15 × 15 mm",
-    "e": "Meranti",
+    "e": "Ayous",
     "f": "Unfinished"
    },
    "ex2": {

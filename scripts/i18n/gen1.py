@@ -79,13 +79,13 @@ a('mat.p', 'Dalla scelta del legno alla profilatura: lavoriamo l’essenza che s
   "Du choix du bois au profilage : nous travaillons l'essence dont votre projet a besoin, avec soin pour la précision et la qualité de finition.",
   'Von der Auswahl des Holzes bis zum Profilieren: Wir verarbeiten die Holzart, die Ihr Projekt braucht – mit Sorgfalt bei Präzision und Oberflächenqualität.')
 a('mat.note', 'Alcune tipologie. Altre essenze su richiesta.', 'Some of our woods. Others on request.', "Quelques essences. D'autres sur demande.", 'Einige Holzarten. Weitere auf Anfrage.')
-a('mat.alt', 'Alcune tipologie di legno: abete, pino, larice, meranti, okumè, rovere, frassino',
-  'Some wood types: fir, pine, larch, meranti, okoumé, oak, ash',
+a('mat.alt', 'Alcune tipologie di legno: abete, pino, larice, ayous, okumè, rovere, frassino',
+  'Some wood types: fir, pine, larch, ayous, okoumé, oak, ash',
   'Quelques types de bois : sapin, pin, mélèze, méranti, okoumé, chêne, frêne',
-  'Einige Holzarten: Tanne, Kiefer, Lärche, Meranti, Okoume, Eiche, Esche')
+  'Einige Holzarten: Tanne, Kiefer, Lärche, Ayous, Okoume, Eiche, Esche')
 for i, (it, en, fr, de) in enumerate([
     ('Abete', 'Fir', 'Sapin', 'Tanne'), ('Pino', 'Pine', 'Pin', 'Kiefer'), ('Larice', 'Larch', 'Mélèze', 'Lärche'),
-    ('Meranti', 'Meranti', 'Méranti', 'Meranti'), ('Okumè', 'Okoumé', 'Okoumé', 'Okoume'),
+    ('Ayous', 'Ayous', 'Ayous', 'Ayous'), ('Okumè', 'Okoumé', 'Okoumé', 'Okoume'),
     ('Rovere', 'Oak', 'Chêne', 'Eiche'), ('Frassino', 'Ash', 'Frêne', 'Esche')], 1):
     a(f'essence.{i}', it, en, fr, de)
 
@@ -116,14 +116,14 @@ a('cpage.capT2', 'qualsiasi sezione.', 'any section.', '', '')
 a('cpage.capP', 'Produciamo su misura in asta, in serie o su disegno, con la stessa cura per il pezzo singolo e per la fornitura continuativa.', 'We make to measure in lengths, in series or to drawing, with the same care for a single piece and for an ongoing supply.', '', '')
 a('cpage.qty', 'Quantità', 'Quantities', '', '')
 a('cpage.qtyV', 'Dalle richieste singole alle forniture in serie', 'From single requests to series supply', '', '')
-a('cpage.essV', 'Abete, pino, larice, meranti, okumè, rovere, frassino e altre essenze su richiesta', 'Fir, pine, larch, meranti, okoume, oak, ash and other species on request', '', '')
+a('cpage.essV', 'Abete, pino, larice, ayous, okumè, rovere, frassino e altre essenze su richiesta', 'Fir, pine, larch, ayous, okoume, oak, ash and other species on request', '', '')
 a('cpage.finV', 'Grezzo, piallato, levigato, laccato, tinto o con colorazione personalizzata', 'Raw, planed, sanded, lacquered, stained or custom-coloured', '', '')
 a('cpage.famT', 'Anche su misura', 'Also made to measure', '', '')
 a('cpage.famP', 'Ogni famiglia del nostro catalogo può essere prodotta nelle tue misure.', 'Every product family in our catalogue can be made to your measurements.', '', '')
 a('cpage.faq1q', 'Potete riprodurre un profilo esistente?', 'Can you reproduce an existing profile?', '', '')
 a('cpage.faq1a', 'Sì. Partendo da un campione o da un disegno ricaviamo la sagoma e la riproduciamo nell’essenza che preferisci: utile nelle ristrutturazioni e nei restauri, quando bisogna integrare o sostituire solo una parte.', 'Yes. From a sample or a drawing we take the shape and reproduce it in the wood you prefer: useful in renovations and restorations, when only part needs to be matched or replaced.', '', '')
 a('cpage.faq2q', 'In quali essenze lavorate?', 'Which woods do you work with?', '', '')
-a('cpage.faq2a', 'In qualsiasi essenza di legno, ad esempio abete, pino, larice, meranti, okumè, rovere e frassino. Se non sai quale scegliere, valutiamo insieme la più adatta all’uso.', 'Any wood species, for example fir, pine, larch, meranti, okoume, oak and ash. If you’re unsure which to choose, we’ll assess together the one best suited to the use.', '', '')
+a('cpage.faq2a', 'In qualsiasi essenza di legno, ad esempio abete, pino, larice, ayous, okumè, rovere e frassino. Se non sai quale scegliere, valutiamo insieme la più adatta all’uso.', 'Any wood species, for example fir, pine, larch, ayous, okoume, oak and ash. If you’re unsure which to choose, we’ll assess together the one best suited to the use.', '', '')
 a('cpage.faq3q', 'Producete anche piccole quantità?', 'Do you also produce small quantities?', '', '')
 a('cpage.faq3a', 'Seguiamo sia richieste singole sia forniture in serie: quantità e tempi di consegna si concordano insieme in fase di preventivo.', 'We handle both single requests and series supply: quantities and delivery times are agreed together when quoting.', '', '')
 a('cpage.faq4q', 'I profili su misura sono forniti già rifiniti?', 'Are custom profiles supplied already finished?', '', '')
