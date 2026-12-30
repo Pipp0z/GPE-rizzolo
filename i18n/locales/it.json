@@ -551,33 +551,29 @@
    "seoTitle": "Semilavorati in legno su misura",
    "seoDescription": "Semilavorati in legno di varie sezioni e lunghezze, in qualsiasi essenza, anche su misura. Produzione a Santa Giustina in Colle (PD).",
    "intro": "Semilavorati in legno di varie sezioni, in qualsiasi essenza.",
-   "body1": "Forniamo semilavorati in legno in diverse sezioni e lunghezze, pronti per le lavorazioni successive.",
-   "body2": "Possiamo preparare le misure e le essenze richieste dal tuo ciclo produttivo.",
-   "use1": "Falegnamerie e industrie del legno",
-   "use2": "Masselli per porte",
-   "use3": "Piattine e listelli",
-   "use4": "Sezioni su misura",
+   "body1": "I semilavorati sono elementi in legno che hanno già affrontato una prima fase di lavorazione: arrivano al cliente pronti per essere completati, con meno passaggi in laboratorio e tempi di produzione più brevi.",
+   "body2": "Realizziamo elementi e semilavorati in legno incollato per il settore dei serramenti, dell’arredamento e della falegnameria, ad esempio componenti in legno lamellare e particolari per mobili e arredi. Lavoriamo diverse essenze, dimensioni e sezioni e, su richiesta, eseguiamo lavorazioni aggiuntive come forature e altre personalizzazioni.",
+   "use1": "Falegnamerie",
+   "use2": "Industrie del legno",
+   "exCol": "Prodotto",
+   "exNote": "Essenze, misure e lavorazioni si definiscono su richiesta.",
    "ex1": {
-    "s": "40 × 40 mm",
-    "e": "Abete",
-    "f": "Piallato"
+    "s": "Lamellare",
+    "e": "Su richiesta",
+    "f": "Grezzo"
    },
    "ex2": {
-    "s": "45 × 25 mm",
-    "e": "Pino",
-    "f": "Piallato"
-   },
-   "ex3": {
-    "s": "60 × 40 mm",
-    "e": "Ayous",
-    "f": "Piallato"
+    "s": "Componenti per arredamento",
+    "e": "Su richiesta",
+    "f": "Grezzo"
    },
    "faq1q": "Quali semilavorati producete?",
-   "faq1a": "Listelli, piattine, masselli per porte e sezioni di vario tipo, pronti per le lavorazioni successive del tuo ciclo produttivo.",
+   "faq1a": "Soprattutto elementi in legno incollato: componenti in lamellare per serramenti, ma anche particolari per mobili e arredi. Li consegniamo già pronti per essere completati nel tuo laboratorio e, se serve, con forature o altre lavorazioni già eseguite.",
    "faq2q": "Potete preparare misure specifiche per la nostra produzione?",
    "faq2a": "Sì. Prepariamo sezioni, lunghezze ed essenze in base alle esigenze del tuo ciclo produttivo.",
-   "faq3q": "Lavorate anche su forniture ripetute?",
-   "faq3a": "Sì. Seguiamo sia richieste singole sia forniture in serie: quantità e tempi di consegna si concordano insieme."
+   "faq3q": "Eseguite lavorazioni conto terzi?",
+   "faq3a": "Sì. Eseguiamo lavorazioni conto terzi per falegnamerie e industrie del legno, anche partendo dal materiale fornito dal cliente. Descrivici le lavorazioni che ti servono: quantità e tempi di consegna si concordano insieme.",
+   "body3": "Ogni prodotto viene realizzato in base alle esigenze del cliente, con particolare attenzione alla qualità dei materiali, alla precisione delle lavorazioni e alla cura del risultato finale."
   },
   "profili-di-finitura": {
    "name": "Profili di finitura",

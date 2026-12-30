@@ -9,6 +9,8 @@ const props = defineProps<{
   /** Titolo e nota della tabella esempi, se diversi da quelli generali */
   examplesTitle?: string
   examplesNote?: string
+  /** Intestazione della prima colonna, se diversa da "Sezione" (es. "Prodotto") */
+  examplesFirstCol?: string
   /** Link al preventivo, già precompilato con il prodotto */
   quoteTo: RouteLocationRaw
   pdf?: string
@@ -22,24 +24,30 @@ const showEssence = computed(() => props.examples?.some(ex => ex.essence) ?? fal
 
 <template>
   <div>
-    <h2 v-reveal class="display text-[32px]">{{ $t('spec.title') }}</h2>
-    <div v-if="shape" v-reveal class="blueprint mt-3 border-2 border-ink bg-cream px-6 py-4 md:hidden">
-      <ProfileDrawing :shape="shape" />
-    </div>
-    <dl class="mt-3 border-t-2 border-ink font-mono text-[13px]">
-      <div v-for="(r, i) in rows" :key="r.label" v-reveal="100 + i * 80" class="reveal-x grid grid-cols-[150px_1fr] gap-5 border-b border-line py-3">
-        <dt class="uppercase tracking-[.1em] text-muted">{{ r.label }}</dt>
-        <dd class="text-ink">{{ r.value }}</dd>
+    <!-- Senza righe la scheda tecnica non si mostra e la tabella esempi diventa il titolo principale -->
+    <template v-if="rows.length">
+      <h2 v-reveal class="display text-[32px]">{{ $t('spec.title') }}</h2>
+      <div v-if="shape" v-reveal class="blueprint mt-3 border-2 border-ink bg-cream px-6 py-4 md:hidden">
+        <ProfileDrawing :shape="shape" />
       </div>
-    </dl>
+      <dl class="mt-3 border-t-2 border-ink font-mono text-[13px]">
+        <div v-for="(r, i) in rows" :key="r.label" v-reveal="100 + i * 80" class="reveal-x grid grid-cols-[150px_1fr] gap-5 border-b border-line py-3">
+          <dt class="uppercase tracking-[.1em] text-muted">{{ r.label }}</dt>
+          <dd class="text-ink">{{ r.value }}</dd>
+        </div>
+      </dl>
+    </template>
 
     <template v-if="examples?.length">
-      <h3 v-reveal class="display mt-8 text-[24px]">{{ examplesTitle ?? $t('spec.examples') }}</h3>
+      <component :is="rows.length ? 'h3' : 'h2'" v-reveal class="display" :class="rows.length ? 'mt-8 text-[24px]' : 'text-[32px]'">{{ examplesTitle ?? $t('spec.examples') }}</component>
+      <div v-if="shape && !rows.length" v-reveal class="blueprint mt-3 border-2 border-ink bg-cream px-6 py-4 md:hidden">
+        <ProfileDrawing :shape="shape" />
+      </div>
       <div class="mt-3 overflow-x-auto">
         <table class="w-full border-t-2 border-ink font-mono text-[13px]">
           <thead>
             <tr class="border-b border-line text-left uppercase tracking-[.1em] text-muted">
-              <th scope="col" class="py-2.5 pr-4 font-medium">{{ $t('spec.exSection') }}</th>
+              <th scope="col" class="py-2.5 pr-4 font-medium">{{ examplesFirstCol ?? $t('spec.exSection') }}</th>
               <th v-if="showEssence" scope="col" class="py-2.5 pr-4 font-medium">{{ $t('spec.exEssence') }}</th>
               <th scope="col" class="py-2.5 font-medium">{{ $t('spec.exFinish') }}</th>
             </tr>

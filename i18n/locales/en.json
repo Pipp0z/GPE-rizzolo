@@ -551,33 +551,29 @@
    "seoTitle": "Semi-finished wood products",
    "seoDescription": "Semi-finished wood products in various sections and lengths, in any wood, also made to measure. Made in Santa Giustina in Colle, Padua.",
    "intro": "Semi-finished wood products in various sections, in any wood.",
-   "body1": "We supply semi-finished wood products in different sections and lengths, ready for further processing.",
-   "body2": "We can prepare the sizes and woods your production cycle requires.",
-   "use1": "Joinery and wood industries",
-   "use2": "Door blanks",
-   "use3": "Flat strips and battens",
-   "use4": "Custom sections",
+   "body1": "Semi-finished products are wooden elements that have already been through a first stage of processing: they reach the customer ready to be completed, with fewer steps in the workshop and shorter production times.",
+   "body2": "We make glued wood elements and semi-finished products for the window and door, furniture and joinery sectors, for example laminated wood components and parts for furniture and interiors. We work with different woods, sizes and sections and, on request, carry out additional machining such as drilling and other customisations.",
+   "use1": "Joinery workshops",
+   "use2": "Wood industries",
+   "exCol": "Product",
+   "exNote": "Woods, sizes and machining are defined on request.",
    "ex1": {
-    "s": "40 × 40 mm",
-    "e": "Fir",
-    "f": "Planed"
+    "s": "Laminated wood",
+    "e": "On request",
+    "f": "Unfinished"
    },
    "ex2": {
-    "s": "45 × 25 mm",
-    "e": "Pine",
-    "f": "Planed"
-   },
-   "ex3": {
-    "s": "60 × 40 mm",
-    "e": "Ayous",
-    "f": "Planed"
+    "s": "Furniture components",
+    "e": "On request",
+    "f": "Unfinished"
    },
    "faq1q": "Which semi-finished products do you make?",
-   "faq1a": "Battens, flat strips, solid blocks for doors and sections of all kinds, ready for the next steps of your production.",
+   "faq1a": "Mainly glued wood elements: laminated components for windows and doors, as well as parts for furniture and interiors. We deliver them ready to be completed in your workshop and, if needed, already drilled or otherwise machined.",
    "faq2q": "Can you prepare specific sizes for our production?",
    "faq2a": "Yes. We prepare sections, lengths and woods to suit your production process.",
-   "faq3q": "Do you handle repeat orders?",
-   "faq3a": "Yes. We handle both one-off requests and series supplies: quantities and delivery times are agreed together."
+   "faq3q": "Do you carry out contract machining?",
+   "faq3a": "Yes. We carry out contract machining for joinery workshops and wood industries, also using material supplied by the customer. Describe the work you need: quantities and delivery times are agreed together.",
+   "body3": "Every product is made to the customer’s requirements, with particular care for the quality of the materials, the precision of the machining and the finish of the final result."
   },
   "profili-di-finitura": {
    "name": "Finishing profiles",

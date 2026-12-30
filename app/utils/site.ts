@@ -118,6 +118,8 @@ export interface Family {
   /** Titolo e nota della tabella esempi, se diversi da quelli generali (es. "Misure standard") */
   examplesTitle?: string
   examplesNote?: string
+  /** Intestazione della prima colonna della tabella esempi, se diversa da "Sezione" */
+  examplesFirstCol?: string
   /** Righe della scheda tecnica, già adattate al prodotto */
   specs: SpecRow[]
   /** Blocco "Lavorazione e qualità": se presente sostituisce la scheda tecnica */
@@ -152,7 +154,7 @@ export const familyBase: { slug: string, en: string, image: string, cover?: stri
     ],
   },
   { slug: 'profili-per-saune', en: 'sauna-profiles', image: '/images/sauna-legno-secchio.webp', cover: '/images/sauna-legno-secchio.webp', related: ['perlinati', 'semilavorati', 'profili-di-finitura'], specHide: ['sizes', 'cert'] },
-  { slug: 'semilavorati', en: 'semi-finished-products', image: '/images/semilavorati.webp', cover: '/images/semilavorati.webp', related: ['perlinati', 'profili-per-serramenti', 'profili-per-quadri'] },
+  { slug: 'semilavorati', en: 'semi-finished-products', image: '/images/semilavorati.webp', cover: '/images/semilavorati.webp', related: ['perlinati', 'profili-per-serramenti', 'profili-per-quadri'], specHide: ['essences', 'production', 'origin', 'sizes', 'finishes', 'cert'] },
   {
     slug: 'profili-di-finitura', en: 'finishing-profiles', image: '/images/profili-legno-finitura.webp', cover: '/images/profili-legno-finitura.webp', related: ['battiscopa', 'boiserie', 'profili-per-quadri'],
     children: [

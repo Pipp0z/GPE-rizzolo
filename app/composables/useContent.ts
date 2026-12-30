@@ -48,6 +48,7 @@ export function useContent() {
       examples: examples(k),
       examplesTitle: te(`${k}.exTitle`) ? t(`${k}.exTitle`) : undefined,
       examplesNote: te(`${k}.exNote`) ? t(`${k}.exNote`) : undefined,
+      examplesFirstCol: te(`${k}.exCol`) ? t(`${k}.exCol`) : undefined,
       specs: specSheet(k, b.specHide),
       // Blocco "Lavorazione e qualità": se c'è, prende il posto della scheda tecnica
       quality: te(`${k}.quality.title`)
