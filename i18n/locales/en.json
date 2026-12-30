@@ -516,24 +516,31 @@
    "body2": "Get in touch and tell us about your project: together we will find the most suitable solution.",
    "use1": "Sauna builders",
    "use2": "Cladding and finishes",
-   "use3": "Sections to your drawing",
+   "spec": {
+    "essences": "Ayous, hemlock",
+    "production": "In series",
+    "origin": "Africa and America",
+    "finishes": "Unfinished"
+   },
+   "exTitle": "Standard sizes",
+   "exNote": "Other sizes on request.",
    "ex1": {
-    "s": "90 × 15 mm",
-    "e": "Fir",
+    "s": "12 × 95 mm",
+    "e": "Ayous, hemlock",
     "f": "Unfinished"
    },
    "ex2": {
-    "s": "42 × 28 mm",
-    "e": "Fir",
-    "f": "Sanded"
+    "s": "22 × 80 mm",
+    "e": "Ayous, hemlock",
+    "f": "Unfinished"
    },
    "ex3": {
-    "s": "68 × 15 mm",
-    "e": "Pine",
+    "s": "28 × 90 mm",
+    "e": "Ayous, hemlock",
     "f": "Unfinished"
    },
    "faq1q": "Which wood is best for a sauna?",
-   "faq1a": "It depends on the project and how the sauna will be used. We work with any wood: tell us about your project and we will choose the right one together.",
+   "faq1a": "For saunas we use ayous and hemlock: light, stable woods with little resin, well suited to high temperatures. Besides natural wood, we can also supply thermally treated material, which is even more stable, more resistant to humidity and darker in tone. Tell us about your project and we will help you choose the best option.",
    "faq2q": "Can you make sauna profiles to drawing?",
    "faq2a": "Yes. We make profiles in the section your project needs, from a drawing, a sample or your specifications.",
    "faq3q": "Do you supply sauna builders?",

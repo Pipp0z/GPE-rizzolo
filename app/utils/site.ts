@@ -151,7 +151,7 @@ export const familyBase: { slug: string, en: string, image: string, cover?: stri
       { slug: 'masselli-piallati', en: 'planed-solid-timber', image: img('masselli-piallati-legno') },
     ],
   },
-  { slug: 'profili-per-saune', en: 'sauna-profiles', image: '/images/sauna-legno-secchio.webp', cover: '/images/sauna-legno-secchio.webp', related: ['perlinati', 'semilavorati', 'profili-di-finitura'] },
+  { slug: 'profili-per-saune', en: 'sauna-profiles', image: '/images/sauna-legno-secchio.webp', cover: '/images/sauna-legno-secchio.webp', related: ['perlinati', 'semilavorati', 'profili-di-finitura'], specHide: ['sizes', 'cert'] },
   { slug: 'semilavorati', en: 'semi-finished-products', image: '/images/semilavorati.webp', cover: '/images/semilavorati.webp', related: ['perlinati', 'profili-per-serramenti', 'profili-per-quadri'] },
   {
     slug: 'profili-di-finitura', en: 'finishing-profiles', image: '/images/profili-legno-finitura.webp', cover: '/images/profili-legno-finitura.webp', related: ['battiscopa', 'boiserie', 'profili-per-quadri'],

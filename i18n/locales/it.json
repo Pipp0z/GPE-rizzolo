@@ -516,24 +516,31 @@
    "body2": "Contattaci per descriverci il tuo progetto: valutiamo insieme la soluzione più adatta.",
    "use1": "Costruttori di saune",
    "use2": "Rivestimenti e finiture",
-   "use3": "Sezioni su disegno",
+   "spec": {
+    "essences": "Ayous, hemlock",
+    "production": "In serie",
+    "origin": "Africa e America",
+    "finishes": "Grezzo"
+   },
+   "exTitle": "Misure standard",
+   "exNote": "Altre misure su richiesta.",
    "ex1": {
-    "s": "90 × 15 mm",
-    "e": "Abete",
+    "s": "12 × 95 mm",
+    "e": "Ayous, hemlock",
     "f": "Grezzo"
    },
    "ex2": {
-    "s": "42 × 28 mm",
-    "e": "Abete",
-    "f": "Levigato"
+    "s": "22 × 80 mm",
+    "e": "Ayous, hemlock",
+    "f": "Grezzo"
    },
    "ex3": {
-    "s": "68 × 15 mm",
-    "e": "Pino",
+    "s": "28 × 90 mm",
+    "e": "Ayous, hemlock",
     "f": "Grezzo"
    },
    "faq1q": "Quale essenza è più adatta per una sauna?",
-   "faq1a": "Dipende dal progetto e dall’uso. Lavoriamo qualsiasi essenza: raccontaci il progetto e valutiamo insieme quella più adatta.",
+   "faq1a": "Per le saune utilizziamo ayous e hemlock, legni leggeri, stabili e poveri di resina, adatti alle alte temperature. Oltre al legno naturale possiamo fornire anche materiale termotrattato, ancora più stabile, più resistente all’umidità e dalla tonalità più scura. Raccontaci il progetto e valutiamo insieme la soluzione più adatta.",
    "faq2q": "Potete produrre profili per saune su disegno?",
    "faq2a": "Sì. Realizziamo i profili nella sezione richiesta dal progetto, partendo da un disegno, da un campione o dalle tue specifiche.",
    "faq3q": "Lavorate per costruttori di saune?",
