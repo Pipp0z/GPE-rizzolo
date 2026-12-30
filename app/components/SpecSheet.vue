@@ -56,13 +56,7 @@ const showEssence = computed(() => props.examples?.some(ex => ex.essence) ?? fal
       <p v-reveal="350" class="mt-2 text-[13px] leading-snug text-muted">{{ examplesNote ?? $t('spec.exNote') }}</p>
     </template>
 
-    <div v-reveal="150" class="mt-6 border-2 border-ink bg-cream p-5 shadow-[6px_6px_0_#ee7623]">
-      <p class="display text-[22px] !text-ink">{{ $t('spec.customT') }}</p>
-      <p class="mt-1.5 text-[14px] leading-relaxed">{{ $t('spec.customP') }}</p>
-      <NuxtLinkLocale :to="quoteTo" class="mt-4 inline-flex items-center gap-2 border-b-2 border-brand-ink pb-1 font-mono text-[12px] font-medium uppercase tracking-[.08em] text-brand-ink hover:border-ink hover:text-ink">
-        {{ $t('spec.customCta') }} <span aria-hidden="true">→</span>
-      </NuxtLinkLocale>
-    </div>
+    <SpecCustomBox class="mt-6" :quote-to="quoteTo" />
 
     <a v-if="pdf" :href="pdf" target="_blank" rel="noopener" download class="btn btn-secondary mt-5">{{ $t('modal.pdf') }}</a>
   </div>

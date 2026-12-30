@@ -117,6 +117,8 @@ export interface Family {
   examplesNote?: string
   /** Righe della scheda tecnica, già adattate al prodotto */
   specs: SpecRow[]
+  /** Blocco "Lavorazione e qualità": se presente sostituisce la scheda tecnica */
+  quality?: { title: string, intro: string, points: { title: string, text: string }[] }
   /** Domande frequenti specifiche del prodotto */
   faqs: FaqItem[]
   image: string

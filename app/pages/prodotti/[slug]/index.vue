@@ -112,7 +112,18 @@ watchEffect(() => {
             <p v-for="p in family.body" :key="p" v-reveal>{{ p }}</p>
           </div>
 
-          <SpecSheet class="mt-10" :shape="SHAPES[family.slug] ?? 'battiscopa'" :rows="family.specs" :examples="family.examples" :examples-title="family.examplesTitle" :examples-note="family.examplesNote" :quote-to="{ name: 'contatti', query: { prodotto: family.slug } }" />
+          <div v-if="family.quality" class="mt-10">
+            <h2 v-reveal class="display text-[32px]">{{ family.quality.title }}</h2>
+            <p v-reveal class="mt-3 text-[16px] leading-relaxed">{{ family.quality.intro }}</p>
+            <ul class="mt-4 grid gap-3 border-t-2 border-ink pt-4 text-[16px] leading-relaxed">
+              <li v-for="(q, i) in family.quality.points" :key="q.title" v-reveal="100 + i * 80" class="reveal-x flex gap-3">
+                <span class="font-mono text-brand-ink" aria-hidden="true">→</span>
+                <span><strong>{{ q.title }}</strong>: {{ q.text }}</span>
+              </li>
+            </ul>
+            <SpecCustomBox class="mt-6" :quote-to="{ name: 'contatti', query: { prodotto: family.slug } }" />
+          </div>
+          <SpecSheet v-else class="mt-10":shape="SHAPES[family.slug] ?? 'battiscopa'" :rows="family.specs" :examples="family.examples" :examples-title="family.examplesTitle" :examples-note="family.examplesNote" :quote-to="{ name: 'contatti', query: { prodotto: family.slug } }" />
 
           <h2 v-reveal class="display mt-10 text-[32px]">{{ $t('prod.uses') }}</h2>
           <ul class="mt-3 grid gap-2 text-[16px]">

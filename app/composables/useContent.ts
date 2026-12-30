@@ -49,6 +49,14 @@ export function useContent() {
       examplesTitle: te(`${k}.exTitle`) ? t(`${k}.exTitle`) : undefined,
       examplesNote: te(`${k}.exNote`) ? t(`${k}.exNote`) : undefined,
       specs: specSheet(k, b.specHide),
+      // Blocco "Lavorazione e qualità": se c'è, prende il posto della scheda tecnica
+      quality: te(`${k}.quality.title`)
+        ? {
+            title: t(`${k}.quality.title`),
+            intro: t(`${k}.quality.intro`),
+            points: [1, 2, 3, 4, 5, 6].filter(i => te(`${k}.quality.p${i}t`)).map(i => ({ title: t(`${k}.quality.p${i}t`), text: t(`${k}.quality.p${i}`) })),
+          }
+        : undefined,
       faqs: faqList(k),
       children: b.children?.map((c) => {
         const ck = `children.${c.slug}`

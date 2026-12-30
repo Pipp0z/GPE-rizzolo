@@ -448,35 +448,31 @@
   "profili-per-serramenti": {
    "name": "Window & door profiles",
    "seoTitle": "Wooden profiles for windows and doors",
-   "seoDescription": "Glazing beads, architraves and wooden profiles for windows and doors, made to measure in any wood. Made in Santa Giustina in Colle, Padua.",
+   "seoDescription": "Wooden glazing beads and architraves for windows and doors, sanded on all visible sides and free of defects. Made in Santa Giustina in Colle, Padua, since 1960.",
    "intro": "Glazing beads, architraves and profiles for window frames, with attention to size and finish.",
    "body1": "We produce wooden profiles for windows and doors, in sizes and finishes agreed with the customer. Profiling in lengths is our core business and is carried out with great attention to precision.",
-   "body2": "The category includes glazing beads and architraves, in different shapes and woods.",
+   "body2": "The category includes glazing beads and architraves, in different shapes and woods: each product has its own page with its technical sheet.",
    "use1": "Window and door manufacturers",
    "use2": "Joinery workshops",
    "use3": "Components for window frames",
-   "use4": "Series and made-to-measure pieces",
-   "ex1": {
-    "s": "15 × 15 mm",
-    "e": "Ayous",
-    "f": "Unfinished"
+   "quality": {
+    "title": "Workmanship and quality",
+    "intro": "Every window profile leaves our workshop already finished, to keep work to a minimum for whoever fits it.",
+    "p1t": "Sanded on all visible sides",
+    "p1": "radiused edges included, for smooth, even surfaces.",
+    "p2t": "Defects removed",
+    "p2": "we cut out the faulty parts of the wood, such as knots, cracks and resin pockets, so only sound wood ends up in the profile.",
+    "p3t": "A finished, carefully made product",
+    "p3": "superior quality, ready to be fitted or painted."
    },
-   "ex2": {
-    "s": "20 × 18 mm",
-    "e": "Pine",
-    "f": "Unfinished"
-   },
-   "ex3": {
-    "s": "70 × 12 mm",
-    "e": "Fir",
-    "f": "Lacquered or stained"
-   },
-   "faq1q": "Which profiles do you make for windows and doors?",
-   "faq1a": "We produce glazing beads and architraves in many shapes and sections, as well as custom profiles for window and door frames, in sizes and finishes agreed with the customer.",
-   "faq2q": "Can you make profiles for existing windows?",
-   "faq2a": "Yes. From a sample of the profile or a drawing we reproduce the shape, so you can complete or replace parts of existing windows and doors.",
-   "faq3q": "Which woods do you use for window profiles?",
-   "faq3a": "Any wood, for example ayous, pine, larch or oak. The same wood as the window frame is usually chosen: we can help you pick the best option."
+   "faq1q": "How are your window profiles finished?",
+   "faq1a": "All profiles are sanded on every visible side, radiused edges included, and defects are removed: we cut knots, cracks and other flaws out of the wood before delivery. You receive a finished product, ready to be fitted or painted.",
+   "faq2q": "Which profiles do you make for windows and doors?",
+   "faq2a": "We produce glazing beads and architraves in many shapes and sections, as well as custom profiles for window and door frames, in sizes and finishes agreed with the customer.",
+   "faq3q": "Can you make profiles for existing windows?",
+   "faq3a": "Yes. From a sample of the profile or a drawing we reproduce the shape, so you can complete or replace parts of existing windows and doors.",
+   "faq4q": "Which woods do you use for window profiles?",
+   "faq4a": "Any wood, for example pine, larch or oak. The same wood as the window frame is usually chosen: we can help you pick the best option."
   },
   "perlinati": {
    "name": "Tongue-and-groove boards",
@@ -650,7 +646,7 @@
    "seoTitle": "Custom wooden glazing beads",
    "seoDescription": "Wooden glazing beads in many shapes and sections, in any wood, supplied in lengths. Made in Santa Giustina in Colle, Padua.",
    "body1": "Wooden glazing beads hold the glass in a window frame and complete its look. We make them in many shapes and sections, in lengths, ready to be cut and fitted.",
-   "body2": "We work with any wood and can develop a dedicated profile from your window, a drawing or a sample.",
+   "body2": "We work with any wood and can develop a dedicated profile from your window, a drawing or a sample. Like all our window profiles, they are sanded on every visible side and free of defects.",
    "use1": "Wooden windows and frames",
    "use2": "Window and French-door manufacturers",
    "use3": "Joinery workshops",
@@ -683,7 +679,7 @@
    "seoTitle": "Custom wooden architraves",
    "seoDescription": "Wooden architraves for doors and windows, in different sections and woods, also to your drawing. Made in Santa Giustina in Colle, Padua.",
    "body1": "Architraves cover the joint between frame and wall and finish the opening. We make wooden architraves in different sections, natural or coloured.",
-   "body2": "Woods, sections and lengths are agreed with the customer, in series or to your drawing.",
+   "body2": "Woods, sections and lengths are agreed with the customer, in series or to your drawing. Like all our window profiles, they are sanded on every visible side and free of defects.",
    "use1": "Interior doors and windows",
    "use2": "Renovations and new builds",
    "use3": "Joiners and fitters",

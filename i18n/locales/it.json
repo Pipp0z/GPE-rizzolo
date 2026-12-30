@@ -448,35 +448,31 @@
   "profili-per-serramenti": {
    "name": "Profili per serramenti",
    "seoTitle": "Profili in legno per serramenti",
-   "seoDescription": "Fermavetri, coprifili e profili in legno per serramenti, su misura in qualsiasi essenza. Produzione a Santa Giustina in Colle (PD), dal 1960.",
+   "seoDescription": "Fermavetri e coprifili in legno per serramenti, levigati su tutti i lati a vista e spurgati dai difetti. Produzione a Santa Giustina in Colle (PD), dal 1960.",
    "intro": "Fermavetri, coprifili e profili per infissi, con attenzione a dimensioni e finitura.",
    "body1": "Produciamo profili in legno per serramenti, in dimensioni e finiture concordate con il cliente. La profilatura in asta è la nostra attività principale e viene eseguita con grande attenzione alla precisione.",
-   "body2": "Nella categoria rientrano fermavetri e coprifili, in diverse sagome ed essenze.",
+   "body2": "Nella categoria rientrano fermavetri e coprifili, in diverse sagome ed essenze: nelle pagine dedicate trovi le schede tecniche di ciascun prodotto.",
    "use1": "Produttori di serramenti",
    "use2": "Falegnamerie",
    "use3": "Componenti per infissi",
-   "use4": "Serie e pezzi su misura",
-   "ex1": {
-    "s": "15 × 15 mm",
-    "e": "Ayous",
-    "f": "Grezzo"
+   "quality": {
+    "title": "Lavorazione e qualità",
+    "intro": "Ogni profilo per serramenti esce dal nostro reparto già rifinito, per ridurre al minimo il lavoro di chi lo monta.",
+    "p1t": "Levigati su tutti i lati a vista",
+    "p1": "anche sulle raggiature, per superfici lisce e uniformi.",
+    "p2t": "Spurgatura dei difetti",
+    "p2": "togliamo dal legno le parti difettose, come nodi, crepe e sacche di resina, così nel profilo resta solo legno sano.",
+    "p3t": "Prodotto finito e curato",
+    "p3": "di qualità superiore, pronto per il montaggio o la verniciatura."
    },
-   "ex2": {
-    "s": "20 × 18 mm",
-    "e": "Pino",
-    "f": "Grezzo"
-   },
-   "ex3": {
-    "s": "70 × 12 mm",
-    "e": "Abete",
-    "f": "Laccato o tinto"
-   },
-   "faq1q": "Quali profili producete per i serramenti?",
-   "faq1a": "Produciamo fermavetri e coprifili in diverse sagome e sezioni, oltre a profili su misura per infissi, in dimensioni e finiture concordate con il cliente.",
-   "faq2q": "Potete produrre profili per serramenti già esistenti?",
-   "faq2a": "Sì. Partendo da un campione del profilo o da un disegno riproduciamo la sagoma, così da integrare o sostituire parti di serramenti esistenti.",
-   "faq3q": "In quali essenze producete i profili per serramenti?",
-   "faq3a": "In qualsiasi essenza, ad esempio ayous, pino, larice o rovere. Di solito si sceglie la stessa essenza del serramento: valutiamo insieme la soluzione più adatta."
+   "faq1q": "Come vengono rifiniti i vostri profili per serramenti?",
+   "faq1a": "Tutti i profili vengono levigati su ogni lato a vista, raggiature comprese, e spurgati dai difetti: togliamo dal legno nodi, crepe e altre imperfezioni prima della consegna. Ricevi un prodotto finito, pronto per il montaggio o la verniciatura.",
+   "faq2q": "Quali profili producete per i serramenti?",
+   "faq2a": "Produciamo fermavetri e coprifili in diverse sagome e sezioni, oltre a profili su misura per infissi, in dimensioni e finiture concordate con il cliente.",
+   "faq3q": "Potete produrre profili per serramenti già esistenti?",
+   "faq3a": "Sì. Partendo da un campione del profilo o da un disegno riproduciamo la sagoma, così da integrare o sostituire parti di serramenti esistenti.",
+   "faq4q": "In quali essenze producete i profili per serramenti?",
+   "faq4a": "In qualsiasi essenza, ad esempio pino, larice o rovere. Di solito si sceglie la stessa essenza del serramento: valutiamo insieme la soluzione più adatta."
   },
   "perlinati": {
    "name": "Perlinati",
@@ -650,7 +646,7 @@
    "seoTitle": "Fermavetri in legno su misura",
    "seoDescription": "Fermavetri in legno in molte sagome e sezioni, in qualsiasi essenza, forniti in asta. Produzione a Santa Giustina in Colle (PD).",
    "body1": "I fermavetri in legno trattengono il vetro nel serramento e ne completano l’estetica. Li produciamo in molte sagome e sezioni, in asta, pronti per il taglio e il montaggio.",
-   "body2": "Lavoriamo qualsiasi essenza e possiamo sviluppare una sagoma dedicata partendo dal tuo serramento, da un disegno o da un campione.",
+   "body2": "Lavoriamo qualsiasi essenza e possiamo sviluppare una sagoma dedicata partendo dal tuo serramento, da un disegno o da un campione. Come tutti i nostri profili per serramenti, sono levigati su ogni lato a vista e spurgati dai difetti.",
    "use1": "Serramenti e infissi in legno",
    "use2": "Produttori di finestre e porte-finestre",
    "use3": "Falegnamerie",
@@ -683,7 +679,7 @@
    "seoTitle": "Coprifili in legno su misura",
    "seoDescription": "Coprifili in legno per serramenti e porte, in diverse sezioni ed essenze, anche su disegno. Produzione a Santa Giustina in Colle (PD).",
    "body1": "I coprifili coprono il giunto tra serramento e muro e rifiniscono l’apertura. Produciamo coprifili in legno in diverse sezioni, al naturale o colorati.",
-   "body2": "Essenze, sezioni e lunghezze si concordano con il cliente, in serie o su disegno.",
+   "body2": "Essenze, sezioni e lunghezze si concordano con il cliente, in serie o su disegno. Come tutti i nostri profili per serramenti, sono levigati su ogni lato a vista e spurgati dai difetti.",
    "use1": "Porte e finestre interne",
    "use2": "Ristrutturazioni e nuove costruzioni",
    "use3": "Falegnamerie e posatori",
