@@ -48,7 +48,17 @@ onMounted(() => { ready.value = true })
             :class="isOpen(i) ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'"
           >
             <div class="overflow-hidden">
-              <p class="max-w-[640px] pt-3 text-[16px] leading-[1.75]">{{ it.a }}</p>
+              <p class="max-w-[640px] pt-3 text-[16px] leading-[1.75]">
+                <!-- Il numero di telefono nella risposta diventa un link cliccabile -->
+                <template v-for="(part, j) in it.a.split(company.phone)" :key="j">
+                  <a
+                    v-if="j > 0"
+                    :href="company.phoneHref"
+                    :title="$t('faq.callPhone')"
+                    class="whitespace-nowrap font-medium text-brand-ink underline underline-offset-2 hover:no-underline"
+                  >{{ company.phone }}</a>{{ part }}
+                </template>
+              </p>
             </div>
           </div>
         </div>

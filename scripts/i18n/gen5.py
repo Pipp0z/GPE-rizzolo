@@ -764,6 +764,7 @@ TESTI = [
     ("faq.title", "Domande frequenti", "Frequently asked questions"),
     ("faq.quoteQ", "Come posso richiedere un preventivo?", "How can I request a quote?"),
     ("faq.quoteA", "Compila il modulo indicando prodotto, essenza e quantità, oppure chiamaci al {phone}. Ti rispondiamo il prima possibile.", "Fill in the form with product, wood and quantity, or call us on {phone}. We will reply as soon as possible."),
+    ("faq.callPhone", "Chiama il numero", "Call this number"),
 
     # --- world
     ("world.t1", "Dal Veneto", "From Veneto"),

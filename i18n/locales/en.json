@@ -887,7 +887,8 @@
  "faq": {
   "title": "Frequently asked questions",
   "quoteQ": "How can I request a quote?",
-  "quoteA": "Fill in the form with product, wood and quantity, or call us on {phone}. We will reply as soon as possible."
+  "quoteA": "Fill in the form with product, wood and quantity, or call us on {phone}. We will reply as soon as possible.",
+  "callPhone": "Call this number"
  },
  "world": {
   "t1": "From Veneto",

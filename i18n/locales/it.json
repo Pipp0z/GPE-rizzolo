@@ -887,7 +887,8 @@
  "faq": {
   "title": "Domande frequenti",
   "quoteQ": "Come posso richiedere un preventivo?",
-  "quoteA": "Compila il modulo indicando prodotto, essenza e quantità, oppure chiamaci al {phone}. Ti rispondiamo il prima possibile."
+  "quoteA": "Compila il modulo indicando prodotto, essenza e quantità, oppure chiamaci al {phone}. Ti rispondiamo il prima possibile.",
+  "callPhone": "Chiama il numero"
  },
  "world": {
   "t1": "Dal Veneto",
