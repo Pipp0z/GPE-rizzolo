@@ -2,16 +2,22 @@
 import type { RouteLocationRaw } from 'vue-router'
 import type { ProfileShape } from './ProfileDrawing.vue'
 
-defineProps<{
+const props = defineProps<{
   rows: SpecRow[]
   /** Esempi di lavorazioni realizzate (misure indicative) */
   examples?: SpecExample[]
+  /** Titolo e nota della tabella esempi, se diversi da quelli generali */
+  examplesTitle?: string
+  examplesNote?: string
   /** Link al preventivo, già precompilato con il prodotto */
   quoteTo: RouteLocationRaw
   pdf?: string
   /** Disegno del profilo: mostrato qui solo su mobile (su desktop è nell'intestazione della pagina) */
   shape?: ProfileShape
 }>()
+
+// La colonna essenza si mostra solo se almeno una riga ce l'ha
+const showEssence = computed(() => props.examples?.some(ex => ex.essence) ?? false)
 </script>
 
 <template>
@@ -28,26 +34,26 @@ defineProps<{
     </dl>
 
     <template v-if="examples?.length">
-      <h3 v-reveal class="display mt-8 text-[24px]">{{ $t('spec.examples') }}</h3>
+      <h3 v-reveal class="display mt-8 text-[24px]">{{ examplesTitle ?? $t('spec.examples') }}</h3>
       <div class="mt-3 overflow-x-auto">
         <table class="w-full border-t-2 border-ink font-mono text-[13px]">
           <thead>
             <tr class="border-b border-line text-left uppercase tracking-[.1em] text-muted">
               <th scope="col" class="py-2.5 pr-4 font-medium">{{ $t('spec.exSection') }}</th>
-              <th scope="col" class="py-2.5 pr-4 font-medium">{{ $t('spec.exEssence') }}</th>
+              <th v-if="showEssence" scope="col" class="py-2.5 pr-4 font-medium">{{ $t('spec.exEssence') }}</th>
               <th scope="col" class="py-2.5 font-medium">{{ $t('spec.exFinish') }}</th>
             </tr>
           </thead>
           <tbody>
             <tr v-for="(ex, i) in examples" :key="ex.section + ex.essence" v-reveal="100 + i * 90" class="reveal-x border-b border-line text-ink">
               <td class="whitespace-nowrap py-2.5 pr-4 font-medium">{{ ex.section }}</td>
-              <td class="py-2.5 pr-4">{{ ex.essence }}</td>
+              <td v-if="showEssence" class="py-2.5 pr-4">{{ ex.essence }}</td>
               <td class="py-2.5">{{ ex.finish }}</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p v-reveal="350" class="mt-2 text-[13px] leading-snug text-muted">{{ $t('spec.exNote') }}</p>
+      <p v-reveal="350" class="mt-2 text-[13px] leading-snug text-muted">{{ examplesNote ?? $t('spec.exNote') }}</p>
     </template>
 
     <div v-reveal="150" class="mt-6 border-2 border-ink bg-cream p-5 shadow-[6px_6px_0_#ee7623]">

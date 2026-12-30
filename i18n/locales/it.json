@@ -395,24 +395,27 @@
    "intro": "Zoccolini in legno al naturale, laccati o tinti, in varie sezioni.",
    "body1": "I nostri battiscopa in legno sono disponibili in diverse sezioni e sagome, al naturale oppure colorati: bianchi, tinti noce o con finiture personalizzate.",
    "body2": "Forniamo rivenditori, falegnamerie, imprese e progettisti, anche con quantità e misure dedicate.",
-   "use1": "Pavimenti in parquet e laminato",
+   "use1": "Pavimenti",
    "use2": "Ristrutturazioni e nuove costruzioni",
    "use3": "Rivenditori e falegnamerie",
-   "use4": "Finiture colorate su richiesta",
+   "spec": {
+    "essences": "Ayous, tulipier",
+    "origin": "Africa e America",
+    "finishes": "Grezzo, laccato o tinto"
+   },
+   "exTitle": "Misure standard",
+   "exNote": "Altre sezioni e finiture su richiesta.",
    "ex1": {
-    "s": "70 × 10 mm",
-    "e": "Abete",
-    "f": "Laccato bianco"
+    "s": "50 × 10 mm",
+    "f": "Grezzo, laccato o tinto"
    },
    "ex2": {
-    "s": "80 × 12 mm",
-    "e": "Rovere",
-    "f": "Naturale"
+    "s": "70 × 10 mm",
+    "f": "Grezzo, laccato o tinto"
    },
    "ex3": {
-    "s": "100 × 15 mm",
-    "e": "Pino",
-    "f": "Tinto noce"
+    "s": "80 × 10 mm",
+    "f": "Grezzo, laccato o tinto"
    },
    "faq1q": "Fornite battiscopa già laccati o tinti?",
    "faq1a": "Sì. Oltre al legno al naturale produciamo battiscopa laccati bianchi, tinti noce o con colorazioni personalizzate. La finitura si concorda in fase di preventivo.",

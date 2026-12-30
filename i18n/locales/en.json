@@ -395,24 +395,27 @@
    "intro": "Wooden skirting boards, natural, lacquered or stained, in a range of profiles.",
    "body1": "Our wooden skirting boards come in different profiles and shapes, natural or coloured: white, walnut-stained or with custom finishes.",
    "body2": "We supply retailers, joiners, building firms and designers, with quantities and sizes tailored to your needs.",
-   "use1": "Parquet and laminate floors",
+   "use1": "Floors",
    "use2": "Renovations and new builds",
    "use3": "Retailers and joiners",
-   "use4": "Coloured finishes on request",
+   "spec": {
+    "essences": "Ayous, tulipwood",
+    "origin": "Africa and America",
+    "finishes": "Raw, lacquered or stained"
+   },
+   "exTitle": "Standard sizes",
+   "exNote": "Other sections and finishes on request.",
    "ex1": {
-    "s": "70 × 10 mm",
-    "e": "Fir",
-    "f": "White lacquered"
+    "s": "50 × 10 mm",
+    "f": "Raw, lacquered or stained"
    },
    "ex2": {
-    "s": "80 × 12 mm",
-    "e": "Oak",
-    "f": "Natural"
+    "s": "70 × 10 mm",
+    "f": "Raw, lacquered or stained"
    },
    "ex3": {
-    "s": "100 × 15 mm",
-    "e": "Pine",
-    "f": "Walnut stained"
+    "s": "80 × 10 mm",
+    "f": "Raw, lacquered or stained"
    },
    "faq1q": "Do you supply pre-lacquered or stained skirting boards?",
    "faq1a": "Yes. As well as natural wood, we produce skirting boards lacquered white, walnut-stained or in custom colours. The finish is agreed when quoting.",

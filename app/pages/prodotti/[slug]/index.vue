@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const route = useRoute()
 const { t } = useI18n()
-const { families, familyBySlug, specSheet, steps, faq } = useContent()
+const { families, familyBySlug, steps, faq } = useContent()
 const family = computed(() => familyBySlug(String(route.params.slug)))
 
 if (!family.value) {
@@ -112,7 +112,7 @@ watchEffect(() => {
             <p v-for="p in family.body" :key="p" v-reveal>{{ p }}</p>
           </div>
 
-          <SpecSheet class="mt-10" :shape="SHAPES[family.slug] ?? 'battiscopa'" :rows="specSheet()" :examples="family.examples" :quote-to="{ name: 'contatti', query: { prodotto: family.slug } }" />
+          <SpecSheet class="mt-10" :shape="SHAPES[family.slug] ?? 'battiscopa'" :rows="family.specs" :examples="family.examples" :examples-title="family.examplesTitle" :examples-note="family.examplesNote" :quote-to="{ name: 'contatti', query: { prodotto: family.slug } }" />
 
           <h2 v-reveal class="display mt-10 text-[32px]">{{ $t('prod.uses') }}</h2>
           <ul class="mt-3 grid gap-2 text-[16px]">

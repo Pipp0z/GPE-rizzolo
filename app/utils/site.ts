@@ -112,6 +112,11 @@ export interface Family {
   body: string[]
   uses: string[]
   examples: SpecExample[]
+  /** Titolo e nota della tabella esempi, se diversi da quelli generali (es. "Misure standard") */
+  examplesTitle?: string
+  examplesNote?: string
+  /** Righe della scheda tecnica, già adattate al prodotto */
+  specs: SpecRow[]
   /** Domande frequenti specifiche del prodotto */
   faqs: FaqItem[]
   image: string
@@ -122,9 +127,10 @@ export interface Family {
 
 /** Struttura delle famiglie: i testi stanno nei file di traduzione (i18n/locales).
  *  `slug` è l'indirizzo italiano (e l'identificativo interno), `en` quello della versione inglese.
- *  `related`: prodotti consigliati in fondo alla scheda, scelti a mano (slug italiani). */
-export const familyBase: { slug: string, en: string, image: string, cover?: string, related: string[], children?: { slug: string, en: string, image: string }[] }[] = [
-  { slug: 'battiscopa', en: 'skirting-boards', image: '/images/battiscopa.webp', cover: '/images/battiscopa.webp', related: ['profili-per-serramenti', 'profili-di-finitura', 'boiserie'] },
+ *  `related`: prodotti consigliati in fondo alla scheda, scelti a mano (slug italiani).
+ *  `specHide`: righe della scheda tecnica da non mostrare (essences, production, origin, sizes, finishes, cert). */
+export const familyBase: { slug: string, en: string, image: string, cover?: string, related: string[], specHide?: string[], children?: { slug: string, en: string, image: string }[] }[] = [
+  { slug: 'battiscopa', en: 'skirting-boards', image: '/images/battiscopa.webp', cover: '/images/battiscopa.webp', related: ['profili-per-serramenti', 'profili-di-finitura', 'boiserie'], specHide: ['production', 'sizes'] },
   { slug: 'profili-per-quadri', en: 'picture-frame-mouldings', image: '/images/profili-quadri-cornice-paesaggio.webp', cover: '/images/profili-quadri-cornice-paesaggio.webp', related: ['boiserie', 'profili-di-finitura', 'semilavorati'] },
   {
     slug: 'profili-per-serramenti', en: 'window-door-profiles', image: '/images/profili-serramenti-finestra.webp', cover: '/images/profili-serramenti-finestra.webp', related: ['battiscopa', 'perlinati', 'semilavorati'],

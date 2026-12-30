@@ -10,7 +10,8 @@ export function useContent() {
   const examples = (k: string): SpecExample[] => {
     const out: SpecExample[] = []
     for (let i = 1; te(`${k}.ex${i}.s`); i++) {
-      out.push({ section: t(`${k}.ex${i}.s`), essence: t(`${k}.ex${i}.e`), finish: t(`${k}.ex${i}.f`) })
+      // L'essenza è facoltativa: se nessuna riga ce l'ha, la colonna non si mostra
+      out.push({ section: t(`${k}.ex${i}.s`), essence: te(`${k}.ex${i}.e`) ? t(`${k}.ex${i}.e`) : '', finish: t(`${k}.ex${i}.f`) })
     }
     return out
   }
@@ -45,6 +46,9 @@ export function useContent() {
       body: list('body'),
       uses: list('use'),
       examples: examples(k),
+      examplesTitle: te(`${k}.exTitle`) ? t(`${k}.exTitle`) : undefined,
+      examplesNote: te(`${k}.exNote`) ? t(`${k}.exNote`) : undefined,
+      specs: specSheet(k, b.specHide),
       faqs: faqList(k),
       children: b.children?.map((c) => {
         const ck = `children.${c.slug}`
@@ -104,22 +108,23 @@ export function useContent() {
   ]
   const brochures = computed(() => brochureFiles.map(b => ({ label: t(`brochure.${b.key}`), href: asset(b.href) })))
 
-  /** Scheda tecnica di default, integrata dalle righe specifiche del prodotto. */
-  function specSheet(extra: SpecRow[] = []): SpecRow[] {
-    const rows: SpecRow[] = [
-      { label: t('spec.essences'), value: t('spec.essencesV') },
-      { label: t('spec.production'), value: t('spec.productionV') },
-      { label: t('spec.origin'), value: t('spec.originV') },
-      { label: t('spec.sizes'), value: t('spec.onRequest') },
-      { label: t('spec.finishes'), value: t('spec.onRequest') },
-      { label: t('spec.cert'), value: t('spec.certV') },
+  /** Scheda tecnica di default. Con `k` (es. families.battiscopa) i valori si sovrascrivono
+   *  con le chiavi `${k}.spec.essences`, `.origin`… ; `hide` toglie righe (es. ['production', 'sizes']). */
+  function specSheet(k?: string, hide: string[] = []): SpecRow[] {
+    const defaults: [string, string][] = [
+      ['essences', t('spec.essencesV')],
+      ['production', t('spec.productionV')],
+      ['origin', t('spec.originV')],
+      ['sizes', t('spec.onRequest')],
+      ['finishes', t('spec.onRequest')],
+      ['cert', t('spec.certV')],
     ]
-    for (const row of extra) {
-      const i = rows.findIndex(r => r.label.toLowerCase() === row.label.toLowerCase())
-      if (i >= 0) rows[i] = row
-      else rows.push(row)
-    }
-    return rows
+    return defaults
+      .filter(([id]) => !hide.includes(id))
+      .map(([id, value]) => ({
+        label: t(`spec.${id}`),
+        value: k && te(`${k}.spec.${id}`) ? t(`${k}.spec.${id}`) : value,
+      }))
   }
 
   return { asset, families, familyBySlug, childBySlug, nav, essences, otherProducts, steps, history, values, goals, certifications, brochures, faq, specSheet, localePath }
