@@ -578,35 +578,31 @@
   "profili-di-finitura": {
    "name": "Finishing profiles",
    "seoTitle": "Wooden finishing profiles",
-   "seoDescription": "Wooden finishing profiles: round profiles, angle profiles and handrails in many woods and finishes. Made in Santa Giustina in Colle, Padua.",
+   "seoDescription": "Wooden round profiles, angle profiles and handrails, sanded on all visible sides and free of defects. Made in Santa Giustina in Colle, Padua.",
    "intro": "Round profiles, angle profiles and handrails in different woods and finishes.",
-   "body1": "We make wooden finishing profiles to complete furniture, staircases and interiors: round profiles, angle profiles and handrails.",
-   "body2": "Every profile can be produced in the wood, section and colour you need.",
+   "body1": "We make wooden finishing profiles that complete furniture, staircases and interiors: round profiles, angle profiles and handrails, to finish edges, borders and passageways with the warmth of wood.",
+   "body2": "Every profile can be produced in the wood and section you need: each product has its own page with its technical sheet.",
    "use1": "Staircases and balustrades",
    "use2": "Edge protection",
    "use3": "Furniture and joinery",
-   "use4": "Custom colours",
-   "ex1": {
-    "s": "Ø 20 mm",
-    "e": "Pine",
-    "f": "Sanded"
+   "quality": {
+    "title": "Workmanship and quality",
+    "intro": "Every finishing profile leaves our workshop already finished, ready to be fitted or painted.",
+    "p1t": "Sanded on all visible sides",
+    "p1": "radiused edges included, for smooth surfaces that are pleasant to the touch.",
+    "p2t": "Defects removed",
+    "p2": "we cut out the faulty parts of the wood, such as knots, cracks and resin pockets, so only sound wood ends up in the profile.",
+    "p3t": "A finished, carefully made product",
+    "p3": "superior quality, ready to be fitted or painted."
    },
-   "ex2": {
-    "s": "25 × 25 mm",
-    "e": "Oak",
-    "f": "Natural or stained"
-   },
-   "ex3": {
-    "s": "Ø 45 mm",
-    "e": "Ash",
-    "f": "Walnut stained"
-   },
-   "faq1q": "What do finishing profiles include?",
-   "faq1a": "Round profiles, corner profiles and handrails, to complete furniture, stairs and interiors. Each one has its own page on this site.",
-   "faq2q": "Do you make coloured finishing profiles?",
-   "faq2a": "Yes. As well as natural wood, we make stained profiles or profiles in custom colours, agreed when quoting.",
-   "faq3q": "Can they match other profiles?",
-   "faq3a": "Yes. We can produce them in the same wood and colour as skirting boards, architraves or wall panelling, for a coordinated finish."
+   "faq1q": "How are your finishing profiles processed?",
+   "faq1a": "All profiles are sanded on every visible side, radiused edges included, and defects are removed: we cut knots, cracks and other flaws out of the wood before delivery. You receive a finished product, ready to be fitted or painted.",
+   "faq2q": "What do finishing profiles include?",
+   "faq2a": "Round profiles, corner profiles and handrails, to complete furniture, stairs and interiors. Each one has its own page on this site.",
+   "faq3q": "Do you make coloured finishing profiles?",
+   "faq3a": "Yes. As well as natural wood, we make stained profiles or profiles in custom colours, agreed when quoting.",
+   "faq4q": "Can they match other profiles?",
+   "faq4a": "Yes. We can produce them in the same wood and colour as skirting boards, architraves or wall panelling, for a coordinated finish."
   },
   "boiserie": {
    "name": "Wall panelling",
@@ -789,7 +785,7 @@
    "seoTitle": "Round wooden profiles",
    "seoDescription": "Wooden dowels and turned round profiles in various sizes and woods, also to your drawing. Made in Santa Giustina in Colle, Padua.",
    "body1": "We make wooden dowels and round profiles, also with heads and extra machining, in different diameters and lengths.",
-   "body2": "Wood and sizes are defined from your drawing or sample.",
+   "body2": "Wood and sizes are defined from your drawing or sample. Like all our finishing profiles, they are sanded on every visible side and free of defects.",
    "use1": "Dowels and rods",
    "use2": "Furniture components",
    "use3": "Turned parts",
@@ -822,7 +818,7 @@
    "seoTitle": "Wooden angle profiles",
    "seoDescription": "Wooden angle profiles in many woods and colours, natural or coloured, to finish and protect edges. Made in Santa Giustina in Colle, Padua.",
    "body1": "Wooden angle profiles finish and protect the edges of walls, furniture and stairs. We make them in different sections, natural or stained.",
-   "body2": "Woods, colours and sizes on request, also in dedicated series.",
+   "body2": "Woods, colours and sizes on request, also in dedicated series. Like all our finishing profiles, they are sanded on every visible side and free of defects.",
    "use1": "Interior finishing",
    "use2": "Edge protection",
    "use3": "Furniture and joinery",
@@ -855,7 +851,7 @@
    "seoTitle": "Solid wood handrails",
    "seoDescription": "Solid wood handrails for staircases and balustrades, from light natural to dark walnut, also made to measure. Made in Santa Giustina in Colle, Padua.",
    "body1": "Solid wood handrails have ergonomic profiles and finely finished surfaces, for interior staircases and balustrades. Available in different woods and shades.",
-   "body2": "We supply stair makers, joiners and building firms, also with dedicated lengths and sections.",
+   "body2": "We supply stair makers, joiners and building firms, also with dedicated lengths and sections. Like all our finishing profiles, they are sanded on every visible side and free of defects.",
    "use1": "Interior staircases",
    "use2": "Balustrades and railings",
    "use3": "Stair makers and joiners",
